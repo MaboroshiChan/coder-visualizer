@@ -3,7 +3,7 @@ import { ActionDock } from './components/ActionDock';
 import { NeuralCanvas } from './components/NeuralCanvas';
 import { SignalInspector } from './components/SignalInspector';
 import { TopBar } from './components/TopBar';
-import { INITIAL_ACTIONS, TOPOLOGY_EDGES, TOPOLOGY_NODES } from './data/mockTopology';
+import { INITIAL_ACTIONS, TOPOLOGY_EDGES, TOPOLOGY_MODULES, TOPOLOGY_NODES } from './data/mockTopology';
 import { computeDischargeSnapshot, getActionWaveDurationMs } from './engine/discharge';
 import type { NeuralAction, ScaleMode } from './types/neural';
 
@@ -11,7 +11,7 @@ export function App() {
   const [scale, setScale] = useState<ScaleMode>('global');
   const [actions, setActions] = useState<NeuralAction[]>(INITIAL_ACTIONS);
   const [activeActionId, setActiveActionId] = useState<string>(INITIAL_ACTIONS[0].id);
-  const [selectedNodeId, setSelectedNodeId] = useState<string>('r_latex');
+  const [selectedNodeId, setSelectedNodeId] = useState<string>('s_release');
   const [speed, setSpeed] = useState<number>(1);
   const [showPayloads, setShowPayloads] = useState<boolean>(false);
   const [showDormantLabels, setShowDormantLabels] = useState<boolean>(false);
@@ -135,9 +135,11 @@ export function App() {
             scale={scale}
             nodes={TOPOLOGY_NODES}
             edges={TOPOLOGY_EDGES}
+            modules={TOPOLOGY_MODULES}
             actions={INITIAL_ACTIONS}
             activeAction={activeAction}
             snapshot={snapshot}
+            speed={speed}
             selectedNodeId={selectedNodeId}
             showPayloads={showPayloads}
             showDormantLabels={showDormantLabels}

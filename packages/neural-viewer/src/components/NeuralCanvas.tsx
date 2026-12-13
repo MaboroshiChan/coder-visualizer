@@ -2,23 +2,200 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { DORMANT_GRAY } from '../data/mockTopology';
 import {
   bezierToSvgPath,
-  estimateCubicBezierLength,
   makeAxonBezier,
   sampleCubicBezier,
   sampleCubicBezierTangent,
   sliceCubicBezier,
+  type CubicBezier,
   type DischargeSnapshot,
 } from '../engine/discharge';
+import { buildModuleHull } from '../engine/hulls';
 import { createPhysicsState, stepPhysics, type PhysicsNode, type SpringLink } from '../engine/physics';
-import type { NeuralAction, Point2D, ScaleMode, TopologyEdge, TopologyNode } from '../types/neural';
+import type { ActionHop, NeuralAction, Point2D, ScaleMode, TopologyEdge, TopologyModule, TopologyNode } from '../types/neural';
+
+const GLOBAL_ORIGIN_X = 165;
+
+const WAVE_TIME_SCALE = 1.85;
+const TAIL_RAW_MS = 460;
+const PAUSE_MS = 2300;
+const INITIAL_WAIT_MS = 900;
+
+interface HopBezierEntry {
+  hop: ActionHop;
+  bezier: CubicBezier;
+}
+
+interface SustainedNeuroWaveProps {
+  actionId: string;
+  isActive: boolean;
+  speed: number;
+  hopBeziers: HopBezierEntry[];
+  pulseAuraColor: string;
+  pulseBodyColor: string;
+  pulseCoreColor: string;
+  haloGradId: string;
+  coreGradId: string;
+}
+
+/**
+ * Emits a single, long, low-frequency neurotransmitter wave from ROOT to terminal leaves,
+ * cloning seamlessly at branching nodes.
+ */
+const SustainedNeuroWave: React.FC<SustainedNeuroWaveProps> = ({
+  actionId,
+  isActive,
+  speed,
+  hopBeziers,
+  pulseAuraColor,
+  pulseBodyColor,
+  pulseCoreColor,
+  haloGradId,
+  coreGradId,
+}) => {
+  const [rawHead, setRawHead] = useState<number>(-1);
+
+  const maxEndRaw = useMemo(
+    () => hopBeziers.reduce((acc, item) => Math.max(acc, item.hop.startMs + item.hop.durationMs), 0),
+    [hopBeziers],
+  );
+
+  useEffect(() => {
+    if (!isActive || maxEndRaw <= 0) {
+      setRawHead(-1);
+      return;
+    }
+
+    const sweepMs = (maxEndRaw + TAIL_RAW_MS) * WAVE_TIME_SCALE;
+    const cycleMs = sweepMs + PAUSE_MS;
+    let rafId = 0;
+    let startTime: number | null = null;
+    let wasResting = true;
+
+    const tick = (now: number) => {
+      if (startTime === null) startTime = now;
+      const elapsed = (now - startTime) * speed - INITIAL_WAIT_MS;
+      if (elapsed < 0) {
+        if (!wasResting) {
+          wasResting = true;
+          setRawHead(-1);
+        }
+      } else {
+        const inCycle = elapsed % cycleMs;
+        if (inCycle <= sweepMs) {
+          wasResting = false;
+          setRawHead(inCycle / WAVE_TIME_SCALE);
+        } else if (!wasResting) {
+          wasResting = true;
+          setRawHead(-1);
+        }
+      }
+      rafId = requestAnimationFrame(tick);
+    };
+
+    rafId = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(rafId);
+  }, [actionId, isActive, maxEndRaw, speed]);
+
+  if (!isActive || rawHead < 0) return null;
+
+  const rawTail = rawHead - TAIL_RAW_MS;
+  const rawMidTail = rawHead - TAIL_RAW_MS * 0.55;
+  const rawFrontTail = rawHead - TAIL_RAW_MS * 0.2;
+
+  return (
+    <g id="sustained-neuro-wave">
+      {hopBeziers.map(({ hop, bezier }) => {
+        const hopEnd = hop.startMs + hop.durationMs;
+        if (rawHead <= hop.startMs || rawTail >= hopEnd) return null;
+
+        const pHead = Math.max(0, Math.min(1, (rawHead - hop.startMs) / hop.durationMs));
+        const pTail = Math.max(0, Math.min(1, (rawTail - hop.startMs) / hop.durationMs));
+        if (pHead <= pTail + 0.002) return null;
+
+        const pMid = Math.max(pTail, Math.min(pHead, (rawMidTail - hop.startMs) / hop.durationMs));
+        const pFront = Math.max(pMid, Math.min(pHead, (rawFrontTail - hop.startMs) / hop.durationMs));
+
+        const fullWakeD = bezierToSvgPath(sliceCubicBezier(bezier, pTail, pHead));
+        const midCoreD = pHead > pMid + 0.002 ? bezierToSvgPath(sliceCubicBezier(bezier, pMid, pHead)) : null;
+        const frontCoreD = pHead > pFront + 0.002 ? bezierToSvgPath(sliceCubicBezier(bezier, pFront, pHead)) : null;
+
+        const showHeadCapsule = rawHead >= hop.startMs && rawHead < hopEnd;
+        let headPt: Point2D | null = null;
+        let headAngleDeg = 0;
+        if (showHeadCapsule) {
+          headPt = sampleCubicBezier(bezier, pHead);
+          const tangent = sampleCubicBezierTangent(bezier, pHead);
+          headAngleDeg = (Math.atan2(tangent.y, tangent.x) * 180) / Math.PI;
+        }
+
+        return (
+          <g key={`wave-${hop.id}`}>
+            {/* Long luminous outer aura */}
+            <path
+              d={fullWakeD}
+              fill="none"
+              stroke={pulseAuraColor}
+              strokeWidth={7.5}
+              strokeLinecap="round"
+              opacity={0.3}
+              filter="url(#soft-aura)"
+            />
+            {/* Long warm amber/crimson wake */}
+            <path
+              d={fullWakeD}
+              fill="none"
+              stroke={pulseBodyColor}
+              strokeWidth={3.0}
+              strokeLinecap="round"
+              opacity={0.82}
+              filter="url(#discharge-bloom)"
+            />
+            {/* Brighter mid-front core */}
+            {midCoreD && (
+              <path
+                d={midCoreD}
+                fill="none"
+                stroke={pulseCoreColor}
+                strokeWidth={2.0}
+                strokeLinecap="round"
+                opacity={0.92}
+              />
+            )}
+            {/* Hot leading filament */}
+            {frontCoreD && (
+              <path
+                d={frontCoreD}
+                fill="none"
+                stroke="#ffffff"
+                strokeWidth={1.3}
+                strokeLinecap="round"
+                opacity={0.96}
+              />
+            )}
+            {/* Crisp tangent-aligned action-potential head */}
+            {headPt && (
+              <g transform={`translate(${headPt.x.toFixed(2)}, ${headPt.y.toFixed(2)}) rotate(${headAngleDeg.toFixed(2)})`}>
+                <ellipse cx={0} cy={0} rx={11} ry={4.6} fill={`url(#${haloGradId})`} />
+                <ellipse cx={0} cy={0} rx={5.5} ry={2.05} fill={`url(#${coreGradId})`} />
+                <ellipse cx={0.6} cy={0} rx={2.2} ry={0.95} fill="#ffffff" opacity={0.98} />
+              </g>
+            )}
+          </g>
+        );
+      })}
+    </g>
+  );
+};
 
 interface NeuralCanvasProps {
   scale: ScaleMode;
   nodes: TopologyNode[];
   edges: TopologyEdge[];
+  modules?: TopologyModule[];
   actions: NeuralAction[];
   activeAction: NeuralAction;
   snapshot: DischargeSnapshot;
+  speed?: number;
   selectedNodeId: string;
   showPayloads: boolean;
   showDormantLabels: boolean;
@@ -32,9 +209,11 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
   scale,
   nodes,
   edges,
+  modules = [],
   actions,
   activeAction,
   snapshot,
+  speed = 1,
   selectedNodeId,
   showPayloads,
   showDormantLabels,
@@ -45,24 +224,27 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
 }) => {
   const isGlobal = scale === 'global';
   const isActionErr = activeAction.status === 'error';
+
+  // Clamped adaptive node compression: when node count grows, shrink circles proportionally and pack tightly at 1:1
+  const radiusScale = isGlobal
+    ? Math.max(0.48, Math.min(1, Math.sqrt(36 / Math.max(1, nodes.length))))
+    : 1;
+  const getGlobalRadius = useCallback(
+    (node: TopologyNode) => Math.max(6.5, +(node.globalRadius * radiusScale).toFixed(1)),
+    [radiusScale],
+  );
+  const originScale = Math.max(0.72, radiusScale);
+  const nodeFontSize = radiusScale < 0.8 ? 11 : 12;
+
   const signalColor = isActionErr ? '#ef4444' : activeAction.signalColor;
   const cometCoreColor = isActionErr ? '#fecaca' : '#e0f2fe';
   const pulseAuraColor = isActionErr ? '#dc2626' : '#f97316';
   const pulseBodyColor = isActionErr ? '#f87171' : '#fb923c';
+  const pulseCoreColor = isActionErr ? '#fee2e2' : '#fef3c7';
   const haloGradId = isActionErr ? 'neuro-halo-error' : 'neuro-halo-normal';
   const coreGradId = isActionErr ? 'neuro-core-error' : 'neuro-core-normal';
 
-  // Pan & zoom state
-  const [zoom, setZoom] = useState(1);
-  const [pan, setPan] = useState<Point2D>({ x: 0, y: 0 });
   const svgRef = useRef<SVGSVGElement | null>(null);
-  const dragRef = useRef<{ active: boolean; startX: number; startY: number; origX: number; origY: number }>({
-    active: false,
-    startX: 0,
-    startY: 0,
-    origX: 0,
-    origY: 0,
-  });
 
   // Obsidian-style viscous spring-damper physics state
   const physicsRef = useRef<{ nodeMap: Map<string, PhysicsNode>; links: SpringLink[] }>(
@@ -97,26 +279,17 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
 
   useEffect(() => () => cancelAnimationFrame(physicsRafRef.current), []);
 
-  const clientToWorld = useCallback(
-    (clientX: number, clientY: number): Point2D => {
-      const svg = svgRef.current;
-      if (!svg) return { x: clientX, y: clientY };
-      const ctm = svg.getScreenCTM();
-      if (!ctm) return { x: clientX, y: clientY };
-      const pt = svg.createSVGPoint();
-      pt.x = clientX;
-      pt.y = clientY;
-      const svgPt = pt.matrixTransform(ctm.inverse());
-      // Invert transform={`translate(${pan.x}, ${pan.y}) scale(${zoom})`} around (560, 260)
-      const cx = 560;
-      const cy = 260;
-      return {
-        x: (svgPt.x - pan.x - cx) / zoom + cx,
-        y: (svgPt.y - pan.y - cy) / zoom + cy,
-      };
-    },
-    [pan, zoom],
-  );
+  const clientToWorld = useCallback((clientX: number, clientY: number): Point2D => {
+    const svg = svgRef.current;
+    if (!svg) return { x: clientX, y: clientY };
+    const ctm = svg.getScreenCTM();
+    if (!ctm) return { x: clientX, y: clientY };
+    const pt = svg.createSVGPoint();
+    pt.x = clientX;
+    pt.y = clientY;
+    const svgPt = pt.matrixTransform(ctm.inverse());
+    return { x: svgPt.x, y: svgPt.y };
+  }, []);
 
   const handleNodePointerDown = useCallback(
     (e: React.PointerEvent, nodeId: string) => {
@@ -148,7 +321,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
   };
 
   const rootPos: Point2D = isGlobal
-    ? { x: 185, y: activeAction.globalOriginY }
+    ? { x: GLOBAL_ORIGIN_X, y: activeAction.globalOriginY }
     : { x: 325, y: activeAction.localRootY };
 
   const activeHopEdgeKeys = useMemo(() => {
@@ -159,37 +332,19 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
     return keys;
   }, [activeAction]);
 
-  const handleMouseDown = (e: React.MouseEvent<HTMLDivElement>) => {
-    if ((e.target as HTMLElement).closest('[data-interactive="true"]')) return;
-    dragRef.current = {
-      active: true,
-      startX: e.clientX,
-      startY: e.clientY,
-      origX: pan.x,
-      origY: pan.y,
-    };
-  };
-
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    if (nodeDragRef.current.nodeId) {
-      const pNode = physicsRef.current.nodeMap.get(nodeDragRef.current.nodeId);
-      if (pNode) {
-        const distMoved = Math.hypot(
-          e.clientX - nodeDragRef.current.startClientX,
-          e.clientY - nodeDragRef.current.startClientY,
-        );
-        if (distMoved > 4) nodeDragRef.current.moved = true;
-        const world = clientToWorld(e.clientX, e.clientY);
-        pNode.x = world.x;
-        pNode.y = world.y;
-      }
-      return;
+    if (!nodeDragRef.current.nodeId) return;
+    const pNode = physicsRef.current.nodeMap.get(nodeDragRef.current.nodeId);
+    if (pNode) {
+      const distMoved = Math.hypot(
+        e.clientX - nodeDragRef.current.startClientX,
+        e.clientY - nodeDragRef.current.startClientY,
+      );
+      if (distMoved > 4) nodeDragRef.current.moved = true;
+      const world = clientToWorld(e.clientX, e.clientY);
+      pNode.x = world.x;
+      pNode.y = world.y;
     }
-    if (!dragRef.current.active) return;
-    setPan({
-      x: dragRef.current.origX + (e.clientX - dragRef.current.startX),
-      y: dragRef.current.origY + (e.clientY - dragRef.current.startY),
-    });
   };
 
   const handleMouseUp = () => {
@@ -202,20 +357,6 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
       if (wasClick) onSelectNode(id);
       startPhysicsLoop();
     }
-    dragRef.current.active = false;
-  };
-
-  const handleWheel = (e: React.WheelEvent<HTMLDivElement>) => {
-    if (e.ctrlKey || e.metaKey) {
-      e.preventDefault();
-      const delta = e.deltaY < 0 ? 0.08 : -0.08;
-      setZoom((z) => Math.max(0.6, Math.min(1.85, +(z + delta).toFixed(2))));
-    }
-  };
-
-  const resetViewport = () => {
-    setZoom(1);
-    setPan({ x: 0, y: 0 });
   };
 
   const firedNodeCount = snapshot.nodeStates.size;
@@ -259,33 +400,6 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
           <span className="hidden md:inline text-slate-500">
             休眠灰色节点: {dormantPct}% · 已放电: {firedNodeCount}/{nodes.length}
           </span>
-          <div className="inline-flex items-center gap-1 rounded bg-slate-950/75 border border-slate-800 px-1.5 py-0.5 text-xs text-slate-400">
-            <button
-              type="button"
-              onClick={() => setZoom((z) => Math.max(0.6, +(z - 0.12).toFixed(2)))}
-              className="px-1.5 hover:text-white cursor-pointer"
-              title="缩小"
-            >
-              -
-            </button>
-            <span className="w-10 text-center text-slate-300">{Math.round(zoom * 100)}%</span>
-            <button
-              type="button"
-              onClick={() => setZoom((z) => Math.min(1.85, +(z + 0.12).toFixed(2)))}
-              className="px-1.5 hover:text-white cursor-pointer"
-              title="放大"
-            >
-              +
-            </button>
-            <button
-              type="button"
-              onClick={resetViewport}
-              className="px-1.5 text-slate-400 hover:text-white cursor-pointer border-l border-slate-800 ml-0.5"
-              title="复位视图"
-            >
-              适应
-            </button>
-          </div>
           {isGlobal && (
             <button
               type="button"
@@ -298,14 +412,12 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
         </div>
       </div>
 
-      {/* Interactive Pan/Zoom SVG Stage */}
+      {/* Fixed 1:1 SVG Stage (no zoom; nodes compress tightly when dense) */}
       <div
-        className="flex-1 overflow-hidden flex items-center justify-center cursor-grab active:cursor-grabbing select-none"
-        onMouseDown={handleMouseDown}
+        className="flex-1 overflow-hidden flex items-center justify-center select-none"
         onMouseMove={handleMouseMove}
         onMouseUp={handleMouseUp}
         onMouseLeave={handleMouseUp}
-        onWheel={handleWheel}
       >
         <svg
           ref={svgRef}
@@ -348,7 +460,112 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
             </radialGradient>
           </defs>
 
-          <g transform={`translate(${pan.x}, ${pan.y}) scale(${zoom})`} style={{ transformOrigin: '560px 260px' }}>
+          <g>
+            {/* 0. COLOR-GROUPED MACRO & MICRO ARCHITECTURE MODULES */}
+            <g id="module-groups">
+              {(['macro', 'micro'] as const).map((tier) =>
+                modules
+                  .filter((m) => m.tier === tier)
+                  .map((mod) => {
+                    const activeMembers = mod.nodeIds
+                      .filter((id) => snapshot.nodeStates.has(id))
+                      .map((id) => nodeMap.get(id))
+                      .filter((n): n is TopologyNode => Boolean(n));
+
+                    if (tier === 'macro' && activeMembers.length === 0) return null;
+                    if (tier === 'micro' && activeMembers.length < 2) return null;
+
+                    const pad =
+                      tier === 'macro' ? (isGlobal ? 26 : 20) : isGlobal ? 15 : 13;
+                    const bottomExtra =
+                      tier === 'macro' ? (isGlobal ? 9 : 8) : isGlobal ? 8 : 6;
+
+                    const hull = buildModuleHull(
+                      activeMembers.map((n) => {
+                        const pt = getPos(n);
+                        return { x: pt.x, y: pt.y, r: isGlobal ? getGlobalRadius(n) : 7 };
+                      }),
+                      pad,
+                      bottomExtra,
+                    );
+                    if (!hull) return null;
+
+                    const groupColor = isActionErr ? '#ef4444' : mod.color;
+
+                    if (tier === 'macro') {
+                      const badgeW = Math.max(92, mod.label.length * 6.8 + 24);
+                      const badgeY = Math.max(11, hull.minY);
+                      return (
+                        <g key={mod.id}>
+                          <path
+                            d={hull.path}
+                            fill={groupColor}
+                            fillOpacity={0.042}
+                            stroke={groupColor}
+                            strokeOpacity={0.32}
+                            strokeWidth={1.3}
+                            strokeDasharray="6 4"
+                          />
+                          <g transform={`translate(${hull.topX.toFixed(1)}, ${badgeY.toFixed(1)})`}>
+                            <rect
+                              x={-badgeW / 2}
+                              y={-9}
+                              width={badgeW}
+                              height={18}
+                              rx={5}
+                              fill="#07131e"
+                              fillOpacity={0.92}
+                              stroke={groupColor}
+                              strokeOpacity={0.48}
+                              strokeWidth={1}
+                            />
+                            <circle cx={-badgeW / 2 + 10} cy={0} r={2.6} fill={groupColor} />
+                            <text
+                              x={6}
+                              y={3.5}
+                              textAnchor="middle"
+                              fontSize={10}
+                              fontWeight={700}
+                              fontFamily="ui-monospace, SFMono-Regular, monospace"
+                              letterSpacing="0.05em"
+                              fill={groupColor}
+                            >
+                              {mod.label}
+                            </text>
+                          </g>
+                        </g>
+                      );
+                    }
+
+                    // Micro submodule nested inside macro
+                    return (
+                      <g key={mod.id}>
+                        <path
+                          d={hull.path}
+                          fill={groupColor}
+                          fillOpacity={0.075}
+                          stroke={groupColor}
+                          strokeOpacity={0.42}
+                          strokeWidth={1.1}
+                        />
+                        <text
+                          x={hull.topX}
+                          y={hull.minY + 9.5}
+                          textAnchor="middle"
+                          fontSize={9.5}
+                          fontWeight={600}
+                          fontFamily="ui-monospace, SFMono-Regular, monospace"
+                          fill={groupColor}
+                          opacity={0.86}
+                        >
+                          {mod.label}
+                        </text>
+                      </g>
+                    );
+                  }),
+              )}
+            </g>
+
             {/* 1. DORMANT GRAY AXON FIBERS (All inactive edges stay strictly gray) */}
             <g id="dormant-gray-edges">
               {/* Root fan-out guides to entry UI components (gray unless traversed) */}
@@ -379,7 +596,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                     other.hops.map((hop) => {
                       const fromPt =
                         hop.from === 'ROOT'
-                          ? { x: 185, y: other.globalOriginY }
+                          ? { x: GLOBAL_ORIGIN_X, y: other.globalOriginY }
                           : nodeMap.get(hop.from)
                             ? getPos(nodeMap.get(hop.from)!)
                             : null;
@@ -428,6 +645,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                 const isSelected = selectedNodeId === node.id;
 
                 if (isGlobal) {
+                  const r = getGlobalRadius(node);
                   return (
                     <g
                       key={`dormant-g-${node.id}`}
@@ -438,7 +656,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                       <circle
                         cx={pt.x}
                         cy={pt.y}
-                        r={node.globalRadius}
+                        r={r}
                         fill={DORMANT_GRAY.globalOrbFill}
                         fillOpacity={0.34}
                         stroke={isSelected ? '#94a3b8' : DORMANT_GRAY.globalOrbStroke}
@@ -448,7 +666,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                       {showDormantLabels && (
                         <text
                           x={pt.x}
-                          y={pt.y + node.globalRadius + 14}
+                          y={pt.y + r + 14}
                           textAnchor="middle"
                           fontSize={12}
                           fontFamily="ui-monospace, SFMono-Regular, monospace"
@@ -526,7 +744,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                 if (hopState.phase === 'firing') {
                   const p = hopState.progress;
                   const traveledD = bezierToSvgPath(sliceCubicBezier(fullBezier, 0, p));
-                  const tailStart = Math.max(0, p - 0.34);
+                  const tailStart = Math.max(0, p - 0.65);
                   const tailD = bezierToSvgPath(sliceCubicBezier(fullBezier, tailStart, p));
                   const headPt = sampleCubicBezier(fullBezier, p);
                   const tangent = sampleCubicBezierTangent(fullBezier, p);
@@ -545,41 +763,36 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                         opacity={0.82}
                         filter="url(#discharge-bloom)"
                       />
-                      {/* Neurotransmitter action-potential wake */}
+                      {/* Long neurotransmitter action-potential wake */}
                       <path
                         d={tailD}
                         fill="none"
                         stroke={pulseAuraColor}
-                        strokeWidth={5.2}
+                        strokeWidth={7}
                         strokeLinecap="round"
-                        opacity={0.45}
+                        opacity={0.35}
                         filter="url(#soft-aura)"
                       />
                       <path
                         d={tailD}
                         fill="none"
                         stroke={pulseBodyColor}
-                        strokeWidth={2.6}
+                        strokeWidth={3.0}
                         strokeLinecap="round"
-                        opacity={0.9}
+                        opacity={0.85}
                         filter="url(#discharge-bloom)"
                       />
                       {/* Crisp elliptical neurotransmitter vesicle head */}
                       <g transform={`translate(${headPt.x.toFixed(2)}, ${headPt.y.toFixed(2)}) rotate(${headAngleDeg.toFixed(2)})`}>
-                        <ellipse cx={0} cy={0} rx={13} ry={5.5} fill={`url(#${haloGradId})`} />
-                        <ellipse cx={0} cy={0} rx={6.4} ry={2.4} fill={`url(#${coreGradId})`} />
-                        <ellipse cx={0.6} cy={0} rx={2.5} ry={1.15} fill="#ffffff" opacity={0.98} />
+                        <ellipse cx={0} cy={0} rx={12} ry={5} fill={`url(#${haloGradId})`} />
+                        <ellipse cx={0} cy={0} rx={6} ry={2.2} fill={`url(#${coreGradId})`} />
+                        <ellipse cx={0.6} cy={0} rx={2.4} ry={1.05} fill="#ffffff" opacity={0.98} />
                       </g>
                     </g>
                   );
                 }
 
-                // phase === 'fired': uniform-speed, evenly-spaced crisp neurotransmitter capsules
-                const axonPathId = `axon-${scale}-${activeAction.id}-${hop.id}`;
-                const arcLen = estimateCubicBezierLength(fullBezier);
-                const durSec = Math.max(0.85, arcLen / 115);
-                const pulseCount = Math.max(2, Math.round(arcLen / 95));
-                const durStr = `${durSec.toFixed(3)}s`;
+                // phase === 'fired': calm illuminated axon base; single low-frequency wave travels on top
                 const midX = (fromPt.x + toPt.x) / 2;
                 const midY = (fromPt.y + toPt.y) / 2 - 12;
 
@@ -587,36 +800,8 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                   <g key={`fired-${scale}-${activeAction.id}-${hop.id}`}>
                     {/* Cool axon sheath & inner membrane */}
                     <path d={fullD} fill="none" stroke={signalColor} strokeWidth={5} opacity={0.16} filter="url(#soft-aura)" />
-                    <path id={axonPathId} d={fullD} fill="none" stroke={signalColor} strokeWidth={2.0} opacity={0.82} />
+                    <path d={fullD} fill="none" stroke={signalColor} strokeWidth={2.0} opacity={0.82} />
                     <path d={fullD} fill="none" stroke={cometCoreColor} strokeWidth={0.75} opacity={0.4} />
-                    {/* Regular, tangent-aligned neurotransmitter capsules */}
-                    {Array.from({ length: pulseCount }, (_, i) => {
-                      const beginStr = `${(-((i / pulseCount) * durSec)).toFixed(3)}s`;
-                      return (
-                        <g key={i}>
-                          <ellipse cx={0} cy={0} rx={11.5} ry={4.6} fill={`url(#${haloGradId})`} />
-                          <ellipse cx={0} cy={0} rx={5.4} ry={2.05} fill={`url(#${coreGradId})`} />
-                          <ellipse cx={0.5} cy={0} rx={2.1} ry={0.95} fill="#ffffff" opacity={0.96} />
-                          <animateMotion
-                            dur={durStr}
-                            begin={beginStr}
-                            repeatCount="indefinite"
-                            rotate="auto"
-                            calcMode="linear"
-                          >
-                            <mpath href={`#${axonPathId}`} />
-                          </animateMotion>
-                          <animate
-                            attributeName="opacity"
-                            values="0;1;1;0"
-                            keyTimes="0;0.1;0.9;1"
-                            dur={durStr}
-                            begin={beginStr}
-                            repeatCount="indefinite"
-                          />
-                        </g>
-                      );
-                    })}
                     {showPayloads && (
                       <g transform={`translate(${midX}, ${midY})`}>
                         <rect
@@ -645,6 +830,29 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                   </g>
                 );
               })}
+
+              {/* Single end-to-end long neurotransmitter wave (duplicates at forks) */}
+              <SustainedNeuroWave
+                actionId={activeAction.id}
+                isActive={snapshot.isComplete}
+                speed={speed}
+                hopBeziers={activeAction.hops.flatMap((hop) => {
+                  const fromPt =
+                    hop.from === 'ROOT'
+                      ? rootPos
+                      : nodeMap.get(hop.from)
+                        ? getPos(nodeMap.get(hop.from)!)
+                        : null;
+                  const toNode = nodeMap.get(hop.to);
+                  if (!fromPt || !toNode) return [];
+                  return [{ hop, bezier: makeAxonBezier(fromPt, getPos(toNode)) }];
+                })}
+                pulseAuraColor={pulseAuraColor}
+                pulseBodyColor={pulseBodyColor}
+                pulseCoreColor={pulseCoreColor}
+                haloGradId={haloGradId}
+                coreGradId={coreGradId}
+              />
             </g>
 
             {/* 4. IGNITED / DEPOLARIZED TARGET SOMA NODES */}
@@ -658,7 +866,8 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                 const isErrNode = nodeState.isErrorOrigin;
                 const activeFill = isActionErr ? '#ef4444' : isGlobal ? node.activeColor : '#38bdf8';
                 const flash = nodeState.flashIntensity;
-                const rippleR = (isGlobal ? node.globalRadius : 7) + nodeState.rippleProgress * 22;
+                const gRadius = getGlobalRadius(node);
+                const rippleR = (isGlobal ? gRadius : 7) + nodeState.rippleProgress * (22 * radiusScale);
                 const rippleOpacity = Math.max(0, 0.92 * (1 - nodeState.rippleProgress));
 
                 if (isGlobal) {
@@ -685,7 +894,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                       <circle
                         cx={pt.x}
                         cy={pt.y}
-                        r={node.globalRadius + 7 + flash * 8}
+                        r={gRadius + 5 * radiusScale + flash * 6 * radiusScale}
                         fill={activeFill}
                         opacity={0.22 + flash * 0.32}
                         filter="url(#soft-aura)"
@@ -694,11 +903,11 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                       <circle
                         cx={pt.x}
                         cy={pt.y}
-                        r={node.globalRadius + flash * 2.5}
+                        r={gRadius + flash * 2}
                         fill={activeFill}
                         fillOpacity={0.86}
                         stroke={isSelected || flash > 0.3 ? '#ffffff' : '#bae6fd'}
-                        strokeWidth={isSelected ? 2.6 : 1.5}
+                        strokeWidth={isSelected ? 2.2 : 1.3}
                         filter="url(#discharge-bloom)"
                       />
                       {/* White depolarization core flash on spike arrival */}
@@ -706,16 +915,16 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                         <circle
                           cx={pt.x}
                           cy={pt.y}
-                          r={node.globalRadius * 0.65}
+                          r={gRadius * 0.65}
                           fill="#ffffff"
                           opacity={flash * 0.85}
                         />
                       )}
                       <text
                         x={pt.x}
-                        y={pt.y + node.globalRadius + 16}
+                        y={pt.y + gRadius + 12}
                         textAnchor="middle"
-                        fontSize={12}
+                        fontSize={nodeFontSize}
                         fontWeight={600}
                         fontFamily="ui-monospace, SFMono-Regular, monospace"
                         fill="#f8fafc"
@@ -724,10 +933,10 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                       </text>
                       {isErrNode && (
                         <>
-                          <rect x={pt.x - 22} y={pt.y - node.globalRadius - 22} width={44} height={18} rx={4} fill="#ef4444" />
+                          <rect x={pt.x - 22} y={pt.y - gRadius - 22} width={44} height={18} rx={4} fill="#ef4444" />
                           <text
                             x={pt.x}
-                            y={pt.y - node.globalRadius - 9}
+                            y={pt.y - gRadius - 9}
                             textAnchor="middle"
                             fontSize={12}
                             fontWeight={700}
@@ -838,16 +1047,16 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                       onDoubleClick={() => onDrillToLocal(a.id)}
                     >
                       <circle
-                        cx={185}
+                        cx={GLOBAL_ORIGIN_X}
                         cy={a.globalOriginY}
-                        r={20}
+                        r={+(20 * originScale).toFixed(1)}
                         fill={DORMANT_GRAY.globalOrbFill}
                         fillOpacity={0.55}
                         stroke={DORMANT_GRAY.nodeStroke}
                         strokeWidth={1.5}
                       />
                       <text
-                        x={152}
+                        x={GLOBAL_ORIGIN_X - 30}
                         y={a.globalOriginY - 3}
                         textAnchor="end"
                         fontSize={12}
@@ -857,7 +1066,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                         {a.domain}
                       </text>
                       <text
-                        x={152}
+                        x={GLOBAL_ORIGIN_X - 30}
                         y={a.globalOriginY + 13}
                         textAnchor="end"
                         fontSize={12}
@@ -873,7 +1082,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
               {(() => {
                 const rs = snapshot.rootState;
                 const originFill = isActionErr ? '#ef4444' : '#f59e0b';
-                const baseR = isGlobal ? 23 : 11;
+                const baseR = isGlobal ? +(23 * originScale).toFixed(1) : 11;
                 const rippleR = baseR + rs.rippleProgress * 26;
                 const rippleOpacity = Math.max(0, 0.9 * (1 - rs.rippleProgress));
 

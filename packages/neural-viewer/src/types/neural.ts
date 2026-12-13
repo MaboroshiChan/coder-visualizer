@@ -28,6 +28,17 @@ export interface TopologyEdge {
   to: string;
 }
 
+export type ModuleTier = 'macro' | 'micro';
+
+export interface TopologyModule {
+  id: string;
+  label: string;
+  tier: ModuleTier;
+  color: string;
+  nodeIds: string[];
+  parentId?: string;
+}
+
 export interface ActionHop {
   id: string;
   /** 'ROOT' represents the triggering action origin node */

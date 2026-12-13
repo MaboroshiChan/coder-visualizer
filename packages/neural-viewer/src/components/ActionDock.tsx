@@ -56,7 +56,7 @@ export const ActionDock: React.FC<ActionDockProps> = ({
       <div className="text-xs font-mono text-slate-500 hidden lg:block">
         {scale === 'global'
           ? '未命中节点与连线保持冷灰 · 点击原点触发放电波前 · 双击下钻局部视图'
-          : '点阵示波器切片 · ⌘/Ctrl+滚轮缩放 · 拖拽画布平移'}
+          : '点阵示波器切片 · 拖拽节点查看弹簧联动'}
       </div>
     </div>
   );
