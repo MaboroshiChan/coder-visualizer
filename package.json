@@ -1,0 +1,10 @@
+{
+  "name": "code-visualizer",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "npm --prefix packages/neural-viewer run dev",
+    "build": "npm --prefix packages/neural-viewer run build",
+    "typecheck": "npm --prefix packages/neural-viewer run typecheck"
+  }
+}
