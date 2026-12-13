@@ -2,8 +2,10 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { DORMANT_GRAY } from '../data/mockTopology';
 import {
   bezierToSvgPath,
+  estimateCubicBezierLength,
   makeAxonBezier,
   sampleCubicBezier,
+  sampleCubicBezierTangent,
   sliceCubicBezier,
   type DischargeSnapshot,
 } from '../engine/discharge';
@@ -45,6 +47,10 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
   const isActionErr = activeAction.status === 'error';
   const signalColor = isActionErr ? '#ef4444' : activeAction.signalColor;
   const cometCoreColor = isActionErr ? '#fecaca' : '#e0f2fe';
+  const pulseAuraColor = isActionErr ? '#dc2626' : '#f97316';
+  const pulseBodyColor = isActionErr ? '#f87171' : '#fb923c';
+  const haloGradId = isActionErr ? 'neuro-halo-error' : 'neuro-halo-normal';
+  const coreGradId = isActionErr ? 'neuro-core-error' : 'neuro-core-normal';
 
   // Pan & zoom state
   const [zoom, setZoom] = useState(1);
@@ -318,6 +324,28 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
             <filter id="soft-aura" x="-80%" y="-80%" width="260%" height="260%">
               <feGaussianBlur stdDeviation="8.5" />
             </filter>
+            <radialGradient id="neuro-halo-normal" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#fb923c" stopOpacity="0.88" />
+              <stop offset="45%" stopColor="#f97316" stopOpacity="0.4" />
+              <stop offset="100%" stopColor="#f97316" stopOpacity="0" />
+            </radialGradient>
+            <radialGradient id="neuro-core-normal" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#ffffff" stopOpacity="1" />
+              <stop offset="45%" stopColor="#fef3c7" stopOpacity="0.95" />
+              <stop offset="82%" stopColor="#fb923c" stopOpacity="0.55" />
+              <stop offset="100%" stopColor="#fb923c" stopOpacity="0" />
+            </radialGradient>
+            <radialGradient id="neuro-halo-error" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#f87171" stopOpacity="0.88" />
+              <stop offset="45%" stopColor="#ef4444" stopOpacity="0.4" />
+              <stop offset="100%" stopColor="#dc2626" stopOpacity="0" />
+            </radialGradient>
+            <radialGradient id="neuro-core-error" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#ffffff" stopOpacity="1" />
+              <stop offset="45%" stopColor="#fee2e2" stopOpacity="0.95" />
+              <stop offset="82%" stopColor="#f87171" stopOpacity="0.55" />
+              <stop offset="100%" stopColor="#ef4444" stopOpacity="0" />
+            </radialGradient>
           </defs>
 
           <g transform={`translate(${pan.x}, ${pan.y}) scale(${zoom})`} style={{ transformOrigin: '560px 260px' }}>
@@ -501,52 +529,94 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                   const tailStart = Math.max(0, p - 0.34);
                   const tailD = bezierToSvgPath(sliceCubicBezier(fullBezier, tailStart, p));
                   const headPt = sampleCubicBezier(fullBezier, p);
+                  const tangent = sampleCubicBezierTangent(fullBezier, p);
+                  const headAngleDeg = (Math.atan2(tangent.y, tangent.x) * 180) / Math.PI;
 
                   return (
                     <g key={`firing-${hop.id}`}>
                       {/* Faint pre-charge axon guide */}
-                      <path d={fullD} fill="none" stroke={signalColor} strokeWidth={1.5} opacity={0.18} />
-                      {/* Illuminated traversed path */}
+                      <path d={fullD} fill="none" stroke={signalColor} strokeWidth={1.5} opacity={0.16} />
+                      {/* Illuminated cool axon membrane */}
                       <path
                         d={traveledD}
                         fill="none"
                         stroke={signalColor}
-                        strokeWidth={2.6}
-                        opacity={0.78}
+                        strokeWidth={2.2}
+                        opacity={0.82}
                         filter="url(#discharge-bloom)"
                       />
-                      {/* Hot plasma comet tail */}
+                      {/* Neurotransmitter action-potential wake */}
                       <path
                         d={tailD}
                         fill="none"
-                        stroke={cometCoreColor}
-                        strokeWidth={3.2}
+                        stroke={pulseAuraColor}
+                        strokeWidth={5.2}
                         strokeLinecap="round"
+                        opacity={0.45}
+                        filter="url(#soft-aura)"
+                      />
+                      <path
+                        d={tailD}
+                        fill="none"
+                        stroke={pulseBodyColor}
+                        strokeWidth={2.6}
+                        strokeLinecap="round"
+                        opacity={0.9}
                         filter="url(#discharge-bloom)"
                       />
-                      {/* Bright electrical action-potential head */}
-                      <circle cx={headPt.x} cy={headPt.y} r={9} fill={signalColor} opacity={0.35} filter="url(#soft-aura)" />
-                      <circle cx={headPt.x} cy={headPt.y} r={4.2} fill="#ffffff" filter="url(#discharge-bloom)" />
+                      {/* Crisp elliptical neurotransmitter vesicle head */}
+                      <g transform={`translate(${headPt.x.toFixed(2)}, ${headPt.y.toFixed(2)}) rotate(${headAngleDeg.toFixed(2)})`}>
+                        <ellipse cx={0} cy={0} rx={13} ry={5.5} fill={`url(#${haloGradId})`} />
+                        <ellipse cx={0} cy={0} rx={6.4} ry={2.4} fill={`url(#${coreGradId})`} />
+                        <ellipse cx={0.6} cy={0} rx={2.5} ry={1.15} fill="#ffffff" opacity={0.98} />
+                      </g>
                     </g>
                   );
                 }
 
-                // phase === 'fired': stays illuminated with subtle synaptic current flow
+                // phase === 'fired': uniform-speed, evenly-spaced crisp neurotransmitter capsules
+                const axonPathId = `axon-${scale}-${activeAction.id}-${hop.id}`;
+                const arcLen = estimateCubicBezierLength(fullBezier);
+                const durSec = Math.max(0.85, arcLen / 115);
+                const pulseCount = Math.max(2, Math.round(arcLen / 95));
+                const durStr = `${durSec.toFixed(3)}s`;
                 const midX = (fromPt.x + toPt.x) / 2;
                 const midY = (fromPt.y + toPt.y) / 2 - 12;
+
                 return (
-                  <g key={`fired-${hop.id}`}>
-                    <path d={fullD} fill="none" stroke={signalColor} strokeWidth={5.5} opacity={0.16} filter="url(#discharge-bloom)" />
-                    <path d={fullD} fill="none" stroke={signalColor} strokeWidth={2.3} opacity={0.92} />
-                    <path
-                      d={fullD}
-                      fill="none"
-                      stroke={cometCoreColor}
-                      strokeWidth={1.8}
-                      strokeLinecap="round"
-                      opacity={0.78}
-                      className="animate-dash-march"
-                    />
+                  <g key={`fired-${scale}-${activeAction.id}-${hop.id}`}>
+                    {/* Cool axon sheath & inner membrane */}
+                    <path d={fullD} fill="none" stroke={signalColor} strokeWidth={5} opacity={0.16} filter="url(#soft-aura)" />
+                    <path id={axonPathId} d={fullD} fill="none" stroke={signalColor} strokeWidth={2.0} opacity={0.82} />
+                    <path d={fullD} fill="none" stroke={cometCoreColor} strokeWidth={0.75} opacity={0.4} />
+                    {/* Regular, tangent-aligned neurotransmitter capsules */}
+                    {Array.from({ length: pulseCount }, (_, i) => {
+                      const beginStr = `${(-((i / pulseCount) * durSec)).toFixed(3)}s`;
+                      return (
+                        <g key={i}>
+                          <ellipse cx={0} cy={0} rx={11.5} ry={4.6} fill={`url(#${haloGradId})`} />
+                          <ellipse cx={0} cy={0} rx={5.4} ry={2.05} fill={`url(#${coreGradId})`} />
+                          <ellipse cx={0.5} cy={0} rx={2.1} ry={0.95} fill="#ffffff" opacity={0.96} />
+                          <animateMotion
+                            dur={durStr}
+                            begin={beginStr}
+                            repeatCount="indefinite"
+                            rotate="auto"
+                            calcMode="linear"
+                          >
+                            <mpath href={`#${axonPathId}`} />
+                          </animateMotion>
+                          <animate
+                            attributeName="opacity"
+                            values="0;1;1;0"
+                            keyTimes="0;0.1;0.9;1"
+                            dur={durStr}
+                            begin={beginStr}
+                            repeatCount="indefinite"
+                          />
+                        </g>
+                      );
+                    })}
                     {showPayloads && (
                       <g transform={`translate(${midX}, ${midY})`}>
                         <rect

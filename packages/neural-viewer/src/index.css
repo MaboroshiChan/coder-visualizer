@@ -35,17 +35,6 @@
   backdrop-filter: blur(12px);
 }
 
-@keyframes dash-march {
-  to {
-    stroke-dashoffset: -36;
-  }
-}
-
-.animate-dash-march {
-  stroke-dasharray: 8 10;
-  animation: dash-march 0.85s linear infinite;
-}
-
 @keyframes err-breathe {
   0%,
   100% {

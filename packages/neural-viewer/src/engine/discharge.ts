@@ -69,6 +69,37 @@ export function sampleCubicBezier(b: CubicBezier, t: number): Point2D {
 }
 
 /**
+ * Returns the tangent vector of a cubic Bezier at parameter t.
+ */
+export function sampleCubicBezierTangent(b: CubicBezier, t: number): Point2D {
+  const u = Math.max(0, Math.min(1, t));
+  const omt = 1 - u;
+  const dx =
+    3 * omt * omt * (b.p1.x - b.p0.x) +
+    6 * omt * u * (b.p2.x - b.p1.x) +
+    3 * u * u * (b.p3.x - b.p2.x);
+  const dy =
+    3 * omt * omt * (b.p1.y - b.p0.y) +
+    6 * omt * u * (b.p2.y - b.p1.y) +
+    3 * u * u * (b.p3.y - b.p2.y);
+  return { x: dx, y: dy };
+}
+
+/**
+ * Approximates the arc length of a cubic Bezier in SVG user units.
+ */
+export function estimateCubicBezierLength(b: CubicBezier, steps = 12): number {
+  let len = 0;
+  let prev = b.p0;
+  for (let i = 1; i <= steps; i++) {
+    const pt = sampleCubicBezier(b, i / steps);
+    len += Math.hypot(pt.x - prev.x, pt.y - prev.y);
+    prev = pt;
+  }
+  return len;
+}
+
+/**
  * Splits a cubic Bezier at parameter t (De Casteljau) and returns [left, right].
  */
 function splitBezierAt(b: CubicBezier, t: number): [CubicBezier, CubicBezier] {
