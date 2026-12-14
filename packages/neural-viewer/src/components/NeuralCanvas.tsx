@@ -13,7 +13,7 @@ import { buildModuleHull } from '../engine/hulls';
 import { createPhysicsState, stepPhysics, type PhysicsNode, type SpringLink } from '../engine/physics';
 import type { ActionHop, NeuralAction, Point2D, ScaleMode, TopologyEdge, TopologyModule, TopologyNode } from '../types/neural';
 
-const GLOBAL_ORIGIN_X = 165;
+const GLOBAL_ORIGIN_X = 210;
 
 const WAVE_TIME_SCALE = 1.85;
 const TAIL_RAW_MS = 460;
@@ -197,6 +197,7 @@ interface NeuralCanvasProps {
   snapshot: DischargeSnapshot;
   speed?: number;
   selectedNodeId: string;
+  focusedHopId?: string | null;
   showPayloads: boolean;
   showDormantLabels: boolean;
   onSelectNode: (nodeId: string) => void;
@@ -215,6 +216,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
   snapshot,
   speed = 1,
   selectedNodeId,
+  focusedHopId = null,
   showPayloads,
   showDormantLabels,
   onSelectNode,
@@ -227,14 +229,15 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
 
   // Clamped adaptive node compression: when node count grows, shrink circles proportionally and pack tightly at 1:1
   const radiusScale = isGlobal
-    ? Math.max(0.48, Math.min(1, Math.sqrt(36 / Math.max(1, nodes.length))))
+    ? Math.max(0.45, Math.min(1, Math.sqrt(24 / Math.max(1, nodes.length))))
     : 1;
   const getGlobalRadius = useCallback(
-    (node: TopologyNode) => Math.max(6.5, +(node.globalRadius * radiusScale).toFixed(1)),
+    (node: TopologyNode) => Math.max(5.5, +(node.globalRadius * radiusScale).toFixed(1)),
     [radiusScale],
   );
-  const originScale = Math.max(0.72, radiusScale);
-  const nodeFontSize = radiusScale < 0.8 ? 11 : 12;
+  const originScale = Math.max(0.42, Math.min(radiusScale, 7.5 / Math.max(1, actions.length)));
+  const originFontSize = actions.length > 8 ? 10 : 12;
+  const nodeFontSize = radiusScale < 0.85 ? 10.5 : 11.5;
 
   const signalColor = isActionErr ? '#ef4444' : activeAction.signalColor;
   const cometCoreColor = isActionErr ? '#fecaca' : '#e0f2fe';
@@ -421,7 +424,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
       >
         <svg
           ref={svgRef}
-          className="w-full h-full max-w-[1180px] min-w-[780px]"
+          className="w-full h-full max-w-[1180px] min-w-0"
           viewBox="0 0 1120 520"
           xmlns="http://www.w3.org/2000/svg"
         >
@@ -795,6 +798,7 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                 // phase === 'fired': calm illuminated axon base; single low-frequency wave travels on top
                 const midX = (fromPt.x + toPt.x) / 2;
                 const midY = (fromPt.y + toPt.y) / 2 - 12;
+                const isFocusedHop = focusedHopId === hop.id;
 
                 return (
                   <g key={`fired-${scale}-${activeAction.id}-${hop.id}`}>
@@ -802,6 +806,16 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                     <path d={fullD} fill="none" stroke={signalColor} strokeWidth={5} opacity={0.16} filter="url(#soft-aura)" />
                     <path d={fullD} fill="none" stroke={signalColor} strokeWidth={2.0} opacity={0.82} />
                     <path d={fullD} fill="none" stroke={cometCoreColor} strokeWidth={0.75} opacity={0.4} />
+                    {isFocusedHop && (
+                      <path
+                        d={fullD}
+                        fill="none"
+                        stroke="#fde68a"
+                        strokeWidth={3.0}
+                        opacity={0.95}
+                        filter="url(#discharge-bloom)"
+                      />
+                    )}
                     {showPayloads && (
                       <g transform={`translate(${midX}, ${midY})`}>
                         <rect
@@ -1056,20 +1070,20 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                         strokeWidth={1.5}
                       />
                       <text
-                        x={GLOBAL_ORIGIN_X - 30}
-                        y={a.globalOriginY - 3}
+                        x={GLOBAL_ORIGIN_X - 22}
+                        y={a.globalOriginY - 2}
                         textAnchor="end"
-                        fontSize={12}
+                        fontSize={originFontSize}
                         fontWeight={600}
                         fill={DORMANT_GRAY.textPrimary}
                       >
                         {a.domain}
                       </text>
                       <text
-                        x={GLOBAL_ORIGIN_X - 30}
-                        y={a.globalOriginY + 13}
+                        x={GLOBAL_ORIGIN_X - 22}
+                        y={a.globalOriginY + 10}
                         textAnchor="end"
-                        fontSize={12}
+                        fontSize={originFontSize}
                         fontFamily="ui-monospace, SFMono-Regular, monospace"
                         fill={DORMANT_GRAY.textSecondary}
                       >
@@ -1122,20 +1136,20 @@ export const NeuralCanvas: React.FC<NeuralCanvasProps> = ({
                     {isGlobal ? (
                       <>
                         <text
-                          x={rootPos.x - 34}
-                          y={rootPos.y - 3}
+                          x={rootPos.x - 24}
+                          y={rootPos.y - 2}
                           textAnchor="end"
-                          fontSize={12}
+                          fontSize={originFontSize}
                           fontWeight={700}
                           fill="#f8fafc"
                         >
                           {activeAction.domain}
                         </text>
                         <text
-                          x={rootPos.x - 34}
-                          y={rootPos.y + 14}
+                          x={rootPos.x - 24}
+                          y={rootPos.y + 11}
                           textAnchor="end"
-                          fontSize={12}
+                          fontSize={originFontSize}
                           fontFamily="ui-monospace, SFMono-Regular, monospace"
                           fill={isActionErr ? '#fca5a5' : '#fde68a'}
                         >

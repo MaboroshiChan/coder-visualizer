@@ -1,0 +1,1378 @@
+{
+  "version": 1,
+  "projectName": "rust-finance",
+  "granularity": "crate",
+  "generatedAt": "2026-12-13T08:41:21.619Z",
+  "nodes": [
+    {
+      "id": "crate_daemon",
+      "label": "daemon",
+      "uri": "rust://crates/daemon",
+      "layer": "ui",
+      "globalPos": {
+        "x": 341,
+        "y": 48
+      },
+      "globalRadius": 13,
+      "localPos": {
+        "x": 470,
+        "y": 48
+      },
+      "activeColor": "#38bdf8"
+    },
+    {
+      "id": "crate_benchmarks",
+      "label": "benchmarks",
+      "uri": "rust://benchmarks",
+      "layer": "ui",
+      "globalPos": {
+        "x": 359,
+        "y": 154
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 470,
+        "y": 154
+      },
+      "activeColor": "#38bdf8"
+    },
+    {
+      "id": "crate_tui",
+      "label": "tui",
+      "uri": "rust://crates/tui",
+      "layer": "ui",
+      "globalPos": {
+        "x": 341,
+        "y": 260
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 470,
+        "y": 260
+      },
+      "activeColor": "#38bdf8"
+    },
+    {
+      "id": "crate_dashboard",
+      "label": "dashboard",
+      "uri": "rust://crates/dashboard",
+      "layer": "ui",
+      "globalPos": {
+        "x": 359,
+        "y": 366
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 470,
+        "y": 366
+      },
+      "activeColor": "#38bdf8"
+    },
+    {
+      "id": "crate_web",
+      "label": "web",
+      "uri": "rust://crates/web",
+      "layer": "ui",
+      "globalPos": {
+        "x": 341,
+        "y": 472
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 470,
+        "y": 472
+      },
+      "activeColor": "#38bdf8"
+    },
+    {
+      "id": "crate_exchange",
+      "label": "exchange",
+      "uri": "rust://crates/exchange",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 465,
+        "y": 48
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 564,
+        "y": 48
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "crate_polymarket",
+      "label": "polymarket",
+      "uri": "rust://crates/polymarket",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 465,
+        "y": 260
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 564,
+        "y": 260
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "crate_nasdaq",
+      "label": "nasdaq",
+      "uri": "rust://crates/nasdaq",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 465,
+        "y": 472
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 564,
+        "y": 472
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "crate_nyse",
+      "label": "nyse",
+      "uri": "rust://crates/nyse",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 580,
+        "y": 48
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 658,
+        "y": 48
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "crate_ingestion",
+      "label": "ingestion",
+      "uri": "rust://crates/ingestion",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 580,
+        "y": 260
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 658,
+        "y": 260
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "crate_event_bus",
+      "label": "event_bus",
+      "uri": "rust://crates/event_bus",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 580,
+        "y": 472
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 658,
+        "y": 472
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "crate_risk",
+      "label": "risk",
+      "uri": "rust://crates/risk",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 686,
+        "y": 48
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 753,
+        "y": 48
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_compliance",
+      "label": "compliance",
+      "uri": "rust://crates/compliance",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 704,
+        "y": 154
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 753,
+        "y": 154
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_model",
+      "label": "model",
+      "uri": "rust://crates/model",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 686,
+        "y": 260
+      },
+      "globalRadius": 9,
+      "localPos": {
+        "x": 753,
+        "y": 260
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_pricing",
+      "label": "pricing",
+      "uri": "rust://crates/pricing",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 704,
+        "y": 366
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 753,
+        "y": 366
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_signals",
+      "label": "signals",
+      "uri": "rust://crates/signals",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 686,
+        "y": 472
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 753,
+        "y": 472
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_feature",
+      "label": "feature",
+      "uri": "rust://crates/feature",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 810,
+        "y": 48
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 847,
+        "y": 48
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_oms",
+      "label": "oms",
+      "uri": "rust://crates/oms",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 810,
+        "y": 189
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 847,
+        "y": 189
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_strategy",
+      "label": "strategy",
+      "uri": "rust://crates/strategy",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 810,
+        "y": 331
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 847,
+        "y": 331
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_execution",
+      "label": "execution",
+      "uri": "rust://crates/execution",
+      "layer": "cmd",
+      "globalPos": {
+        "x": 810,
+        "y": 472
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 847,
+        "y": 472
+      },
+      "activeColor": "#34d399"
+    },
+    {
+      "id": "crate_alerts",
+      "label": "alerts",
+      "uri": "rust://crates/alerts",
+      "layer": "svc",
+      "globalPos": {
+        "x": 916,
+        "y": 48
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 941,
+        "y": 48
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_ml",
+      "label": "ml",
+      "uri": "rust://crates/ml",
+      "layer": "svc",
+      "globalPos": {
+        "x": 934,
+        "y": 154
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 941,
+        "y": 154
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_tests",
+      "label": "tests",
+      "uri": "rust://crates/tests",
+      "layer": "svc",
+      "globalPos": {
+        "x": 916,
+        "y": 260
+      },
+      "globalRadius": 8,
+      "localPos": {
+        "x": 941,
+        "y": 260
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_ai",
+      "label": "ai",
+      "uri": "rust://crates/ai",
+      "layer": "svc",
+      "globalPos": {
+        "x": 934,
+        "y": 366
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 941,
+        "y": 366
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_knowledge_graph",
+      "label": "knowledge_graph",
+      "uri": "rust://crates/knowledge_graph",
+      "layer": "svc",
+      "globalPos": {
+        "x": 916,
+        "y": 472
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 941,
+        "y": 472
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_metrics_lib",
+      "label": "metrics_lib",
+      "uri": "rust://crates/metrics",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1031,
+        "y": 48
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 1035,
+        "y": 48
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_persistence",
+      "label": "persistence",
+      "uri": "rust://crates/persistence",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1049,
+        "y": 154
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 1035,
+        "y": 154
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_swarm_sim",
+      "label": "swarm_sim",
+      "uri": "rust://crates/swarm_sim",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1031,
+        "y": 260
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 1035,
+        "y": 260
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_exchange_core",
+      "label": "exchange-core",
+      "uri": "rust://crates/exchange-core",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1049,
+        "y": 366
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 1035,
+        "y": 366
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "crate_common",
+      "label": "common",
+      "uri": "rust://crates/common",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1031,
+        "y": 472
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 1035,
+        "y": 472
+      },
+      "activeColor": "#10b981"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_crate_nasdaq_crate_exchange_core",
+      "from": "crate_nasdaq",
+      "to": "crate_exchange_core"
+    },
+    {
+      "id": "e_crate_nyse_crate_exchange_core",
+      "from": "crate_nyse",
+      "to": "crate_exchange_core"
+    },
+    {
+      "id": "e_crate_exchange_crate_common",
+      "from": "crate_exchange",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_exchange_crate_exchange_core",
+      "from": "crate_exchange",
+      "to": "crate_exchange_core"
+    },
+    {
+      "id": "e_crate_exchange_crate_execution",
+      "from": "crate_exchange",
+      "to": "crate_execution"
+    },
+    {
+      "id": "e_crate_exchange_crate_ingestion",
+      "from": "crate_exchange",
+      "to": "crate_ingestion"
+    },
+    {
+      "id": "e_crate_exchange_crate_nasdaq",
+      "from": "crate_exchange",
+      "to": "crate_nasdaq"
+    },
+    {
+      "id": "e_crate_exchange_crate_nyse",
+      "from": "crate_exchange",
+      "to": "crate_nyse"
+    },
+    {
+      "id": "e_crate_execution_crate_common",
+      "from": "crate_execution",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_execution_crate_ingestion",
+      "from": "crate_execution",
+      "to": "crate_ingestion"
+    },
+    {
+      "id": "e_crate_ingestion_crate_common",
+      "from": "crate_ingestion",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_feature_crate_common",
+      "from": "crate_feature",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_strategy_crate_common",
+      "from": "crate_strategy",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_model_crate_common",
+      "from": "crate_model",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_risk_crate_ai",
+      "from": "crate_risk",
+      "to": "crate_ai"
+    },
+    {
+      "id": "e_crate_risk_crate_common",
+      "from": "crate_risk",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_risk_crate_execution",
+      "from": "crate_risk",
+      "to": "crate_execution"
+    },
+    {
+      "id": "e_crate_risk_crate_swarm_sim",
+      "from": "crate_risk",
+      "to": "crate_swarm_sim"
+    },
+    {
+      "id": "e_crate_ai_crate_common",
+      "from": "crate_ai",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_ai_crate_event_bus",
+      "from": "crate_ai",
+      "to": "crate_event_bus"
+    },
+    {
+      "id": "e_crate_event_bus_crate_common",
+      "from": "crate_event_bus",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_daemon_crate_ai",
+      "from": "crate_daemon",
+      "to": "crate_ai"
+    },
+    {
+      "id": "e_crate_daemon_crate_common",
+      "from": "crate_daemon",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_daemon_crate_event_bus",
+      "from": "crate_daemon",
+      "to": "crate_event_bus"
+    },
+    {
+      "id": "e_crate_daemon_crate_execution",
+      "from": "crate_daemon",
+      "to": "crate_execution"
+    },
+    {
+      "id": "e_crate_daemon_crate_feature",
+      "from": "crate_daemon",
+      "to": "crate_feature"
+    },
+    {
+      "id": "e_crate_daemon_crate_ingestion",
+      "from": "crate_daemon",
+      "to": "crate_ingestion"
+    },
+    {
+      "id": "e_crate_daemon_crate_knowledge_graph",
+      "from": "crate_daemon",
+      "to": "crate_knowledge_graph"
+    },
+    {
+      "id": "e_crate_daemon_crate_metrics_lib",
+      "from": "crate_daemon",
+      "to": "crate_metrics_lib"
+    },
+    {
+      "id": "e_crate_daemon_crate_oms",
+      "from": "crate_daemon",
+      "to": "crate_oms"
+    },
+    {
+      "id": "e_crate_daemon_crate_persistence",
+      "from": "crate_daemon",
+      "to": "crate_persistence"
+    },
+    {
+      "id": "e_crate_daemon_crate_polymarket",
+      "from": "crate_daemon",
+      "to": "crate_polymarket"
+    },
+    {
+      "id": "e_crate_daemon_crate_risk",
+      "from": "crate_daemon",
+      "to": "crate_risk"
+    },
+    {
+      "id": "e_crate_daemon_crate_strategy",
+      "from": "crate_daemon",
+      "to": "crate_strategy"
+    },
+    {
+      "id": "e_crate_daemon_crate_swarm_sim",
+      "from": "crate_daemon",
+      "to": "crate_swarm_sim"
+    },
+    {
+      "id": "e_crate_oms_crate_common",
+      "from": "crate_oms",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_polymarket_crate_common",
+      "from": "crate_polymarket",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_polymarket_crate_event_bus",
+      "from": "crate_polymarket",
+      "to": "crate_event_bus"
+    },
+    {
+      "id": "e_crate_tui_crate_ai",
+      "from": "crate_tui",
+      "to": "crate_ai"
+    },
+    {
+      "id": "e_crate_tui_crate_common",
+      "from": "crate_tui",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_tui_crate_swarm_sim",
+      "from": "crate_tui",
+      "to": "crate_swarm_sim"
+    },
+    {
+      "id": "e_crate_web_crate_common",
+      "from": "crate_web",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_dashboard_crate_common",
+      "from": "crate_dashboard",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_dashboard_crate_event_bus",
+      "from": "crate_dashboard",
+      "to": "crate_event_bus"
+    },
+    {
+      "id": "e_crate_tests_crate_common",
+      "from": "crate_tests",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_ml_crate_common",
+      "from": "crate_ml",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_compliance_crate_common",
+      "from": "crate_compliance",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_alerts_crate_common",
+      "from": "crate_alerts",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_signals_crate_common",
+      "from": "crate_signals",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_pricing_crate_common",
+      "from": "crate_pricing",
+      "to": "crate_common"
+    },
+    {
+      "id": "e_crate_benchmarks_crate_exchange_core",
+      "from": "crate_benchmarks",
+      "to": "crate_exchange_core"
+    },
+    {
+      "id": "e_crate_benchmarks_crate_nasdaq",
+      "from": "crate_benchmarks",
+      "to": "crate_nasdaq"
+    },
+    {
+      "id": "e_crate_benchmarks_crate_nyse",
+      "from": "crate_benchmarks",
+      "to": "crate_nyse"
+    }
+  ],
+  "modules": [
+    {
+      "id": "macro_infra",
+      "label": "INFRA & CORE LIB",
+      "tier": "macro",
+      "color": "#10b981",
+      "nodeIds": [
+        "crate_common",
+        "crate_exchange_core",
+        "crate_ai",
+        "crate_swarm_sim",
+        "crate_knowledge_graph",
+        "crate_metrics_lib",
+        "crate_persistence",
+        "crate_tests",
+        "crate_ml",
+        "crate_alerts"
+      ]
+    },
+    {
+      "id": "macro_gateway",
+      "label": "FEED & EVENT BUS",
+      "tier": "macro",
+      "color": "#22d3ee",
+      "nodeIds": [
+        "crate_nasdaq",
+        "crate_nyse",
+        "crate_exchange",
+        "crate_ingestion",
+        "crate_event_bus",
+        "crate_polymarket"
+      ]
+    },
+    {
+      "id": "macro_core",
+      "label": "CORE TRADING & RISK",
+      "tier": "macro",
+      "color": "#34d399",
+      "nodeIds": [
+        "crate_execution",
+        "crate_feature",
+        "crate_strategy",
+        "crate_model",
+        "crate_risk",
+        "crate_oms",
+        "crate_compliance",
+        "crate_signals",
+        "crate_pricing"
+      ]
+    },
+    {
+      "id": "macro_entry",
+      "label": "ENTRY / SURFACE",
+      "tier": "macro",
+      "color": "#38bdf8",
+      "nodeIds": [
+        "crate_daemon",
+        "crate_tui",
+        "crate_web",
+        "crate_dashboard",
+        "crate_benchmarks"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "act_static_1",
+      "logNumber": 201,
+      "domain": "daemon",
+      "title": "daemon Dependency Flow",
+      "shortTitle": "daemon",
+      "triggerSource": "rust://crates/daemon",
+      "timestamp": "00:00:01.000",
+      "status": "ok",
+      "totalMs": 380,
+      "globalOriginY": 64,
+      "localRootY": 48,
+      "signalColor": "#38bdf8",
+      "hops": [
+        {
+          "id": "h_root_0",
+          "from": "ROOT",
+          "to": "crate_daemon",
+          "startMs": 0,
+          "durationMs": 140,
+          "payloadType": "Trigger -> daemon"
+        },
+        {
+          "id": "h_0_0",
+          "from": "crate_daemon",
+          "to": "crate_ai",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "daemon -> ai"
+        },
+        {
+          "id": "h_0_1",
+          "from": "crate_daemon",
+          "to": "crate_common",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "daemon -> common"
+        },
+        {
+          "id": "h_0_2",
+          "from": "crate_daemon",
+          "to": "crate_event_bus",
+          "startMs": 140,
+          "durationMs": 240,
+          "payloadType": "daemon -> event_bus"
+        },
+        {
+          "id": "h_0_3",
+          "from": "crate_daemon",
+          "to": "crate_execution",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "daemon -> execution"
+        },
+        {
+          "id": "h_0_4",
+          "from": "crate_daemon",
+          "to": "crate_feature",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "daemon -> feature"
+        },
+        {
+          "id": "h_0_5",
+          "from": "crate_daemon",
+          "to": "crate_ingestion",
+          "startMs": 140,
+          "durationMs": 240,
+          "payloadType": "daemon -> ingestion"
+        },
+        {
+          "id": "h_0_6",
+          "from": "crate_daemon",
+          "to": "crate_knowledge_graph",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "daemon -> knowledge_graph"
+        },
+        {
+          "id": "h_0_7",
+          "from": "crate_daemon",
+          "to": "crate_metrics_lib",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "daemon -> metrics_lib"
+        },
+        {
+          "id": "h_0_8",
+          "from": "crate_daemon",
+          "to": "crate_oms",
+          "startMs": 140,
+          "durationMs": 240,
+          "payloadType": "daemon -> oms"
+        },
+        {
+          "id": "h_0_9",
+          "from": "crate_daemon",
+          "to": "crate_persistence",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "daemon -> persistence"
+        },
+        {
+          "id": "h_0_10",
+          "from": "crate_daemon",
+          "to": "crate_polymarket",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "daemon -> polymarket"
+        },
+        {
+          "id": "h_0_11",
+          "from": "crate_daemon",
+          "to": "crate_risk",
+          "startMs": 140,
+          "durationMs": 240,
+          "payloadType": "daemon -> risk"
+        },
+        {
+          "id": "h_0_12",
+          "from": "crate_daemon",
+          "to": "crate_strategy",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "daemon -> strategy"
+        },
+        {
+          "id": "h_0_13",
+          "from": "crate_daemon",
+          "to": "crate_swarm_sim",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "daemon -> swarm_sim"
+        }
+      ],
+      "nodeDetails": {
+        "crate_daemon": {
+          "inType": "EntrySignal",
+          "outType": "daemon::Context",
+          "durationMs": 140,
+          "logs": [
+            "[STATIC] Entry node daemon (rust://crates/daemon)",
+            "Outgoing dependencies: 14"
+          ]
+        },
+        "crate_ai": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/ai",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_common": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/common",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_event_bus": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 240,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/event_bus",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_execution": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/execution",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_feature": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/feature",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_ingestion": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 240,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/ingestion",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_knowledge_graph": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/knowledge_graph",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_metrics_lib": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/metrics",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_oms": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 240,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/oms",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_persistence": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/persistence",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_polymarket": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/polymarket",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_risk": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 240,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/risk",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_strategy": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/strategy",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_swarm_sim": {
+          "inType": "daemon::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from daemon",
+            "Target URI: rust://crates/swarm_sim",
+            "OK: Static dependency hop synthesized"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_static_2",
+      "logNumber": 202,
+      "domain": "benchmarks",
+      "title": "benchmarks Dependency Flow",
+      "shortTitle": "benchmarks",
+      "triggerSource": "rust://benchmarks",
+      "timestamp": "00:00:02.000",
+      "status": "ok",
+      "totalMs": 380,
+      "globalOriginY": 195,
+      "localRootY": 154,
+      "signalColor": "#22d3ee",
+      "hops": [
+        {
+          "id": "h_root_1",
+          "from": "ROOT",
+          "to": "crate_benchmarks",
+          "startMs": 0,
+          "durationMs": 140,
+          "payloadType": "Trigger -> benchmarks"
+        },
+        {
+          "id": "h_1_0",
+          "from": "crate_benchmarks",
+          "to": "crate_exchange_core",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "benchmarks -> exchange-core"
+        },
+        {
+          "id": "h_1_1",
+          "from": "crate_benchmarks",
+          "to": "crate_nasdaq",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "benchmarks -> nasdaq"
+        },
+        {
+          "id": "h_1_2",
+          "from": "crate_benchmarks",
+          "to": "crate_nyse",
+          "startMs": 140,
+          "durationMs": 240,
+          "payloadType": "benchmarks -> nyse"
+        }
+      ],
+      "nodeDetails": {
+        "crate_benchmarks": {
+          "inType": "EntrySignal",
+          "outType": "benchmarks::Context",
+          "durationMs": 140,
+          "logs": [
+            "[STATIC] Entry node benchmarks (rust://benchmarks)",
+            "Outgoing dependencies: 3"
+          ]
+        },
+        "crate_exchange_core": {
+          "inType": "benchmarks::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from benchmarks",
+            "Target URI: rust://crates/exchange-core",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_nasdaq": {
+          "inType": "benchmarks::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from benchmarks",
+            "Target URI: rust://crates/nasdaq",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_nyse": {
+          "inType": "benchmarks::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 240,
+          "logs": [
+            "[STATIC] Traversed edge from benchmarks",
+            "Target URI: rust://crates/nyse",
+            "OK: Static dependency hop synthesized"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_static_3",
+      "logNumber": 203,
+      "domain": "tui",
+      "title": "tui Dependency Flow",
+      "shortTitle": "tui",
+      "triggerSource": "rust://crates/tui",
+      "timestamp": "00:00:03.000",
+      "status": "ok",
+      "totalMs": 440,
+      "globalOriginY": 325,
+      "localRootY": 260,
+      "signalColor": "#34d399",
+      "hops": [
+        {
+          "id": "h_root_2",
+          "from": "ROOT",
+          "to": "crate_tui",
+          "startMs": 0,
+          "durationMs": 140,
+          "payloadType": "Trigger -> tui"
+        },
+        {
+          "id": "h_2_0",
+          "from": "crate_tui",
+          "to": "crate_ai",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "tui -> ai"
+        },
+        {
+          "id": "h_2_1",
+          "from": "crate_tui",
+          "to": "crate_common",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "tui -> common"
+        },
+        {
+          "id": "h_2_2",
+          "from": "crate_tui",
+          "to": "crate_swarm_sim",
+          "startMs": 140,
+          "durationMs": 240,
+          "payloadType": "tui -> swarm_sim"
+        },
+        {
+          "id": "h_2_3",
+          "from": "crate_ai",
+          "to": "crate_event_bus",
+          "startMs": 290,
+          "durationMs": 150,
+          "payloadType": "ai -> event_bus"
+        }
+      ],
+      "nodeDetails": {
+        "crate_tui": {
+          "inType": "EntrySignal",
+          "outType": "tui::Context",
+          "durationMs": 140,
+          "logs": [
+            "[STATIC] Entry node tui (rust://crates/tui)",
+            "Outgoing dependencies: 3"
+          ]
+        },
+        "crate_ai": {
+          "inType": "tui::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from tui",
+            "Target URI: rust://crates/ai",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_common": {
+          "inType": "tui::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from tui",
+            "Target URI: rust://crates/common",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_swarm_sim": {
+          "inType": "tui::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 240,
+          "logs": [
+            "[STATIC] Traversed edge from tui",
+            "Target URI: rust://crates/swarm_sim",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_event_bus": {
+          "inType": "ai::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from ai",
+            "Target URI: rust://crates/event_bus",
+            "OK: Static dependency hop synthesized"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_static_4",
+      "logNumber": 204,
+      "domain": "dashboard",
+      "title": "dashboard Dependency Flow",
+      "shortTitle": "dashboard",
+      "triggerSource": "rust://crates/dashboard",
+      "timestamp": "00:00:04.000",
+      "status": "error",
+      "totalMs": 335,
+      "globalOriginY": 456,
+      "localRootY": 366,
+      "signalColor": "#ef4444",
+      "errorNodeId": "crate_event_bus",
+      "errorMessage": "Simulated fault at event_bus (replace with --trace or --criterion for real telemetry)",
+      "hops": [
+        {
+          "id": "h_root_3",
+          "from": "ROOT",
+          "to": "crate_dashboard",
+          "startMs": 0,
+          "durationMs": 140,
+          "payloadType": "Trigger -> dashboard"
+        },
+        {
+          "id": "h_3_0",
+          "from": "crate_dashboard",
+          "to": "crate_common",
+          "startMs": 140,
+          "durationMs": 150,
+          "payloadType": "dashboard -> common"
+        },
+        {
+          "id": "h_3_1",
+          "from": "crate_dashboard",
+          "to": "crate_event_bus",
+          "startMs": 140,
+          "durationMs": 195,
+          "payloadType": "Err(SimulatedFault)",
+          "isError": true
+        }
+      ],
+      "nodeDetails": {
+        "crate_dashboard": {
+          "inType": "EntrySignal",
+          "outType": "dashboard::Context",
+          "durationMs": 140,
+          "logs": [
+            "[STATIC] Entry node dashboard (rust://crates/dashboard)",
+            "Outgoing dependencies: 2"
+          ]
+        },
+        "crate_common": {
+          "inType": "dashboard::Call",
+          "outType": "Result::Ok(())",
+          "durationMs": 150,
+          "logs": [
+            "[STATIC] Traversed edge from dashboard",
+            "Target URI: rust://crates/common",
+            "OK: Static dependency hop synthesized"
+          ]
+        },
+        "crate_event_bus": {
+          "inType": "dashboard::Call",
+          "outType": "Result::Err(SimulatedFault)",
+          "durationMs": 195,
+          "logs": [
+            "[STATIC] Traversed edge from dashboard",
+            "Target URI: rust://crates/event_bus",
+            "ERR: Simulated fault lockpoint for static smoke test"
+          ]
+        }
+      }
+    }
+  ]
+}

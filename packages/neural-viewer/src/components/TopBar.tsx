@@ -1,9 +1,12 @@
-import React from 'react';
-import { Activity, Eye, EyeOff, PanelRight, Play, Zap } from 'lucide-react';
+import React, { useRef } from 'react';
+import { Activity, Eye, EyeOff, PanelRight, Play, RotateCcw, Upload, Zap } from 'lucide-react';
 import type { NeuralAction, ScaleMode } from '../types/neural';
 
 interface TopBarProps {
   scale: ScaleMode;
+  projectName: string;
+  isCustomSnapshot: boolean;
+  importError: string | null;
   activeAction: NeuralAction;
   speed: number;
   showPayloads: boolean;
@@ -16,10 +19,15 @@ interface TopBarProps {
   onChangeSpeed: (speed: number) => void;
   onToggleSecondary: () => void;
   onToggleInspector: () => void;
+  onImportSnapshot: (file: File) => void;
+  onResetDemo: () => void;
 }
 
 export const TopBar: React.FC<TopBarProps> = ({
   scale,
+  projectName,
+  isCustomSnapshot,
+  importError,
   activeAction,
   speed,
   showPayloads,
@@ -32,7 +40,10 @@ export const TopBar: React.FC<TopBarProps> = ({
   onChangeSpeed,
   onToggleSecondary,
   onToggleInspector,
+  onImportSnapshot,
+  onResetDemo,
 }) => {
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
   const isErr = activeAction.status === 'error';
 
   return (
@@ -50,6 +61,9 @@ export const TopBar: React.FC<TopBarProps> = ({
           />
           <span className="font-mono font-semibold tracking-wider text-sm text-slate-100">
             NEURAL//SCOPE
+          </span>
+          <span className="hidden md:inline-flex items-center px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-400">
+            {projectName}
           </span>
         </div>
 
@@ -145,6 +159,43 @@ export const TopBar: React.FC<TopBarProps> = ({
           <Zap className="w-3.5 h-3.5" />
           <span>模拟触发</span>
         </button>
+
+        <input
+          ref={fileInputRef}
+          type="file"
+          accept=".json,application/json"
+          className="hidden"
+          onChange={(e) => {
+            const file = e.target.files?.[0];
+            if (file) onImportSnapshot(file);
+            e.target.value = '';
+          }}
+        />
+        <button
+          type="button"
+          onClick={() => fileInputRef.current?.click()}
+          className="px-2.5 py-1 rounded-md border border-slate-700/70 bg-slate-900/80 hover:bg-slate-800 text-xs font-mono text-slate-300 flex items-center gap-1.5 transition cursor-pointer"
+          title="导入 analyzer 生成的 TopologySnapshot JSON"
+        >
+          <Upload className="w-3.5 h-3.5 text-sky-400" />
+          <span>导入快照</span>
+        </button>
+        {isCustomSnapshot && (
+          <button
+            type="button"
+            onClick={onResetDemo}
+            className="px-2 py-1 rounded-md border border-slate-700/70 bg-slate-900/80 hover:bg-slate-800 text-xs font-mono text-slate-400 hover:text-slate-200 flex items-center gap-1 transition cursor-pointer"
+            title="恢复默认示例"
+          >
+            <RotateCcw className="w-3.5 h-3.5" />
+            <span>示例</span>
+          </button>
+        )}
+        {importError && (
+          <span className="text-xs font-mono text-red-400" title={importError}>
+            导入失败
+          </span>
+        )}
 
         <button
           type="button"

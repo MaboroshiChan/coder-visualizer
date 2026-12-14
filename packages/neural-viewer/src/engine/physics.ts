@@ -1,4 +1,4 @@
-import type { Point2D, TopologyEdge, TopologyNode } from '../types/neural';
+import type { TopologyEdge, TopologyNode } from '../types/neural';
 
 export interface PhysicsNode {
   id: string;
@@ -54,6 +54,111 @@ export function createPhysicsState(
   return { nodeMap, links };
 }
 
+const HOME_K = 0.032;
+const LINK_K = 0.16;
+const REPULSE_DIST = 54;
+const REPULSE_DIST_SQ = REPULSE_DIST * REPULSE_DIST;
+const REPULSE_K = 0.25;
+const REPULSE_FACTOR = REPULSE_K * 14;
+const DAMPING = 0.78;
+const STOP_SPEED = 0.06;
+
+const CELL_SIZE = REPULSE_DIST;
+const SPATIAL_HASH_THRESHOLD = 48;
+const CELL_BIAS = 1 << 24;
+const CELL_STRIDE = 1 << 25;
+const CELL_MIN = -CELL_BIAS;
+const CELL_MAX = CELL_BIAS - 1;
+
+// Reusable synchronous scratch buffers to eliminate per-frame heap allocations.
+let scratchNodes: (PhysicsNode | undefined)[] = [];
+let scratchFx = new Float64Array(64);
+let scratchFy = new Float64Array(64);
+let cellNext = new Int32Array(64);
+const indexById = new Map<string, number>();
+const cellHeads = new Map<number, number>();
+
+function ensureCapacity(n: number): void {
+  if (n <= scratchFx.length) return;
+  let cap = scratchFx.length || 64;
+  while (cap < n) cap *= 2;
+  scratchFx = new Float64Array(cap);
+  scratchFy = new Float64Array(cap);
+  cellNext = new Int32Array(cap);
+}
+
+function clampCell(c: number): number {
+  if (c < CELL_MIN) return CELL_MIN;
+  if (c > CELL_MAX) return CELL_MAX;
+  return c;
+}
+
+function cellKey(cx: number, cy: number): number {
+  return (cx + CELL_BIAS) * CELL_STRIDE + (cy + CELL_BIAS);
+}
+
+function applyPairRepulsion(i: number, j: number): void {
+  const a = scratchNodes[i]!;
+  const b = scratchNodes[j]!;
+  if (a.pinned && b.pinned) return;
+
+  const dx = b.x - a.x;
+  const dy = b.y - a.y;
+  const distSq = dx * dx + dy * dy;
+  if (distSq >= REPULSE_DIST_SQ || distSq === 0) return;
+
+  const dist = Math.sqrt(distSq);
+  const scale = ((REPULSE_DIST - dist) / (REPULSE_DIST * dist)) * REPULSE_FACTOR;
+  const px = dx * scale;
+  const py = dy * scale;
+
+  if (!a.pinned) {
+    scratchFx[i] -= px;
+    scratchFy[i] -= py;
+  }
+  if (!b.pinned) {
+    scratchFx[j] += px;
+    scratchFy[j] += py;
+  }
+}
+
+function applyPairwiseRepulsion(count: number): void {
+  for (let i = 0; i < count; i++) {
+    for (let j = i + 1; j < count; j++) {
+      applyPairRepulsion(i, j);
+    }
+  }
+}
+
+function applySpatialHashRepulsion(count: number): void {
+  cellHeads.clear();
+
+  // Incremental grid insertion guarantees each unordered pair {i, j} within
+  // REPULSE_DIST (= CELL_SIZE) is visited exactly once without duplicate checks.
+  for (let i = 0; i < count; i++) {
+    const a = scratchNodes[i]!;
+    if (!Number.isFinite(a.x) || !Number.isFinite(a.y)) continue;
+
+    const cx = clampCell(Math.floor(a.x / CELL_SIZE));
+    const cy = clampCell(Math.floor(a.y / CELL_SIZE));
+
+    for (let ox = -1; ox <= 1; ox++) {
+      for (let oy = -1; oy <= 1; oy++) {
+        let j = cellHeads.get(cellKey(cx + ox, cy + oy));
+        while (j !== undefined && j !== -1) {
+          applyPairRepulsion(i, j);
+          j = cellNext[j];
+        }
+      }
+    }
+
+    const key = cellKey(cx, cy);
+    const prevHead = cellHeads.get(key);
+    cellNext[i] = prevHead === undefined ? -1 : prevHead;
+    cellHeads.set(key, i);
+  }
+}
+
 /**
  * Steps one frame of Obsidian-style viscous spring-damper physics.
  * Returns true if the simulation is still moving and needs another frame.
@@ -62,27 +167,40 @@ export function stepPhysics(
   nodeMap: Map<string, PhysicsNode>,
   links: SpringLink[],
 ): boolean {
-  const nodes = Array.from(nodeMap.values());
-  const forces = new Map<string, Point2D>();
-  for (const n of nodes) {
-    forces.set(n.id, { x: 0, y: 0 });
+  const count = nodeMap.size;
+  if (count === 0) return false;
+
+  ensureCapacity(count);
+  indexById.clear();
+
+  let idx = 0;
+  for (const n of nodeMap.values()) {
+    scratchNodes[idx] = n;
+    scratchFx[idx] = 0;
+    scratchFy[idx] = 0;
+    indexById.set(n.id, idx);
+    idx++;
   }
 
   // 1. Gentle home-anchor spring so layout remains coherent
-  const HOME_K = 0.032;
-  for (const n of nodes) {
+  for (let i = 0; i < count; i++) {
+    const n = scratchNodes[i]!;
     if (n.pinned) continue;
-    const f = forces.get(n.id)!;
-    f.x += (n.homeX - n.x) * HOME_K;
-    f.y += (n.homeY - n.y) * HOME_K;
+    scratchFx[i] += (n.homeX - n.x) * HOME_K;
+    scratchFy[i] += (n.homeY - n.y) * HOME_K;
   }
 
   // 2. Viscous edge springs (creates the Obsidian-like elastic pull on neighbors)
-  const LINK_K = 0.16;
-  for (const link of links) {
-    const a = nodeMap.get(link.from);
-    const b = nodeMap.get(link.to);
-    if (!a || !b) continue;
+  for (let k = 0; k < links.length; k++) {
+    const link = links[k];
+    const ai = indexById.get(link.from);
+    const bi = indexById.get(link.to);
+    if (ai === undefined || bi === undefined) continue;
+
+    const a = scratchNodes[ai]!;
+    const b = scratchNodes[bi]!;
+    if (a.pinned && b.pinned) continue;
+
     const dx = b.x - a.x;
     const dy = b.y - a.y;
     const dist = Math.hypot(dx, dy) || 0.001;
@@ -91,60 +209,39 @@ export function stepPhysics(
     const fy = (dy / dist) * stretch * LINK_K;
 
     if (!a.pinned) {
-      const fa = forces.get(a.id)!;
-      fa.x += fx;
-      fa.y += fy;
+      scratchFx[ai] += fx;
+      scratchFy[ai] += fy;
     }
     if (!b.pinned) {
-      const fb = forces.get(b.id)!;
-      fb.x -= fx;
-      fb.y -= fy;
+      scratchFx[bi] -= fx;
+      scratchFy[bi] -= fy;
     }
   }
 
   // 3. Soft short-range repulsion to prevent node overlap
-  const REPULSE_DIST = 54;
-  const REPULSE_K = 0.25;
-  for (let i = 0; i < nodes.length; i++) {
-    for (let j = i + 1; j < nodes.length; j++) {
-      const a = nodes[i];
-      const b = nodes[j];
-      const dx = b.x - a.x;
-      const dy = b.y - a.y;
-      const dist = Math.hypot(dx, dy) || 0.001;
-      if (dist < REPULSE_DIST) {
-        const push = ((REPULSE_DIST - dist) / REPULSE_DIST) * REPULSE_K * 14;
-        const px = (dx / dist) * push;
-        const py = (dy / dist) * push;
-        if (!a.pinned) {
-          const fa = forces.get(a.id)!;
-          fa.x -= px;
-          fa.y -= py;
-        }
-        if (!b.pinned) {
-          const fb = forces.get(b.id)!;
-          fb.x += px;
-          fb.y += py;
-        }
-      }
-    }
+  if (count <= SPATIAL_HASH_THRESHOLD) {
+    applyPairwiseRepulsion(count);
+  } else {
+    applySpatialHashRepulsion(count);
   }
 
   // 4. Viscous damping & integration
-  const DAMPING = 0.78;
   let maxSpeed = 0;
   let hasPinned = false;
 
-  for (const n of nodes) {
+  for (let i = 0; i < count; i++) {
+    const n = scratchNodes[i]!;
+    scratchNodes[i] = undefined;
+
     if (n.pinned) {
       n.vx = 0;
       n.vy = 0;
       hasPinned = true;
       continue;
     }
-    const f = forces.get(n.id)!;
-    n.vx = (n.vx + f.x) * DAMPING;
-    n.vy = (n.vy + f.y) * DAMPING;
+
+    n.vx = (n.vx + scratchFx[i]) * DAMPING;
+    n.vy = (n.vy + scratchFy[i]) * DAMPING;
     n.x += n.vx;
     n.y += n.vy;
 
@@ -152,5 +249,8 @@ export function stepPhysics(
     if (spd > maxSpeed) maxSpeed = spd;
   }
 
-  return hasPinned || maxSpeed > 0.06;
+  indexById.clear();
+  cellHeads.clear();
+
+  return hasPinned || maxSpeed > STOP_SPEED;
 }

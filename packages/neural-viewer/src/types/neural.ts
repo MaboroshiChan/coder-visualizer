@@ -60,6 +60,17 @@ export interface NodeTraceDetail {
   logs: string[];
 }
 
+export interface CodeExecutionStep {
+  id: string;
+  line: number;
+  fnName: string;
+  code: string;
+  symbol: string;
+  targetNodeId: string;
+  targetLabel: string;
+  hopId?: string;
+}
+
 export interface NeuralAction {
   id: string;
   logNumber: number;
@@ -77,5 +88,19 @@ export interface NeuralAction {
   errorNodeId?: string;
   errorMessage?: string;
   hops: ActionHop[];
+  codeSteps?: CodeExecutionStep[];
   nodeDetails: Record<string, NodeTraceDetail>;
+}
+
+export type SnapshotGranularity = 'demo' | 'crate' | 'module';
+
+export interface TopologySnapshot {
+  version: 1;
+  projectName: string;
+  granularity: SnapshotGranularity;
+  generatedAt?: string;
+  nodes: TopologyNode[];
+  edges: TopologyEdge[];
+  modules: TopologyModule[];
+  actions: NeuralAction[];
 }

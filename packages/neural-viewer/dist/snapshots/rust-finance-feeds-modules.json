@@ -1,0 +1,4878 @@
+{
+  "version": 1,
+  "projectName": "rust-finance",
+  "granularity": "module",
+  "generatedAt": "2026-12-13T08:41:21.929Z",
+  "nodes": [
+    {
+      "id": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "label": "benchmarks::benches::06_direct_exchange_feeds",
+      "uri": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "layer": "ui",
+      "globalPos": {
+        "x": 350,
+        "y": 48
+      },
+      "globalRadius": 13,
+      "localPos": {
+        "x": 470,
+        "y": 48
+      },
+      "activeColor": "#38bdf8"
+    },
+    {
+      "id": "mod_benchmarks_benches__07_latency_recording",
+      "label": "benchmarks::benches::07_latency_recording",
+      "uri": "rust://benchmarks/benches/07_latency_recording.rs",
+      "layer": "ui",
+      "globalPos": {
+        "x": 350,
+        "y": 472
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 470,
+        "y": 472
+      },
+      "activeColor": "#38bdf8"
+    },
+    {
+      "id": "mod_nasdaq_itch",
+      "label": "nasdaq::itch",
+      "uri": "rust://crates/nasdaq/src/itch/mod.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 479,
+        "y": 48
+      },
+      "globalRadius": 13,
+      "localPos": {
+        "x": 583,
+        "y": 48
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nasdaq_root",
+      "label": "nasdaq::lib",
+      "uri": "rust://crates/nasdaq/src/lib.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 497,
+        "y": 133
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 583,
+        "y": 133
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nasdaq_itch__messages",
+      "label": "nasdaq::itch::messages",
+      "uri": "rust://crates/nasdaq/src/itch/messages.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 479,
+        "y": 218
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 583,
+        "y": 218
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nasdaq_moldudp64",
+      "label": "nasdaq::moldudp64",
+      "uri": "rust://crates/nasdaq/src/moldudp64.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 497,
+        "y": 302
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 583,
+        "y": 302
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nasdaq_itch__encode",
+      "label": "nasdaq::itch::encode",
+      "uri": "rust://crates/nasdaq/src/itch/encode.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 479,
+        "y": 387
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 583,
+        "y": 387
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nasdaq_ouch",
+      "label": "nasdaq::ouch",
+      "uri": "rust://crates/nasdaq/src/ouch.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 497,
+        "y": 472
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 583,
+        "y": 472
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nasdaq_soupbintcp",
+      "label": "nasdaq::soupbintcp",
+      "uri": "rust://crates/nasdaq/src/soupbintcp.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 617,
+        "y": 48
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 696,
+        "y": 48
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_xdp",
+      "label": "nyse::xdp",
+      "uri": "rust://crates/nyse/src/xdp/mod.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 635,
+        "y": 133
+      },
+      "globalRadius": 13,
+      "localPos": {
+        "x": 696,
+        "y": 133
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_xdp__receiver",
+      "label": "nyse::xdp::receiver",
+      "uri": "rust://crates/nyse/src/xdp/receiver.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 617,
+        "y": 218
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 696,
+        "y": 218
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_xdp__request_server",
+      "label": "nyse::xdp::request_server",
+      "uri": "rust://crates/nyse/src/xdp/request_server.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 635,
+        "y": 302
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 696,
+        "y": 302
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_root",
+      "label": "nyse::lib",
+      "uri": "rust://crates/nyse/src/lib.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 617,
+        "y": 387
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 696,
+        "y": 387
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_pillar",
+      "label": "nyse::pillar",
+      "uri": "rust://crates/nyse/src/pillar/mod.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 635,
+        "y": 472
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 696,
+        "y": 472
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_pillar__binary",
+      "label": "nyse::pillar::binary",
+      "uri": "rust://crates/nyse/src/pillar/binary.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 755,
+        "y": 48
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 809,
+        "y": 48
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_xdp__common",
+      "label": "nyse::xdp::common",
+      "uri": "rust://crates/nyse/src/xdp/common.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 773,
+        "y": 154
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 809,
+        "y": 154
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_xdp__integrated",
+      "label": "nyse::xdp::integrated",
+      "uri": "rust://crates/nyse/src/xdp/integrated.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 755,
+        "y": 260
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 809,
+        "y": 260
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_xdp__packet",
+      "label": "nyse::xdp::packet",
+      "uri": "rust://crates/nyse/src/xdp/packet.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 773,
+        "y": 366
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 809,
+        "y": 366
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_nyse_pillar__fix",
+      "label": "nyse::pillar::fix",
+      "uri": "rust://crates/nyse/src/pillar/fix.rs",
+      "layer": "ipc",
+      "globalPos": {
+        "x": 755,
+        "y": 472
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 809,
+        "y": 472
+      },
+      "activeColor": "#22d3ee"
+    },
+    {
+      "id": "mod_exchange_core_book",
+      "label": "exchange-core::book",
+      "uri": "rust://crates/exchange-core/src/book.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 893,
+        "y": 48
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 922,
+        "y": 48
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_fixed_str",
+      "label": "exchange-core::fixed_str",
+      "uri": "rust://crates/exchange-core/src/fixed_str.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 911,
+        "y": 154
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 922,
+        "y": 154
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_error",
+      "label": "exchange-core::error",
+      "uri": "rust://crates/exchange-core/src/error.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 893,
+        "y": 260
+      },
+      "globalRadius": 10,
+      "localPos": {
+        "x": 922,
+        "y": 260
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_feed",
+      "label": "exchange-core::feed",
+      "uri": "rust://crates/exchange-core/src/feed.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 911,
+        "y": 366
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 922,
+        "y": 366
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_price",
+      "label": "exchange-core::price",
+      "uri": "rust://crates/exchange-core/src/price.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 893,
+        "y": 472
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 922,
+        "y": 472
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_gap",
+      "label": "exchange-core::gap",
+      "uri": "rust://crates/exchange-core/src/gap.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1040,
+        "y": 48
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 1035,
+        "y": 48
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_latency",
+      "label": "exchange-core::latency",
+      "uri": "rust://crates/exchange-core/src/latency.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1040,
+        "y": 189
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 1035,
+        "y": 189
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_root",
+      "label": "exchange-core::lib",
+      "uri": "rust://crates/exchange-core/src/lib.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1040,
+        "y": 331
+      },
+      "globalRadius": 11,
+      "localPos": {
+        "x": 1035,
+        "y": 331
+      },
+      "activeColor": "#10b981"
+    },
+    {
+      "id": "mod_exchange_core_wire",
+      "label": "exchange-core::wire",
+      "uri": "rust://crates/exchange-core/src/wire.rs",
+      "layer": "svc",
+      "globalPos": {
+        "x": 1040,
+        "y": 472
+      },
+      "globalRadius": 12,
+      "localPos": {
+        "x": 1035,
+        "y": 472
+      },
+      "activeColor": "#10b981"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_mod_exchange_core_book_mod_exchange_core_price",
+      "from": "mod_exchange_core_book",
+      "to": "mod_exchange_core_price"
+    },
+    {
+      "id": "e_mod_exchange_core_book_mod_exchange_core_root",
+      "from": "mod_exchange_core_book",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_exchange_core_book_mod_exchange_core_feed",
+      "from": "mod_exchange_core_book",
+      "to": "mod_exchange_core_feed"
+    },
+    {
+      "id": "e_mod_exchange_core_feed_mod_exchange_core_root",
+      "from": "mod_exchange_core_feed",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_exchange_core_feed_mod_exchange_core_price",
+      "from": "mod_exchange_core_feed",
+      "to": "mod_exchange_core_price"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_book",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_book"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_error",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_error"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_feed",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_feed"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_fixed_str",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_fixed_str"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_gap",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_gap"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_latency",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_latency"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_price",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_price"
+    },
+    {
+      "id": "e_mod_exchange_core_root_mod_exchange_core_wire",
+      "from": "mod_exchange_core_root",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_exchange_core_wire_mod_exchange_core_error",
+      "from": "mod_exchange_core_wire",
+      "to": "mod_exchange_core_error"
+    },
+    {
+      "id": "e_mod_nasdaq_itch__encode_mod_exchange_core_wire",
+      "from": "mod_nasdaq_itch__encode",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nasdaq_itch__encode_mod_exchange_core_root",
+      "from": "mod_nasdaq_itch__encode",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nasdaq_itch__messages_mod_exchange_core_root",
+      "from": "mod_nasdaq_itch__messages",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nasdaq_itch__messages_mod_exchange_core_wire",
+      "from": "mod_nasdaq_itch__messages",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nasdaq_itch_mod_nasdaq_itch__encode",
+      "from": "mod_nasdaq_itch",
+      "to": "mod_nasdaq_itch__encode"
+    },
+    {
+      "id": "e_mod_nasdaq_itch_mod_nasdaq_itch__messages",
+      "from": "mod_nasdaq_itch",
+      "to": "mod_nasdaq_itch__messages"
+    },
+    {
+      "id": "e_mod_nasdaq_itch_mod_exchange_core_book",
+      "from": "mod_nasdaq_itch",
+      "to": "mod_exchange_core_book"
+    },
+    {
+      "id": "e_mod_nasdaq_itch_mod_exchange_core_latency",
+      "from": "mod_nasdaq_itch",
+      "to": "mod_exchange_core_latency"
+    },
+    {
+      "id": "e_mod_nasdaq_itch_mod_exchange_core_root",
+      "from": "mod_nasdaq_itch",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nasdaq_itch_mod_exchange_core_feed",
+      "from": "mod_nasdaq_itch",
+      "to": "mod_exchange_core_feed"
+    },
+    {
+      "id": "e_mod_nasdaq_itch_mod_exchange_core_wire",
+      "from": "mod_nasdaq_itch",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nasdaq_root_mod_nasdaq_itch",
+      "from": "mod_nasdaq_root",
+      "to": "mod_nasdaq_itch"
+    },
+    {
+      "id": "e_mod_nasdaq_root_mod_nasdaq_moldudp64",
+      "from": "mod_nasdaq_root",
+      "to": "mod_nasdaq_moldudp64"
+    },
+    {
+      "id": "e_mod_nasdaq_root_mod_nasdaq_ouch",
+      "from": "mod_nasdaq_root",
+      "to": "mod_nasdaq_ouch"
+    },
+    {
+      "id": "e_mod_nasdaq_root_mod_nasdaq_soupbintcp",
+      "from": "mod_nasdaq_root",
+      "to": "mod_nasdaq_soupbintcp"
+    },
+    {
+      "id": "e_mod_nasdaq_moldudp64_mod_nasdaq_root",
+      "from": "mod_nasdaq_moldudp64",
+      "to": "mod_nasdaq_root"
+    },
+    {
+      "id": "e_mod_nasdaq_moldudp64_mod_exchange_core_wire",
+      "from": "mod_nasdaq_moldudp64",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nasdaq_moldudp64_mod_exchange_core_gap",
+      "from": "mod_nasdaq_moldudp64",
+      "to": "mod_exchange_core_gap"
+    },
+    {
+      "id": "e_mod_nasdaq_ouch_mod_exchange_core_root",
+      "from": "mod_nasdaq_ouch",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nasdaq_ouch_mod_exchange_core_wire",
+      "from": "mod_nasdaq_ouch",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nasdaq_soupbintcp_mod_nasdaq_root",
+      "from": "mod_nasdaq_soupbintcp",
+      "to": "mod_nasdaq_root"
+    },
+    {
+      "id": "e_mod_nasdaq_soupbintcp_mod_exchange_core_wire",
+      "from": "mod_nasdaq_soupbintcp",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nyse_root_mod_nyse_pillar",
+      "from": "mod_nyse_root",
+      "to": "mod_nyse_pillar"
+    },
+    {
+      "id": "e_mod_nyse_root_mod_nyse_xdp",
+      "from": "mod_nyse_root",
+      "to": "mod_nyse_xdp"
+    },
+    {
+      "id": "e_mod_nyse_pillar__binary_mod_exchange_core_root",
+      "from": "mod_nyse_pillar__binary",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nyse_pillar__binary_mod_exchange_core_wire",
+      "from": "mod_nyse_pillar__binary",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nyse_pillar__fix_mod_exchange_core_root",
+      "from": "mod_nyse_pillar__fix",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nyse_pillar_mod_nyse_pillar__binary",
+      "from": "mod_nyse_pillar",
+      "to": "mod_nyse_pillar__binary"
+    },
+    {
+      "id": "e_mod_nyse_pillar_mod_nyse_pillar__fix",
+      "from": "mod_nyse_pillar",
+      "to": "mod_nyse_pillar__fix"
+    },
+    {
+      "id": "e_mod_nyse_xdp__common_mod_exchange_core_wire",
+      "from": "mod_nyse_xdp__common",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nyse_xdp__common_mod_exchange_core_root",
+      "from": "mod_nyse_xdp__common",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nyse_xdp__integrated_mod_exchange_core_wire",
+      "from": "mod_nyse_xdp__integrated",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nyse_xdp__integrated_mod_exchange_core_root",
+      "from": "mod_nyse_xdp__integrated",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_nyse_xdp__common",
+      "from": "mod_nyse_xdp",
+      "to": "mod_nyse_xdp__common"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_nyse_xdp__integrated",
+      "from": "mod_nyse_xdp",
+      "to": "mod_nyse_xdp__integrated"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_nyse_xdp__packet",
+      "from": "mod_nyse_xdp",
+      "to": "mod_nyse_xdp__packet"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_nyse_xdp__receiver",
+      "from": "mod_nyse_xdp",
+      "to": "mod_nyse_xdp__receiver"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_nyse_xdp__request_server",
+      "from": "mod_nyse_xdp",
+      "to": "mod_nyse_xdp__request_server"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_exchange_core_book",
+      "from": "mod_nyse_xdp",
+      "to": "mod_exchange_core_book"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_exchange_core_latency",
+      "from": "mod_nyse_xdp",
+      "to": "mod_exchange_core_latency"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_exchange_core_root",
+      "from": "mod_nyse_xdp",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nyse_xdp_mod_exchange_core_feed",
+      "from": "mod_nyse_xdp",
+      "to": "mod_exchange_core_feed"
+    },
+    {
+      "id": "e_mod_nyse_xdp__packet_mod_exchange_core_root",
+      "from": "mod_nyse_xdp__packet",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_nyse_xdp__packet_mod_exchange_core_wire",
+      "from": "mod_nyse_xdp__packet",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_nyse_xdp__receiver_mod_nyse_root",
+      "from": "mod_nyse_xdp__receiver",
+      "to": "mod_nyse_root"
+    },
+    {
+      "id": "e_mod_nyse_xdp__receiver_mod_exchange_core_gap",
+      "from": "mod_nyse_xdp__receiver",
+      "to": "mod_exchange_core_gap"
+    },
+    {
+      "id": "e_mod_nyse_xdp__request_server_mod_nyse_root",
+      "from": "mod_nyse_xdp__request_server",
+      "to": "mod_nyse_root"
+    },
+    {
+      "id": "e_mod_nyse_xdp__request_server_mod_exchange_core_wire",
+      "from": "mod_nyse_xdp__request_server",
+      "to": "mod_exchange_core_wire"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nasdaq_itch",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nasdaq_itch"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nasdaq_itch__encode",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nasdaq_itch__encode"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_exchange_core_root",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_exchange_core_root"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nasdaq_moldudp64",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nasdaq_moldudp64"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nyse_xdp__common",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nyse_xdp__common"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nyse_xdp__integrated",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nyse_xdp__integrated"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nyse_xdp__packet",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nyse_xdp__packet"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nasdaq_soupbintcp",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nasdaq_soupbintcp"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_exchange_core_book",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_exchange_core_book"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_exchange_core_feed",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_exchange_core_feed"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nyse_xdp",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nyse_xdp"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nasdaq_ouch",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nasdaq_ouch"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nyse_pillar__binary",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nyse_pillar__binary"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nyse_pillar__fix",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nyse_pillar__fix"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_exchange_core_gap",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_exchange_core_gap"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_exchange_core_latency",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_exchange_core_latency"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__06_direct_exchange_feeds_mod_nyse_pillar",
+      "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+      "to": "mod_nyse_pillar"
+    },
+    {
+      "id": "e_mod_benchmarks_benches__07_latency_recording_mod_exchange_core_latency",
+      "from": "mod_benchmarks_benches__07_latency_recording",
+      "to": "mod_exchange_core_latency"
+    }
+  ],
+  "modules": [
+    {
+      "id": "macro_infra",
+      "label": "INFRA & CORE LIB",
+      "tier": "macro",
+      "color": "#10b981",
+      "nodeIds": [
+        "mod_exchange_core_book",
+        "mod_exchange_core_error",
+        "mod_exchange_core_feed",
+        "mod_exchange_core_fixed_str",
+        "mod_exchange_core_gap",
+        "mod_exchange_core_latency",
+        "mod_exchange_core_root",
+        "mod_exchange_core_price",
+        "mod_exchange_core_wire"
+      ]
+    },
+    {
+      "id": "micro_exchange_core",
+      "label": "exchange-core",
+      "tier": "micro",
+      "color": "#10b981",
+      "nodeIds": [
+        "mod_exchange_core_book",
+        "mod_exchange_core_error",
+        "mod_exchange_core_feed",
+        "mod_exchange_core_fixed_str",
+        "mod_exchange_core_gap",
+        "mod_exchange_core_latency",
+        "mod_exchange_core_root",
+        "mod_exchange_core_price",
+        "mod_exchange_core_wire"
+      ],
+      "parentId": "macro_infra"
+    },
+    {
+      "id": "macro_gateway",
+      "label": "FEED & EVENT BUS",
+      "tier": "macro",
+      "color": "#22d3ee",
+      "nodeIds": [
+        "mod_nasdaq_itch__encode",
+        "mod_nasdaq_itch__messages",
+        "mod_nasdaq_itch",
+        "mod_nasdaq_root",
+        "mod_nasdaq_moldudp64",
+        "mod_nasdaq_ouch",
+        "mod_nasdaq_soupbintcp",
+        "mod_nyse_root",
+        "mod_nyse_pillar__binary",
+        "mod_nyse_pillar__fix",
+        "mod_nyse_pillar",
+        "mod_nyse_xdp__common",
+        "mod_nyse_xdp__integrated",
+        "mod_nyse_xdp",
+        "mod_nyse_xdp__packet",
+        "mod_nyse_xdp__receiver",
+        "mod_nyse_xdp__request_server"
+      ]
+    },
+    {
+      "id": "micro_nasdaq",
+      "label": "nasdaq",
+      "tier": "micro",
+      "color": "#22d3ee",
+      "nodeIds": [
+        "mod_nasdaq_itch__encode",
+        "mod_nasdaq_itch__messages",
+        "mod_nasdaq_itch",
+        "mod_nasdaq_root",
+        "mod_nasdaq_moldudp64",
+        "mod_nasdaq_ouch",
+        "mod_nasdaq_soupbintcp"
+      ],
+      "parentId": "macro_gateway"
+    },
+    {
+      "id": "micro_nyse",
+      "label": "nyse",
+      "tier": "micro",
+      "color": "#22d3ee",
+      "nodeIds": [
+        "mod_nyse_root",
+        "mod_nyse_pillar__binary",
+        "mod_nyse_pillar__fix",
+        "mod_nyse_pillar",
+        "mod_nyse_xdp__common",
+        "mod_nyse_xdp__integrated",
+        "mod_nyse_xdp",
+        "mod_nyse_xdp__packet",
+        "mod_nyse_xdp__receiver",
+        "mod_nyse_xdp__request_server"
+      ],
+      "parentId": "macro_gateway"
+    },
+    {
+      "id": "macro_entry",
+      "label": "ENTRY / SURFACE",
+      "tier": "macro",
+      "color": "#38bdf8",
+      "nodeIds": [
+        "mod_benchmarks_benches__06_direct_exchange_feeds",
+        "mod_benchmarks_benches__07_latency_recording"
+      ]
+    },
+    {
+      "id": "micro_benchmarks",
+      "label": "benchmarks",
+      "tier": "micro",
+      "color": "#38bdf8",
+      "nodeIds": [
+        "mod_benchmarks_benches__06_direct_exchange_feeds",
+        "mod_benchmarks_benches__07_latency_recording"
+      ],
+      "parentId": "macro_entry"
+    }
+  ],
+  "actions": [
+    {
+      "id": "act_fn_1",
+      "logNumber": 201,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_itch_decode()",
+      "shortTitle": "bench_itch_decode",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:01.000",
+      "status": "ok",
+      "totalMs": 460,
+      "globalOriginY": 64,
+      "localRootY": 48,
+      "signalColor": "#38bdf8",
+      "hops": [
+        {
+          "id": "fn_root_0",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_itch_decode()"
+        },
+        {
+          "id": "fn_0_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch__encode",
+          "startMs": 120,
+          "durationMs": 340,
+          "payloadType": "itch_encode::add_order (+7)"
+        },
+        {
+          "id": "fn_0_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 265,
+          "payloadType": "Price::from_price4 (+4)"
+        },
+        {
+          "id": "fn_0_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch",
+          "startMs": 250,
+          "durationMs": 165,
+          "payloadType": "itch::decode"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_0_0",
+          "line": 65,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::add_order(",
+          "symbol": "itch_encode::add_order",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_1",
+          "line": 71,
+          "fnName": "itch_hot_path",
+          "code": "Price::from_price4(1_000_000),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_0_1"
+        },
+        {
+          "id": "step_0_2",
+          "line": 77,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::add_order(",
+          "symbol": "itch_encode::add_order",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_3",
+          "line": 83,
+          "fnName": "itch_hot_path",
+          "code": "Price::from_price4(1_000_200),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_0_1"
+        },
+        {
+          "id": "step_0_4",
+          "line": 89,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::order_executed(h(1, 34_200_000_000_002), 42, 100, 900),",
+          "symbol": "itch_encode::order_executed",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_5",
+          "line": 93,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::order_executed_with_price(",
+          "symbol": "itch_encode::order_executed_with_price",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_6",
+          "line": 99,
+          "fnName": "itch_hot_path",
+          "code": "Price::from_price4(999_900),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_0_1"
+        },
+        {
+          "id": "step_0_7",
+          "line": 104,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::order_cancel(h(1, 34_200_000_000_004), 42, 50),",
+          "symbol": "itch_encode::order_cancel",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_8",
+          "line": 108,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::order_delete(h(1, 34_200_000_000_005), 42),",
+          "symbol": "itch_encode::order_delete",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_9",
+          "line": 112,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::order_replace(",
+          "symbol": "itch_encode::order_replace",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_10",
+          "line": 117,
+          "fnName": "itch_hot_path",
+          "code": "Price::from_price4(1_000_100),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_0_1"
+        },
+        {
+          "id": "step_0_11",
+          "line": 122,
+          "fnName": "itch_hot_path",
+          "code": "itch_encode::trade_non_cross(",
+          "symbol": "itch_encode::trade_non_cross",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_0_0"
+        },
+        {
+          "id": "step_0_12",
+          "line": 128,
+          "fnName": "itch_hot_path",
+          "code": "Price::from_price4(1_000_050),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_0_1"
+        },
+        {
+          "id": "step_0_13",
+          "line": 430,
+          "fnName": "bench_itch_decode",
+          "code": "b.iter(|| itch::decode(black_box(&bytes)).unwrap());",
+          "symbol": "itch::decode",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_0_2"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_itch_decode()",
+          "outType": "3 modules (14 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L65 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::add_order",
+            "L71 (itch_hot_path) -> exchange-core::lib: Price::from_price4",
+            "L77 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::add_order",
+            "L83 (itch_hot_path) -> exchange-core::lib: Price::from_price4",
+            "L89 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::order_executed",
+            "L93 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::order_executed_with_price",
+            "L99 (itch_hot_path) -> exchange-core::lib: Price::from_price4",
+            "L104 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::order_cancel",
+            "L108 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::order_delete",
+            "L112 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::order_replace",
+            "L117 (itch_hot_path) -> exchange-core::lib: Price::from_price4",
+            "L122 (itch_hot_path) -> nasdaq::itch::encode: itch_encode::trade_non_cross",
+            "L128 (itch_hot_path) -> exchange-core::lib: Price::from_price4",
+            "L430 -> nasdaq::itch: itch::decode"
+          ]
+        },
+        "mod_nasdaq_itch__encode": {
+          "inType": "bench_itch_decode::Call",
+          "outType": "8 call sites",
+          "durationMs": 340,
+          "logs": [
+            "L65 [bench_itch_decode -> itch_hot_path] itch_encode::add_order(",
+            "L77 [bench_itch_decode -> itch_hot_path] itch_encode::add_order(",
+            "L89 [bench_itch_decode -> itch_hot_path] itch_encode::order_executed(h(1, 34_200_000_000_002), 42, 100, 900),",
+            "L93 [bench_itch_decode -> itch_hot_path] itch_encode::order_executed_with_price(",
+            "L104 [bench_itch_decode -> itch_hot_path] itch_encode::order_cancel(h(1, 34_200_000_000_004), 42, 50),",
+            "L108 [bench_itch_decode -> itch_hot_path] itch_encode::order_delete(h(1, 34_200_000_000_005), 42),",
+            "L112 [bench_itch_decode -> itch_hot_path] itch_encode::order_replace(",
+            "L122 [bench_itch_decode -> itch_hot_path] itch_encode::trade_non_cross("
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_itch_decode::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L71 [bench_itch_decode -> itch_hot_path] Price::from_price4(1_000_000),",
+            "L83 [bench_itch_decode -> itch_hot_path] Price::from_price4(1_000_200),",
+            "L99 [bench_itch_decode -> itch_hot_path] Price::from_price4(999_900),",
+            "L117 [bench_itch_decode -> itch_hot_path] Price::from_price4(1_000_100),",
+            "L128 [bench_itch_decode -> itch_hot_path] Price::from_price4(1_000_050),"
+          ]
+        },
+        "mod_nasdaq_itch": {
+          "inType": "bench_itch_decode::Call",
+          "outType": "1 call sites",
+          "durationMs": 165,
+          "logs": [
+            "L430 [bench_itch_decode] b.iter(|| itch::decode(black_box(&bytes)).unwrap());"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_2",
+      "logNumber": 202,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_xdp_decode()",
+      "shortTitle": "bench_xdp_decode",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:02.000",
+      "status": "ok",
+      "totalMs": 440,
+      "globalOriginY": 94,
+      "localRootY": 48,
+      "signalColor": "#22d3ee",
+      "hops": [
+        {
+          "id": "fn_root_1",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_xdp_decode()"
+        },
+        {
+          "id": "fn_1_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__integrated",
+          "startMs": 120,
+          "durationMs": 315,
+          "payloadType": "integrated::AddOrder (+6)"
+        },
+        {
+          "id": "fn_1_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 165,
+          "payloadType": "FirmId5::NUL"
+        },
+        {
+          "id": "fn_1_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__packet",
+          "startMs": 250,
+          "durationMs": 190,
+          "payloadType": "packet::message_header (+1)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_1_0",
+          "line": 244,
+          "fnName": "xdp_hot_path",
+          "code": "integrated::AddOrder {",
+          "symbol": "integrated::AddOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_1_0"
+        },
+        {
+          "id": "step_1_1",
+          "line": 251,
+          "fnName": "xdp_hot_path",
+          "code": "side: integrated::Side::Buy,",
+          "symbol": "integrated::Side::Buy",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_1_0"
+        },
+        {
+          "id": "step_1_2",
+          "line": 252,
+          "fnName": "xdp_hot_path",
+          "code": "firm_id: FirmId5::NUL,",
+          "symbol": "FirmId5::NUL",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_1_1"
+        },
+        {
+          "id": "step_1_3",
+          "line": 258,
+          "fnName": "xdp_hot_path",
+          "code": "integrated::ModifyOrder {",
+          "symbol": "integrated::ModifyOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_1_0"
+        },
+        {
+          "id": "step_1_4",
+          "line": 271,
+          "fnName": "xdp_hot_path",
+          "code": "integrated::DeleteOrder {",
+          "symbol": "integrated::DeleteOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_1_0"
+        },
+        {
+          "id": "step_1_5",
+          "line": 281,
+          "fnName": "xdp_hot_path",
+          "code": "integrated::OrderExecution {",
+          "symbol": "integrated::OrderExecution",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_1_0"
+        },
+        {
+          "id": "step_1_6",
+          "line": 296,
+          "fnName": "xdp_hot_path",
+          "code": "integrated::ReplaceOrder {",
+          "symbol": "integrated::ReplaceOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_1_0"
+        },
+        {
+          "id": "step_1_7",
+          "line": 441,
+          "fnName": "bench_xdp_decode",
+          "code": "let (_, msg_type) = packet::message_header(&bytes).unwrap();",
+          "symbol": "packet::message_header",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_1_2"
+        },
+        {
+          "id": "step_1_8",
+          "line": 443,
+          "fnName": "bench_xdp_decode",
+          "code": "b.iter(|| integrated::decode(black_box(msg_type), black_box(&bytes)).unwrap());",
+          "symbol": "integrated::decode",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_1_0"
+        },
+        {
+          "id": "step_1_9",
+          "line": 443,
+          "fnName": "bench_xdp_decode",
+          "code": "b.iter(|| integrated::decode(black_box(msg_type), black_box(&bytes)).unwrap());",
+          "symbol": "xdp::packet.iter()",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_1_2"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_xdp_decode()",
+          "outType": "3 modules (10 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L244 (xdp_hot_path) -> nyse::xdp::integrated: integrated::AddOrder",
+            "L251 (xdp_hot_path) -> nyse::xdp::integrated: integrated::Side::Buy",
+            "L252 (xdp_hot_path) -> exchange-core::lib: FirmId5::NUL",
+            "L258 (xdp_hot_path) -> nyse::xdp::integrated: integrated::ModifyOrder",
+            "L271 (xdp_hot_path) -> nyse::xdp::integrated: integrated::DeleteOrder",
+            "L281 (xdp_hot_path) -> nyse::xdp::integrated: integrated::OrderExecution",
+            "L296 (xdp_hot_path) -> nyse::xdp::integrated: integrated::ReplaceOrder",
+            "L441 -> nyse::xdp::packet: packet::message_header",
+            "L443 -> nyse::xdp::integrated: integrated::decode",
+            "L443 -> nyse::xdp::packet: xdp::packet.iter()"
+          ]
+        },
+        "mod_nyse_xdp__integrated": {
+          "inType": "bench_xdp_decode::Call",
+          "outType": "7 call sites",
+          "durationMs": 315,
+          "logs": [
+            "L244 [bench_xdp_decode -> xdp_hot_path] integrated::AddOrder {",
+            "L251 [bench_xdp_decode -> xdp_hot_path] side: integrated::Side::Buy,",
+            "L258 [bench_xdp_decode -> xdp_hot_path] integrated::ModifyOrder {",
+            "L271 [bench_xdp_decode -> xdp_hot_path] integrated::DeleteOrder {",
+            "L281 [bench_xdp_decode -> xdp_hot_path] integrated::OrderExecution {",
+            "L296 [bench_xdp_decode -> xdp_hot_path] integrated::ReplaceOrder {",
+            "L443 [bench_xdp_decode] b.iter(|| integrated::decode(black_box(msg_type), black_box(&bytes)).unwrap());"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_xdp_decode::Call",
+          "outType": "1 call sites",
+          "durationMs": 165,
+          "logs": [
+            "L252 [bench_xdp_decode -> xdp_hot_path] firm_id: FirmId5::NUL,"
+          ]
+        },
+        "mod_nyse_xdp__packet": {
+          "inType": "bench_xdp_decode::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L441 [bench_xdp_decode] let (_, msg_type) = packet::message_header(&bytes).unwrap();",
+            "L443 [bench_xdp_decode] b.iter(|| integrated::decode(black_box(msg_type), black_box(&bytes)).unwrap());"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_3",
+      "logNumber": 203,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_itch_locate_filter()",
+      "shortTitle": "bench_itch_locate_filter",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:03.000",
+      "status": "ok",
+      "totalMs": 440,
+      "globalOriginY": 124,
+      "localRootY": 48,
+      "signalColor": "#34d399",
+      "hops": [
+        {
+          "id": "fn_root_2",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_itch_locate_filter()"
+        },
+        {
+          "id": "fn_2_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch__encode",
+          "startMs": 120,
+          "durationMs": 165,
+          "payloadType": "itch_encode::add_order"
+        },
+        {
+          "id": "fn_2_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch",
+          "startMs": 185,
+          "durationMs": 240,
+          "payloadType": "itch::Header (Header) (+3)"
+        },
+        {
+          "id": "fn_2_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 250,
+          "durationMs": 190,
+          "payloadType": "Price::from_price4 (+1)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_2_0",
+          "line": 452,
+          "fnName": "bench_itch_locate_filter",
+          "code": "let bytes = itch_encode::add_order(",
+          "symbol": "itch_encode::add_order",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_2_0"
+        },
+        {
+          "id": "step_2_1",
+          "line": 52,
+          "fnName": "h",
+          "code": "fn h(locate: u16, ts: u64) -> Header {",
+          "symbol": "itch::Header (Header)",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_2_1"
+        },
+        {
+          "id": "step_2_2",
+          "line": 53,
+          "fnName": "h",
+          "code": "Header {",
+          "symbol": "itch::Header (Header)",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_2_1"
+        },
+        {
+          "id": "step_2_3",
+          "line": 458,
+          "fnName": "bench_itch_locate_filter",
+          "code": "Price::from_price4(1_000_000),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_2_2"
+        },
+        {
+          "id": "step_2_4",
+          "line": 464,
+          "fnName": "bench_itch_locate_filter",
+          "code": "b.iter(|| itch::peek_stock_locate(black_box(&bytes)));",
+          "symbol": "itch::peek_stock_locate",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_2_1"
+        },
+        {
+          "id": "step_2_5",
+          "line": 464,
+          "fnName": "bench_itch_locate_filter",
+          "code": "b.iter(|| itch::peek_stock_locate(black_box(&bytes)));",
+          "symbol": "Price.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_2_2"
+        },
+        {
+          "id": "step_2_6",
+          "line": 467,
+          "fnName": "bench_itch_locate_filter",
+          "code": "b.iter(|| itch::decode(black_box(&bytes)).unwrap());",
+          "symbol": "itch::decode",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_2_1"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_itch_locate_filter()",
+          "outType": "3 modules (7 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L452 -> nasdaq::itch::encode: itch_encode::add_order",
+            "L52 (h) -> nasdaq::itch: itch::Header (Header)",
+            "L53 (h) -> nasdaq::itch: itch::Header (Header)",
+            "L458 -> exchange-core::lib: Price::from_price4",
+            "L464 -> nasdaq::itch: itch::peek_stock_locate",
+            "L464 -> exchange-core::lib: Price.iter()",
+            "L467 -> nasdaq::itch: itch::decode"
+          ]
+        },
+        "mod_nasdaq_itch__encode": {
+          "inType": "bench_itch_locate_filter::Call",
+          "outType": "1 call sites",
+          "durationMs": 165,
+          "logs": [
+            "L452 [bench_itch_locate_filter] let bytes = itch_encode::add_order("
+          ]
+        },
+        "mod_nasdaq_itch": {
+          "inType": "bench_itch_locate_filter::Call",
+          "outType": "4 call sites",
+          "durationMs": 240,
+          "logs": [
+            "L52 [bench_itch_locate_filter -> h] fn h(locate: u16, ts: u64) -> Header {",
+            "L53 [bench_itch_locate_filter -> h] Header {",
+            "L464 [bench_itch_locate_filter] b.iter(|| itch::peek_stock_locate(black_box(&bytes)));",
+            "L467 [bench_itch_locate_filter] b.iter(|| itch::decode(black_box(&bytes)).unwrap());"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_itch_locate_filter::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L458 [bench_itch_locate_filter] Price::from_price4(1_000_000),",
+            "L464 [bench_itch_locate_filter] b.iter(|| itch::peek_stock_locate(black_box(&bytes)));"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_4",
+      "logNumber": 204,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_transport_framing()",
+      "shortTitle": "bench_transport_framing",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:04.000",
+      "status": "ok",
+      "totalMs": 700,
+      "globalOriginY": 154,
+      "localRootY": 48,
+      "signalColor": "#f59e0b",
+      "hops": [
+        {
+          "id": "fn_root_3",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_transport_framing()"
+        },
+        {
+          "id": "fn_3_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch__encode",
+          "startMs": 120,
+          "durationMs": 265,
+          "payloadType": "itch_encode::stock_directory (+4)"
+        },
+        {
+          "id": "fn_3_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 190,
+          "payloadType": "Price::from_price4 (+1)"
+        },
+        {
+          "id": "fn_3_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_moldudp64",
+          "startMs": 250,
+          "durationMs": 290,
+          "payloadType": "SessionId::from_str_padded (+5)"
+        },
+        {
+          "id": "fn_3_3",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__common",
+          "startMs": 315,
+          "durationMs": 190,
+          "payloadType": "xdp::common::encode_symbol_index_mapping (encode_symbol_index_mapping) (+1)"
+        },
+        {
+          "id": "fn_3_4",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__integrated",
+          "startMs": 380,
+          "durationMs": 315,
+          "payloadType": "integrated::Side::Buy (+6)"
+        },
+        {
+          "id": "fn_3_5",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__packet",
+          "startMs": 445,
+          "durationMs": 240,
+          "payloadType": "packet::encode_packet (+3)"
+        },
+        {
+          "id": "fn_3_6",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_soupbintcp",
+          "startMs": 510,
+          "durationMs": 190,
+          "payloadType": "soupbintcp::encode_sequenced (+1)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_3_0",
+          "line": 139,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::stock_directory(",
+          "symbol": "itch_encode::stock_directory",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_3_0"
+        },
+        {
+          "id": "step_3_1",
+          "line": 172,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::add_order(",
+          "symbol": "itch_encode::add_order",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_3_0"
+        },
+        {
+          "id": "step_3_2",
+          "line": 178,
+          "fnName": "itch_session",
+          "code": "Price::from_price4(px),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_3_1"
+        },
+        {
+          "id": "step_3_3",
+          "line": 187,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_delete(h(1, ts), id));",
+          "symbol": "itch_encode::order_delete",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_3_0"
+        },
+        {
+          "id": "step_3_4",
+          "line": 193,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_cancel(h(1, ts), id, 10));",
+          "symbol": "itch_encode::order_cancel",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_3_0"
+        },
+        {
+          "id": "step_3_5",
+          "line": 199,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_executed(h(1, ts), id, 10, i as u64));",
+          "symbol": "itch_encode::order_executed",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_3_0"
+        },
+        {
+          "id": "step_3_6",
+          "line": 210,
+          "fnName": "mold_packets",
+          "code": "let session = SessionId::from_str_padded(\"20260818AA\");",
+          "symbol": "SessionId::from_str_padded",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_3_2"
+        },
+        {
+          "id": "step_3_7",
+          "line": 214,
+          "fnName": "mold_packets",
+          "code": "let refs: Vec<&[u8]> = chunk.iter().map(|m| m.as_slice()).collect();",
+          "symbol": "moldudp64::SessionId.as_slice()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_3_2"
+        },
+        {
+          "id": "step_3_8",
+          "line": 215,
+          "fnName": "mold_packets",
+          "code": "out.push(moldudp64::encode_packet(session, seq, &refs));",
+          "symbol": "moldudp64::encode_packet",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_3_2"
+        },
+        {
+          "id": "step_3_9",
+          "line": 484,
+          "fnName": "bench_transport_framing",
+          "code": "let p = moldudp64::MoldPacket::parse(black_box(one_packet)).unwrap();",
+          "symbol": "moldudp64::MoldPacket::parse",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_3_2"
+        },
+        {
+          "id": "step_3_10",
+          "line": 486,
+          "fnName": "bench_transport_framing",
+          "code": "for m in p.messages() {",
+          "symbol": "moldudp64.messages()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_3_2"
+        },
+        {
+          "id": "step_3_11",
+          "line": 313,
+          "fnName": "xdp_session",
+          "code": "out.push(encode_symbol_index_mapping(&xdp_mapping()));",
+          "symbol": "xdp::common::encode_symbol_index_mapping (encode_symbol_index_mapping)",
+          "targetNodeId": "mod_nyse_xdp__common",
+          "targetLabel": "nyse::xdp::common",
+          "hopId": "fn_3_3"
+        },
+        {
+          "id": "step_3_12",
+          "line": 314,
+          "fnName": "xdp_session",
+          "code": "out.push(nyse::xdp::common::encode_source_time_reference(",
+          "symbol": "nyse::xdp::common::encode_source_time_reference",
+          "targetNodeId": "mod_nyse_xdp__common",
+          "targetLabel": "nyse::xdp::common",
+          "hopId": "fn_3_3"
+        },
+        {
+          "id": "step_3_13",
+          "line": 328,
+          "fnName": "xdp_session",
+          "code": "integrated::Side::Buy",
+          "symbol": "integrated::Side::Buy",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_3_4"
+        },
+        {
+          "id": "step_3_14",
+          "line": 330,
+          "fnName": "xdp_session",
+          "code": "integrated::Side::Sell",
+          "symbol": "integrated::Side::Sell",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_3_4"
+        },
+        {
+          "id": "step_3_15",
+          "line": 332,
+          "fnName": "xdp_session",
+          "code": "let px = if matches!(side, integrated::Side::Buy) {",
+          "symbol": "integrated::Side::Buy",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_3_4"
+        },
+        {
+          "id": "step_3_16",
+          "line": 338,
+          "fnName": "xdp_session",
+          "code": "integrated::AddOrder {",
+          "symbol": "integrated::AddOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_3_4"
+        },
+        {
+          "id": "step_3_17",
+          "line": 346,
+          "fnName": "xdp_session",
+          "code": "firm_id: FirmId5::NUL,",
+          "symbol": "FirmId5::NUL",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_3_1"
+        },
+        {
+          "id": "step_3_18",
+          "line": 356,
+          "fnName": "xdp_session",
+          "code": "integrated::DeleteOrder {",
+          "symbol": "integrated::DeleteOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_3_4"
+        },
+        {
+          "id": "step_3_19",
+          "line": 369,
+          "fnName": "xdp_session",
+          "code": "integrated::ModifyOrder {",
+          "symbol": "integrated::ModifyOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_3_4"
+        },
+        {
+          "id": "step_3_20",
+          "line": 385,
+          "fnName": "xdp_session",
+          "code": "integrated::OrderExecution {",
+          "symbol": "integrated::OrderExecution",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_3_4"
+        },
+        {
+          "id": "step_3_21",
+          "line": 410,
+          "fnName": "xdp_packets",
+          "code": "out.push(packet::encode_packet(",
+          "symbol": "packet::encode_packet",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_3_5"
+        },
+        {
+          "id": "step_3_22",
+          "line": 411,
+          "fnName": "xdp_packets",
+          "code": "packet::delivery_flag::ORIGINAL,",
+          "symbol": "packet::delivery_flag::ORIGINAL",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_3_5"
+        },
+        {
+          "id": "step_3_23",
+          "line": 497,
+          "fnName": "bench_transport_framing",
+          "code": "b.iter(|| {",
+          "symbol": "moldudp64.iter()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_3_2"
+        },
+        {
+          "id": "step_3_24",
+          "line": 498,
+          "fnName": "bench_transport_framing",
+          "code": "let p = packet::Packet::parse(black_box(xdp_one)).unwrap();",
+          "symbol": "packet::Packet::parse",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_3_5"
+        },
+        {
+          "id": "step_3_25",
+          "line": 500,
+          "fnName": "bench_transport_framing",
+          "code": "for m in p.messages() {",
+          "symbol": "xdp::packet.messages()",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_3_5"
+        },
+        {
+          "id": "step_3_26",
+          "line": 509,
+          "fnName": "bench_transport_framing",
+          "code": "let soup = soupbintcp::encode_sequenced(&messages[1]);",
+          "symbol": "soupbintcp::encode_sequenced",
+          "targetNodeId": "mod_nasdaq_soupbintcp",
+          "targetLabel": "nasdaq::soupbintcp",
+          "hopId": "fn_3_6"
+        },
+        {
+          "id": "step_3_27",
+          "line": 512,
+          "fnName": "bench_transport_framing",
+          "code": "b.iter(|| soupbintcp::decode_packet(black_box(&soup)).unwrap());",
+          "symbol": "soupbintcp::decode_packet",
+          "targetNodeId": "mod_nasdaq_soupbintcp",
+          "targetLabel": "nasdaq::soupbintcp",
+          "hopId": "fn_3_6"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_transport_framing()",
+          "outType": "7 modules (28 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L139 (itch_session) -> nasdaq::itch::encode: itch_encode::stock_directory",
+            "L172 (itch_session) -> nasdaq::itch::encode: itch_encode::add_order",
+            "L178 (itch_session) -> exchange-core::lib: Price::from_price4",
+            "L187 (itch_session) -> nasdaq::itch::encode: itch_encode::order_delete",
+            "L193 (itch_session) -> nasdaq::itch::encode: itch_encode::order_cancel",
+            "L199 (itch_session) -> nasdaq::itch::encode: itch_encode::order_executed",
+            "L210 (mold_packets) -> nasdaq::moldudp64: SessionId::from_str_padded",
+            "L214 (mold_packets) -> nasdaq::moldudp64: moldudp64::SessionId.as_slice()",
+            "L215 (mold_packets) -> nasdaq::moldudp64: moldudp64::encode_packet",
+            "L484 -> nasdaq::moldudp64: moldudp64::MoldPacket::parse",
+            "L486 -> nasdaq::moldudp64: moldudp64.messages()",
+            "L313 (xdp_session) -> nyse::xdp::common: xdp::common::encode_symbol_index_mapping (encode_symbol_index_mapping)",
+            "L314 (xdp_session) -> nyse::xdp::common: nyse::xdp::common::encode_source_time_reference",
+            "L328 (xdp_session) -> nyse::xdp::integrated: integrated::Side::Buy",
+            "L330 (xdp_session) -> nyse::xdp::integrated: integrated::Side::Sell",
+            "L332 (xdp_session) -> nyse::xdp::integrated: integrated::Side::Buy"
+          ]
+        },
+        "mod_nasdaq_itch__encode": {
+          "inType": "bench_transport_framing::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L139 [bench_transport_framing -> itch_session] out.push(itch_encode::stock_directory(",
+            "L172 [bench_transport_framing -> itch_session] out.push(itch_encode::add_order(",
+            "L187 [bench_transport_framing -> itch_session] out.push(itch_encode::order_delete(h(1, ts), id));",
+            "L193 [bench_transport_framing -> itch_session] out.push(itch_encode::order_cancel(h(1, ts), id, 10));",
+            "L199 [bench_transport_framing -> itch_session] out.push(itch_encode::order_executed(h(1, ts), id, 10, i as u64));"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_transport_framing::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L178 [bench_transport_framing -> itch_session] Price::from_price4(px),",
+            "L346 [bench_transport_framing -> xdp_session] firm_id: FirmId5::NUL,"
+          ]
+        },
+        "mod_nasdaq_moldudp64": {
+          "inType": "bench_transport_framing::Call",
+          "outType": "6 call sites",
+          "durationMs": 290,
+          "logs": [
+            "L210 [bench_transport_framing -> mold_packets] let session = SessionId::from_str_padded(\"20260818AA\");",
+            "L214 [bench_transport_framing -> mold_packets] let refs: Vec<&[u8]> = chunk.iter().map(|m| m.as_slice()).collect();",
+            "L215 [bench_transport_framing -> mold_packets] out.push(moldudp64::encode_packet(session, seq, &refs));",
+            "L484 [bench_transport_framing] let p = moldudp64::MoldPacket::parse(black_box(one_packet)).unwrap();",
+            "L486 [bench_transport_framing] for m in p.messages() {",
+            "L497 [bench_transport_framing] b.iter(|| {"
+          ]
+        },
+        "mod_nyse_xdp__common": {
+          "inType": "bench_transport_framing::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L313 [bench_transport_framing -> xdp_session] out.push(encode_symbol_index_mapping(&xdp_mapping()));",
+            "L314 [bench_transport_framing -> xdp_session] out.push(nyse::xdp::common::encode_source_time_reference("
+          ]
+        },
+        "mod_nyse_xdp__integrated": {
+          "inType": "bench_transport_framing::Call",
+          "outType": "7 call sites",
+          "durationMs": 315,
+          "logs": [
+            "L328 [bench_transport_framing -> xdp_session] integrated::Side::Buy",
+            "L330 [bench_transport_framing -> xdp_session] integrated::Side::Sell",
+            "L332 [bench_transport_framing -> xdp_session] let px = if matches!(side, integrated::Side::Buy) {",
+            "L338 [bench_transport_framing -> xdp_session] integrated::AddOrder {",
+            "L356 [bench_transport_framing -> xdp_session] integrated::DeleteOrder {",
+            "L369 [bench_transport_framing -> xdp_session] integrated::ModifyOrder {",
+            "L385 [bench_transport_framing -> xdp_session] integrated::OrderExecution {"
+          ]
+        },
+        "mod_nyse_xdp__packet": {
+          "inType": "bench_transport_framing::Call",
+          "outType": "4 call sites",
+          "durationMs": 240,
+          "logs": [
+            "L410 [bench_transport_framing -> xdp_packets] out.push(packet::encode_packet(",
+            "L411 [bench_transport_framing -> xdp_packets] packet::delivery_flag::ORIGINAL,",
+            "L498 [bench_transport_framing] let p = packet::Packet::parse(black_box(xdp_one)).unwrap();",
+            "L500 [bench_transport_framing] for m in p.messages() {"
+          ]
+        },
+        "mod_nasdaq_soupbintcp": {
+          "inType": "bench_transport_framing::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L509 [bench_transport_framing] let soup = soupbintcp::encode_sequenced(&messages[1]);",
+            "L512 [bench_transport_framing] b.iter(|| soupbintcp::decode_packet(black_box(&soup)).unwrap());"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_5",
+      "logNumber": 205,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_order_book()",
+      "shortTitle": "bench_order_book",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:05.000",
+      "status": "ok",
+      "totalMs": 565,
+      "globalOriginY": 185,
+      "localRootY": 48,
+      "signalColor": "#a78bfa",
+      "hops": [
+        {
+          "id": "fn_root_4",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_order_book()"
+        },
+        {
+          "id": "fn_4_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_book",
+          "startMs": 120,
+          "durationMs": 265,
+          "payloadType": "OrderBook::new (+4)"
+        },
+        {
+          "id": "fn_4_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_feed",
+          "startMs": 185,
+          "durationMs": 380,
+          "payloadType": "Side::Buy (+10)"
+        },
+        {
+          "id": "fn_4_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 250,
+          "durationMs": 240,
+          "payloadType": "Price::from_price4 (+3)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_4_0",
+          "line": 527,
+          "fnName": "bench_order_book",
+          "code": "let mut book = OrderBook::new(1, \"AAPL\");",
+          "symbol": "OrderBook::new",
+          "targetNodeId": "mod_exchange_core_book",
+          "targetLabel": "exchange-core::book",
+          "hopId": "fn_4_0"
+        },
+        {
+          "id": "step_4_1",
+          "line": 529,
+          "fnName": "bench_order_book",
+          "code": "let side = if i % 2 == 0 { Side::Buy } else { Side::Sell };",
+          "symbol": "Side::Buy",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_2",
+          "line": 530,
+          "fnName": "bench_order_book",
+          "code": "let px = if side == Side::Buy {",
+          "symbol": "Side::Buy",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_3",
+          "line": 535,
+          "fnName": "bench_order_book",
+          "code": "book.apply(&BookEvent::Add {",
+          "symbol": "BookEvent::Add",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_4",
+          "line": 535,
+          "fnName": "bench_order_book",
+          "code": "book.apply(&BookEvent::Add {",
+          "symbol": "book::OrderBook.apply()",
+          "targetNodeId": "mod_exchange_core_book",
+          "targetLabel": "exchange-core::book",
+          "hopId": "fn_4_0"
+        },
+        {
+          "id": "step_4_5",
+          "line": 541,
+          "fnName": "bench_order_book",
+          "code": "price: Price::from_price4(px),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_4_2"
+        },
+        {
+          "id": "step_4_6",
+          "line": 551,
+          "fnName": "bench_order_book",
+          "code": "b.iter_batched_ref(",
+          "symbol": "Price.iter_batched_ref()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_4_2"
+        },
+        {
+          "id": "step_4_7",
+          "line": 554,
+          "fnName": "bench_order_book",
+          "code": "book.apply(black_box(&BookEvent::Add {",
+          "symbol": "BookEvent::Add",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_8",
+          "line": 554,
+          "fnName": "bench_order_book",
+          "code": "book.apply(black_box(&BookEvent::Add {",
+          "symbol": "book::OrderBook.apply()",
+          "targetNodeId": "mod_exchange_core_book",
+          "targetLabel": "exchange-core::book",
+          "hopId": "fn_4_0"
+        },
+        {
+          "id": "step_4_9",
+          "line": 559,
+          "fnName": "bench_order_book",
+          "code": "side: Side::Buy,",
+          "symbol": "Side::Buy",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_10",
+          "line": 560,
+          "fnName": "bench_order_book",
+          "code": "price: Price::from_price4(1_000_100),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_4_2"
+        },
+        {
+          "id": "step_4_11",
+          "line": 571,
+          "fnName": "bench_order_book",
+          "code": "b.iter_batched_ref(",
+          "symbol": "Price.iter_batched_ref()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_4_2"
+        },
+        {
+          "id": "step_4_12",
+          "line": 574,
+          "fnName": "bench_order_book",
+          "code": "book.apply(black_box(&BookEvent::Execute {",
+          "symbol": "BookEvent::Execute",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_13",
+          "line": 574,
+          "fnName": "bench_order_book",
+          "code": "book.apply(black_box(&BookEvent::Execute {",
+          "symbol": "book::OrderBook.apply()",
+          "targetNodeId": "mod_exchange_core_book",
+          "targetLabel": "exchange-core::book",
+          "hopId": "fn_4_0"
+        },
+        {
+          "id": "step_4_14",
+          "line": 581,
+          "fnName": "bench_order_book",
+          "code": "condition: TradeCondition::Printable,",
+          "symbol": "TradeCondition::Printable",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_15",
+          "line": 590,
+          "fnName": "bench_order_book",
+          "code": "b.iter_batched_ref(",
+          "symbol": "feed::TradeCondition.iter_batched_ref()",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_16",
+          "line": 593,
+          "fnName": "bench_order_book",
+          "code": "book.apply(black_box(&BookEvent::Delete {",
+          "symbol": "BookEvent::Delete",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_17",
+          "line": 593,
+          "fnName": "bench_order_book",
+          "code": "book.apply(black_box(&BookEvent::Delete {",
+          "symbol": "book::OrderBook.apply()",
+          "targetNodeId": "mod_exchange_core_book",
+          "targetLabel": "exchange-core::book",
+          "hopId": "fn_4_0"
+        },
+        {
+          "id": "step_4_18",
+          "line": 606,
+          "fnName": "bench_order_book",
+          "code": "b.iter(|| black_box(&book).bbo());",
+          "symbol": "feed::BookEvent.iter()",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        },
+        {
+          "id": "step_4_19",
+          "line": 609,
+          "fnName": "bench_order_book",
+          "code": "b.iter(|| black_box(&book).depth(Side::Buy, 10));",
+          "symbol": "Side::Buy",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_4_1"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_order_book()",
+          "outType": "3 modules (20 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L527 -> exchange-core::book: OrderBook::new",
+            "L529 -> exchange-core::feed: Side::Buy",
+            "L530 -> exchange-core::feed: Side::Buy",
+            "L535 -> exchange-core::feed: BookEvent::Add",
+            "L535 -> exchange-core::book: book::OrderBook.apply()",
+            "L541 -> exchange-core::lib: Price::from_price4",
+            "L551 -> exchange-core::lib: Price.iter_batched_ref()",
+            "L554 -> exchange-core::feed: BookEvent::Add",
+            "L554 -> exchange-core::book: book::OrderBook.apply()",
+            "L559 -> exchange-core::feed: Side::Buy",
+            "L560 -> exchange-core::lib: Price::from_price4",
+            "L571 -> exchange-core::lib: Price.iter_batched_ref()",
+            "L574 -> exchange-core::feed: BookEvent::Execute",
+            "L574 -> exchange-core::book: book::OrderBook.apply()",
+            "L581 -> exchange-core::feed: TradeCondition::Printable",
+            "L590 -> exchange-core::feed: feed::TradeCondition.iter_batched_ref()"
+          ]
+        },
+        "mod_exchange_core_book": {
+          "inType": "bench_order_book::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L527 [bench_order_book] let mut book = OrderBook::new(1, \"AAPL\");",
+            "L535 [bench_order_book] book.apply(&BookEvent::Add {",
+            "L554 [bench_order_book] book.apply(black_box(&BookEvent::Add {",
+            "L574 [bench_order_book] book.apply(black_box(&BookEvent::Execute {",
+            "L593 [bench_order_book] book.apply(black_box(&BookEvent::Delete {"
+          ]
+        },
+        "mod_exchange_core_feed": {
+          "inType": "bench_order_book::Call",
+          "outType": "11 call sites",
+          "durationMs": 380,
+          "logs": [
+            "L529 [bench_order_book] let side = if i % 2 == 0 { Side::Buy } else { Side::Sell };",
+            "L530 [bench_order_book] let px = if side == Side::Buy {",
+            "L535 [bench_order_book] book.apply(&BookEvent::Add {",
+            "L554 [bench_order_book] book.apply(black_box(&BookEvent::Add {",
+            "L559 [bench_order_book] side: Side::Buy,",
+            "L574 [bench_order_book] book.apply(black_box(&BookEvent::Execute {",
+            "L581 [bench_order_book] condition: TradeCondition::Printable,",
+            "L590 [bench_order_book] b.iter_batched_ref(",
+            "L593 [bench_order_book] book.apply(black_box(&BookEvent::Delete {",
+            "L606 [bench_order_book] b.iter(|| black_box(&book).bbo());",
+            "L609 [bench_order_book] b.iter(|| black_box(&book).depth(Side::Buy, 10));"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_order_book::Call",
+          "outType": "4 call sites",
+          "durationMs": 240,
+          "logs": [
+            "L541 [bench_order_book] price: Price::from_price4(px),",
+            "L551 [bench_order_book] b.iter_batched_ref(",
+            "L560 [bench_order_book] price: Price::from_price4(1_000_100),",
+            "L571 [bench_order_book] b.iter_batched_ref("
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_6",
+      "logNumber": 206,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_end_to_end()",
+      "shortTitle": "bench_end_to_end",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:06.000",
+      "status": "ok",
+      "totalMs": 790,
+      "globalOriginY": 215,
+      "localRootY": 48,
+      "signalColor": "#38bdf8",
+      "hops": [
+        {
+          "id": "fn_root_5",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_end_to_end()"
+        },
+        {
+          "id": "fn_5_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch__encode",
+          "startMs": 120,
+          "durationMs": 265,
+          "payloadType": "itch_encode::stock_directory (+4)"
+        },
+        {
+          "id": "fn_5_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 190,
+          "payloadType": "Price::from_price4 (+1)"
+        },
+        {
+          "id": "fn_5_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_moldudp64",
+          "startMs": 250,
+          "durationMs": 290,
+          "payloadType": "SessionId::from_str_padded (+5)"
+        },
+        {
+          "id": "fn_5_3",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch",
+          "startMs": 315,
+          "durationMs": 190,
+          "payloadType": "ItchFeedHandler::new (+1)"
+        },
+        {
+          "id": "fn_5_4",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__common",
+          "startMs": 380,
+          "durationMs": 190,
+          "payloadType": "xdp::common::encode_symbol_index_mapping (encode_symbol_index_mapping) (+1)"
+        },
+        {
+          "id": "fn_5_5",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__integrated",
+          "startMs": 445,
+          "durationMs": 315,
+          "payloadType": "integrated::Side::Buy (+6)"
+        },
+        {
+          "id": "fn_5_6",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp__packet",
+          "startMs": 510,
+          "durationMs": 190,
+          "payloadType": "packet::encode_packet (+1)"
+        },
+        {
+          "id": "fn_5_7",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_xdp",
+          "startMs": 575,
+          "durationMs": 215,
+          "payloadType": "XdpFeedHandler::new (+2)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_5_0",
+          "line": 139,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::stock_directory(",
+          "symbol": "itch_encode::stock_directory",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_5_0"
+        },
+        {
+          "id": "step_5_1",
+          "line": 172,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::add_order(",
+          "symbol": "itch_encode::add_order",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_5_0"
+        },
+        {
+          "id": "step_5_2",
+          "line": 178,
+          "fnName": "itch_session",
+          "code": "Price::from_price4(px),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_5_1"
+        },
+        {
+          "id": "step_5_3",
+          "line": 187,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_delete(h(1, ts), id));",
+          "symbol": "itch_encode::order_delete",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_5_0"
+        },
+        {
+          "id": "step_5_4",
+          "line": 193,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_cancel(h(1, ts), id, 10));",
+          "symbol": "itch_encode::order_cancel",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_5_0"
+        },
+        {
+          "id": "step_5_5",
+          "line": 199,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_executed(h(1, ts), id, 10, i as u64));",
+          "symbol": "itch_encode::order_executed",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_5_0"
+        },
+        {
+          "id": "step_5_6",
+          "line": 210,
+          "fnName": "mold_packets",
+          "code": "let session = SessionId::from_str_padded(\"20260818AA\");",
+          "symbol": "SessionId::from_str_padded",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_5_2"
+        },
+        {
+          "id": "step_5_7",
+          "line": 214,
+          "fnName": "mold_packets",
+          "code": "let refs: Vec<&[u8]> = chunk.iter().map(|m| m.as_slice()).collect();",
+          "symbol": "moldudp64::SessionId.as_slice()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_5_2"
+        },
+        {
+          "id": "step_5_8",
+          "line": 215,
+          "fnName": "mold_packets",
+          "code": "out.push(moldudp64::encode_packet(session, seq, &refs));",
+          "symbol": "moldudp64::encode_packet",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_5_2"
+        },
+        {
+          "id": "step_5_9",
+          "line": 630,
+          "fnName": "bench_end_to_end",
+          "code": "|| ItchFeedHandler::new(SessionClock::new(1_755_489_600_000_000_000)),",
+          "symbol": "ItchFeedHandler::new",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_5_3"
+        },
+        {
+          "id": "step_5_10",
+          "line": 633,
+          "fnName": "bench_end_to_end",
+          "code": "let p = moldudp64::MoldPacket::parse(pkt).unwrap();",
+          "symbol": "moldudp64::MoldPacket::parse",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_5_2"
+        },
+        {
+          "id": "step_5_11",
+          "line": 634,
+          "fnName": "bench_end_to_end",
+          "code": "for raw in p.messages() {",
+          "symbol": "moldudp64.messages()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_5_2"
+        },
+        {
+          "id": "step_5_12",
+          "line": 635,
+          "fnName": "bench_end_to_end",
+          "code": "let _ = handler.on_message(black_box(raw), 0);",
+          "symbol": "itch::SessionClock.on_message()",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_5_3"
+        },
+        {
+          "id": "step_5_13",
+          "line": 313,
+          "fnName": "xdp_session",
+          "code": "out.push(encode_symbol_index_mapping(&xdp_mapping()));",
+          "symbol": "xdp::common::encode_symbol_index_mapping (encode_symbol_index_mapping)",
+          "targetNodeId": "mod_nyse_xdp__common",
+          "targetLabel": "nyse::xdp::common",
+          "hopId": "fn_5_4"
+        },
+        {
+          "id": "step_5_14",
+          "line": 314,
+          "fnName": "xdp_session",
+          "code": "out.push(nyse::xdp::common::encode_source_time_reference(",
+          "symbol": "nyse::xdp::common::encode_source_time_reference",
+          "targetNodeId": "mod_nyse_xdp__common",
+          "targetLabel": "nyse::xdp::common",
+          "hopId": "fn_5_4"
+        },
+        {
+          "id": "step_5_15",
+          "line": 328,
+          "fnName": "xdp_session",
+          "code": "integrated::Side::Buy",
+          "symbol": "integrated::Side::Buy",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_5_5"
+        },
+        {
+          "id": "step_5_16",
+          "line": 330,
+          "fnName": "xdp_session",
+          "code": "integrated::Side::Sell",
+          "symbol": "integrated::Side::Sell",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_5_5"
+        },
+        {
+          "id": "step_5_17",
+          "line": 332,
+          "fnName": "xdp_session",
+          "code": "let px = if matches!(side, integrated::Side::Buy) {",
+          "symbol": "integrated::Side::Buy",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_5_5"
+        },
+        {
+          "id": "step_5_18",
+          "line": 338,
+          "fnName": "xdp_session",
+          "code": "integrated::AddOrder {",
+          "symbol": "integrated::AddOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_5_5"
+        },
+        {
+          "id": "step_5_19",
+          "line": 346,
+          "fnName": "xdp_session",
+          "code": "firm_id: FirmId5::NUL,",
+          "symbol": "FirmId5::NUL",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_5_1"
+        },
+        {
+          "id": "step_5_20",
+          "line": 356,
+          "fnName": "xdp_session",
+          "code": "integrated::DeleteOrder {",
+          "symbol": "integrated::DeleteOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_5_5"
+        },
+        {
+          "id": "step_5_21",
+          "line": 369,
+          "fnName": "xdp_session",
+          "code": "integrated::ModifyOrder {",
+          "symbol": "integrated::ModifyOrder",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_5_5"
+        },
+        {
+          "id": "step_5_22",
+          "line": 385,
+          "fnName": "xdp_session",
+          "code": "integrated::OrderExecution {",
+          "symbol": "integrated::OrderExecution",
+          "targetNodeId": "mod_nyse_xdp__integrated",
+          "targetLabel": "nyse::xdp::integrated",
+          "hopId": "fn_5_5"
+        },
+        {
+          "id": "step_5_23",
+          "line": 410,
+          "fnName": "xdp_packets",
+          "code": "out.push(packet::encode_packet(",
+          "symbol": "packet::encode_packet",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_5_6"
+        },
+        {
+          "id": "step_5_24",
+          "line": 411,
+          "fnName": "xdp_packets",
+          "code": "packet::delivery_flag::ORIGINAL,",
+          "symbol": "packet::delivery_flag::ORIGINAL",
+          "targetNodeId": "mod_nyse_xdp__packet",
+          "targetLabel": "nyse::xdp::packet",
+          "hopId": "fn_5_6"
+        },
+        {
+          "id": "step_5_25",
+          "line": 648,
+          "fnName": "bench_end_to_end",
+          "code": "b.iter_batched(",
+          "symbol": "moldudp64.iter_batched()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_5_2"
+        },
+        {
+          "id": "step_5_26",
+          "line": 649,
+          "fnName": "bench_end_to_end",
+          "code": "XdpFeedHandler::new,",
+          "symbol": "XdpFeedHandler::new",
+          "targetNodeId": "mod_nyse_xdp",
+          "targetLabel": "nyse::xdp",
+          "hopId": "fn_5_7"
+        },
+        {
+          "id": "step_5_27",
+          "line": 656,
+          "fnName": "bench_end_to_end",
+          "code": "let _ = handler.on_packet(black_box(pkt), 0, 0);",
+          "symbol": "xdp::XdpFeedHandler.on_packet()",
+          "targetNodeId": "mod_nyse_xdp",
+          "targetLabel": "nyse::xdp",
+          "hopId": "fn_5_7"
+        },
+        {
+          "id": "step_5_28",
+          "line": 657,
+          "fnName": "bench_end_to_end",
+          "code": "handler.clear_events();",
+          "symbol": "xdp::XdpFeedHandler.clear_events()",
+          "targetNodeId": "mod_nyse_xdp",
+          "targetLabel": "nyse::xdp",
+          "hopId": "fn_5_7"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_end_to_end()",
+          "outType": "8 modules (29 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L139 (itch_session) -> nasdaq::itch::encode: itch_encode::stock_directory",
+            "L172 (itch_session) -> nasdaq::itch::encode: itch_encode::add_order",
+            "L178 (itch_session) -> exchange-core::lib: Price::from_price4",
+            "L187 (itch_session) -> nasdaq::itch::encode: itch_encode::order_delete",
+            "L193 (itch_session) -> nasdaq::itch::encode: itch_encode::order_cancel",
+            "L199 (itch_session) -> nasdaq::itch::encode: itch_encode::order_executed",
+            "L210 (mold_packets) -> nasdaq::moldudp64: SessionId::from_str_padded",
+            "L214 (mold_packets) -> nasdaq::moldudp64: moldudp64::SessionId.as_slice()",
+            "L215 (mold_packets) -> nasdaq::moldudp64: moldudp64::encode_packet",
+            "L630 -> nasdaq::itch: ItchFeedHandler::new",
+            "L633 -> nasdaq::moldudp64: moldudp64::MoldPacket::parse",
+            "L634 -> nasdaq::moldudp64: moldudp64.messages()",
+            "L635 -> nasdaq::itch: itch::SessionClock.on_message()",
+            "L313 (xdp_session) -> nyse::xdp::common: xdp::common::encode_symbol_index_mapping (encode_symbol_index_mapping)",
+            "L314 (xdp_session) -> nyse::xdp::common: nyse::xdp::common::encode_source_time_reference",
+            "L328 (xdp_session) -> nyse::xdp::integrated: integrated::Side::Buy"
+          ]
+        },
+        "mod_nasdaq_itch__encode": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L139 [bench_end_to_end -> itch_session] out.push(itch_encode::stock_directory(",
+            "L172 [bench_end_to_end -> itch_session] out.push(itch_encode::add_order(",
+            "L187 [bench_end_to_end -> itch_session] out.push(itch_encode::order_delete(h(1, ts), id));",
+            "L193 [bench_end_to_end -> itch_session] out.push(itch_encode::order_cancel(h(1, ts), id, 10));",
+            "L199 [bench_end_to_end -> itch_session] out.push(itch_encode::order_executed(h(1, ts), id, 10, i as u64));"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L178 [bench_end_to_end -> itch_session] Price::from_price4(px),",
+            "L346 [bench_end_to_end -> xdp_session] firm_id: FirmId5::NUL,"
+          ]
+        },
+        "mod_nasdaq_moldudp64": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "6 call sites",
+          "durationMs": 290,
+          "logs": [
+            "L210 [bench_end_to_end -> mold_packets] let session = SessionId::from_str_padded(\"20260818AA\");",
+            "L214 [bench_end_to_end -> mold_packets] let refs: Vec<&[u8]> = chunk.iter().map(|m| m.as_slice()).collect();",
+            "L215 [bench_end_to_end -> mold_packets] out.push(moldudp64::encode_packet(session, seq, &refs));",
+            "L633 [bench_end_to_end] let p = moldudp64::MoldPacket::parse(pkt).unwrap();",
+            "L634 [bench_end_to_end] for raw in p.messages() {",
+            "L648 [bench_end_to_end] b.iter_batched("
+          ]
+        },
+        "mod_nasdaq_itch": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L630 [bench_end_to_end] || ItchFeedHandler::new(SessionClock::new(1_755_489_600_000_000_000)),",
+            "L635 [bench_end_to_end] let _ = handler.on_message(black_box(raw), 0);"
+          ]
+        },
+        "mod_nyse_xdp__common": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L313 [bench_end_to_end -> xdp_session] out.push(encode_symbol_index_mapping(&xdp_mapping()));",
+            "L314 [bench_end_to_end -> xdp_session] out.push(nyse::xdp::common::encode_source_time_reference("
+          ]
+        },
+        "mod_nyse_xdp__integrated": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "7 call sites",
+          "durationMs": 315,
+          "logs": [
+            "L328 [bench_end_to_end -> xdp_session] integrated::Side::Buy",
+            "L330 [bench_end_to_end -> xdp_session] integrated::Side::Sell",
+            "L332 [bench_end_to_end -> xdp_session] let px = if matches!(side, integrated::Side::Buy) {",
+            "L338 [bench_end_to_end -> xdp_session] integrated::AddOrder {",
+            "L356 [bench_end_to_end -> xdp_session] integrated::DeleteOrder {",
+            "L369 [bench_end_to_end -> xdp_session] integrated::ModifyOrder {",
+            "L385 [bench_end_to_end -> xdp_session] integrated::OrderExecution {"
+          ]
+        },
+        "mod_nyse_xdp__packet": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L410 [bench_end_to_end -> xdp_packets] out.push(packet::encode_packet(",
+            "L411 [bench_end_to_end -> xdp_packets] packet::delivery_flag::ORIGINAL,"
+          ]
+        },
+        "mod_nyse_xdp": {
+          "inType": "bench_end_to_end::Call",
+          "outType": "3 call sites",
+          "durationMs": 215,
+          "logs": [
+            "L649 [bench_end_to_end] XdpFeedHandler::new,",
+            "L656 [bench_end_to_end] let _ = handler.on_packet(black_box(pkt), 0, 0);",
+            "L657 [bench_end_to_end] handler.clear_events();"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_7",
+      "logNumber": 207,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_packing_density()",
+      "shortTitle": "bench_packing_density",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:07.000",
+      "status": "ok",
+      "totalMs": 515,
+      "globalOriginY": 245,
+      "localRootY": 48,
+      "signalColor": "#38bdf8",
+      "hops": [
+        {
+          "id": "fn_root_6",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_packing_density()"
+        },
+        {
+          "id": "fn_6_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch__encode",
+          "startMs": 120,
+          "durationMs": 265,
+          "payloadType": "itch_encode::stock_directory (+4)"
+        },
+        {
+          "id": "fn_6_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 165,
+          "payloadType": "Price::from_price4"
+        },
+        {
+          "id": "fn_6_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_moldudp64",
+          "startMs": 250,
+          "durationMs": 265,
+          "payloadType": "SessionId::from_str_padded (+4)"
+        },
+        {
+          "id": "fn_6_3",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_itch",
+          "startMs": 315,
+          "durationMs": 190,
+          "payloadType": "ItchFeedHandler::new (+1)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_6_0",
+          "line": 139,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::stock_directory(",
+          "symbol": "itch_encode::stock_directory",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_6_0"
+        },
+        {
+          "id": "step_6_1",
+          "line": 172,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::add_order(",
+          "symbol": "itch_encode::add_order",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_6_0"
+        },
+        {
+          "id": "step_6_2",
+          "line": 178,
+          "fnName": "itch_session",
+          "code": "Price::from_price4(px),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_6_1"
+        },
+        {
+          "id": "step_6_3",
+          "line": 187,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_delete(h(1, ts), id));",
+          "symbol": "itch_encode::order_delete",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_6_0"
+        },
+        {
+          "id": "step_6_4",
+          "line": 193,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_cancel(h(1, ts), id, 10));",
+          "symbol": "itch_encode::order_cancel",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_6_0"
+        },
+        {
+          "id": "step_6_5",
+          "line": 199,
+          "fnName": "itch_session",
+          "code": "out.push(itch_encode::order_executed(h(1, ts), id, 10, i as u64));",
+          "symbol": "itch_encode::order_executed",
+          "targetNodeId": "mod_nasdaq_itch__encode",
+          "targetLabel": "nasdaq::itch::encode",
+          "hopId": "fn_6_0"
+        },
+        {
+          "id": "step_6_6",
+          "line": 210,
+          "fnName": "mold_packets",
+          "code": "let session = SessionId::from_str_padded(\"20260818AA\");",
+          "symbol": "SessionId::from_str_padded",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_6_2"
+        },
+        {
+          "id": "step_6_7",
+          "line": 214,
+          "fnName": "mold_packets",
+          "code": "let refs: Vec<&[u8]> = chunk.iter().map(|m| m.as_slice()).collect();",
+          "symbol": "moldudp64::SessionId.as_slice()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_6_2"
+        },
+        {
+          "id": "step_6_8",
+          "line": 215,
+          "fnName": "mold_packets",
+          "code": "out.push(moldudp64::encode_packet(session, seq, &refs));",
+          "symbol": "moldudp64::encode_packet",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_6_2"
+        },
+        {
+          "id": "step_6_9",
+          "line": 682,
+          "fnName": "bench_packing_density",
+          "code": "|| ItchFeedHandler::new(SessionClock::raw()),",
+          "symbol": "ItchFeedHandler::new",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_6_3"
+        },
+        {
+          "id": "step_6_10",
+          "line": 685,
+          "fnName": "bench_packing_density",
+          "code": "let p = moldudp64::MoldPacket::parse(pkt).unwrap();",
+          "symbol": "moldudp64::MoldPacket::parse",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_6_2"
+        },
+        {
+          "id": "step_6_11",
+          "line": 686,
+          "fnName": "bench_packing_density",
+          "code": "for raw in p.messages() {",
+          "symbol": "moldudp64.messages()",
+          "targetNodeId": "mod_nasdaq_moldudp64",
+          "targetLabel": "nasdaq::moldudp64",
+          "hopId": "fn_6_2"
+        },
+        {
+          "id": "step_6_12",
+          "line": 687,
+          "fnName": "bench_packing_density",
+          "code": "let _ = handler.on_message(raw, 0);",
+          "symbol": "itch::SessionClock.on_message()",
+          "targetNodeId": "mod_nasdaq_itch",
+          "targetLabel": "nasdaq::itch",
+          "hopId": "fn_6_3"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_packing_density()",
+          "outType": "4 modules (13 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L139 (itch_session) -> nasdaq::itch::encode: itch_encode::stock_directory",
+            "L172 (itch_session) -> nasdaq::itch::encode: itch_encode::add_order",
+            "L178 (itch_session) -> exchange-core::lib: Price::from_price4",
+            "L187 (itch_session) -> nasdaq::itch::encode: itch_encode::order_delete",
+            "L193 (itch_session) -> nasdaq::itch::encode: itch_encode::order_cancel",
+            "L199 (itch_session) -> nasdaq::itch::encode: itch_encode::order_executed",
+            "L210 (mold_packets) -> nasdaq::moldudp64: SessionId::from_str_padded",
+            "L214 (mold_packets) -> nasdaq::moldudp64: moldudp64::SessionId.as_slice()",
+            "L215 (mold_packets) -> nasdaq::moldudp64: moldudp64::encode_packet",
+            "L682 -> nasdaq::itch: ItchFeedHandler::new",
+            "L685 -> nasdaq::moldudp64: moldudp64::MoldPacket::parse",
+            "L686 -> nasdaq::moldudp64: moldudp64.messages()",
+            "L687 -> nasdaq::itch: itch::SessionClock.on_message()"
+          ]
+        },
+        "mod_nasdaq_itch__encode": {
+          "inType": "bench_packing_density::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L139 [bench_packing_density -> itch_session] out.push(itch_encode::stock_directory(",
+            "L172 [bench_packing_density -> itch_session] out.push(itch_encode::add_order(",
+            "L187 [bench_packing_density -> itch_session] out.push(itch_encode::order_delete(h(1, ts), id));",
+            "L193 [bench_packing_density -> itch_session] out.push(itch_encode::order_cancel(h(1, ts), id, 10));",
+            "L199 [bench_packing_density -> itch_session] out.push(itch_encode::order_executed(h(1, ts), id, 10, i as u64));"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_packing_density::Call",
+          "outType": "1 call sites",
+          "durationMs": 165,
+          "logs": [
+            "L178 [bench_packing_density -> itch_session] Price::from_price4(px),"
+          ]
+        },
+        "mod_nasdaq_moldudp64": {
+          "inType": "bench_packing_density::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L210 [bench_packing_density -> mold_packets] let session = SessionId::from_str_padded(\"20260818AA\");",
+            "L214 [bench_packing_density -> mold_packets] let refs: Vec<&[u8]> = chunk.iter().map(|m| m.as_slice()).collect();",
+            "L215 [bench_packing_density -> mold_packets] out.push(moldudp64::encode_packet(session, seq, &refs));",
+            "L685 [bench_packing_density] let p = moldudp64::MoldPacket::parse(pkt).unwrap();",
+            "L686 [bench_packing_density] for raw in p.messages() {"
+          ]
+        },
+        "mod_nasdaq_itch": {
+          "inType": "bench_packing_density::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L682 [bench_packing_density] || ItchFeedHandler::new(SessionClock::raw()),",
+            "L687 [bench_packing_density] let _ = handler.on_message(raw, 0);"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_8",
+      "logNumber": 208,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_order_entry()",
+      "shortTitle": "bench_order_entry",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:08.000",
+      "status": "ok",
+      "totalMs": 605,
+      "globalOriginY": 275,
+      "localRootY": 48,
+      "signalColor": "#22d3ee",
+      "hops": [
+        {
+          "id": "fn_root_7",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_order_entry()"
+        },
+        {
+          "id": "fn_7_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_ouch",
+          "startMs": 120,
+          "durationMs": 215,
+          "payloadType": "EnterOrder::limit (+2)"
+        },
+        {
+          "id": "fn_7_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 380,
+          "payloadType": "Price::from_f64 (+10)"
+        },
+        {
+          "id": "fn_7_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_soupbintcp",
+          "startMs": 250,
+          "durationMs": 165,
+          "payloadType": "soupbintcp::encode_unsequenced"
+        },
+        {
+          "id": "fn_7_3",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_pillar__binary",
+          "startMs": 315,
+          "durationMs": 290,
+          "payloadType": "pillar::NewOrder (+5)"
+        },
+        {
+          "id": "fn_7_4",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_pillar__fix",
+          "startMs": 380,
+          "durationMs": 215,
+          "payloadType": "pillar_fix::FixSessionConfig::new (+2)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_7_0",
+          "line": 707,
+          "fnName": "bench_order_entry",
+          "code": "let ouch_order = EnterOrder::limit(",
+          "symbol": "EnterOrder::limit",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_7_0"
+        },
+        {
+          "id": "step_7_1",
+          "line": 708,
+          "fnName": "bench_order_entry",
+          "code": "OrderToken::new(\"RF0000001\"),",
+          "symbol": "OrderToken::new",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_7_0"
+        },
+        {
+          "id": "step_7_2",
+          "line": 709,
+          "fnName": "bench_order_entry",
+          "code": "ouch::Side::Buy,",
+          "symbol": "ouch::Side::Buy",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_7_0"
+        },
+        {
+          "id": "step_7_3",
+          "line": 712,
+          "fnName": "bench_order_entry",
+          "code": "Price::from_f64(123.45),",
+          "symbol": "Price::from_f64",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_4",
+          "line": 715,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| black_box(&ouch_order).encode());",
+          "symbol": "Price.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_5",
+          "line": 718,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| {",
+          "symbol": "Price.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_6",
+          "line": 728,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| soupbintcp::encode_unsequenced(&black_box(&ouch_order).encode()));",
+          "symbol": "soupbintcp::encode_unsequenced",
+          "targetNodeId": "mod_nasdaq_soupbintcp",
+          "targetLabel": "nasdaq::soupbintcp",
+          "hopId": "fn_7_2"
+        },
+        {
+          "id": "step_7_7",
+          "line": 728,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| soupbintcp::encode_unsequenced(&black_box(&ouch_order).encode()));",
+          "symbol": "Price.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_8",
+          "line": 732,
+          "fnName": "bench_order_entry",
+          "code": "let pillar_order = pillar::NewOrder {",
+          "symbol": "pillar::NewOrder",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_7_3"
+        },
+        {
+          "id": "step_7_9",
+          "line": 734,
+          "fnName": "bench_order_entry",
+          "code": "mpid: Mpid4::new(\"ABCD\"),",
+          "symbol": "Mpid4::new",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_10",
+          "line": 739,
+          "fnName": "bench_order_entry",
+          "code": "instructions: pillar::OrderInstructions::default(),",
+          "symbol": "pillar::OrderInstructions::default",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_7_3"
+        },
+        {
+          "id": "step_7_11",
+          "line": 740,
+          "fnName": "bench_order_entry",
+          "code": "price: Price::from_f64(180.50),",
+          "symbol": "Price::from_f64",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_12",
+          "line": 743,
+          "fnName": "bench_order_entry",
+          "code": "user_data: UserData8::NUL,",
+          "symbol": "UserData8::NUL",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_13",
+          "line": 746,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| black_box(&pillar_order).encode());",
+          "symbol": "UserData8.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_14",
+          "line": 749,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| {",
+          "symbol": "UserData8.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_15",
+          "line": 751,
+          "fnName": "bench_order_entry",
+          "code": "pillar::SeqMsg::new(",
+          "symbol": "pillar::SeqMsg::new",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_7_3"
+        },
+        {
+          "id": "step_7_16",
+          "line": 752,
+          "fnName": "bench_order_entry",
+          "code": "pillar::SeqMsgId {",
+          "symbol": "pillar::SeqMsgId",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_7_3"
+        },
+        {
+          "id": "step_7_17",
+          "line": 764,
+          "fnName": "bench_order_entry",
+          "code": "let instructions = pillar::OrderInstructions::default();",
+          "symbol": "pillar::OrderInstructions::default",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_7_3"
+        },
+        {
+          "id": "step_7_18",
+          "line": 766,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| black_box(&instructions).to_bits());",
+          "symbol": "pillar::binary.iter()",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_7_3"
+        },
+        {
+          "id": "step_7_19",
+          "line": 770,
+          "fnName": "bench_order_entry",
+          "code": "let fix_session = pillar_fix::FixSessionConfig::new(\"FIRMFIX\", \"NYSE\", \"ABCD\");",
+          "symbol": "pillar_fix::FixSessionConfig::new",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_7_4"
+        },
+        {
+          "id": "step_7_20",
+          "line": 771,
+          "fnName": "bench_order_entry",
+          "code": "let fix_order = pillar_fix::NewOrderSingle::limit(",
+          "symbol": "pillar_fix::NewOrderSingle::limit",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_7_4"
+        },
+        {
+          "id": "step_7_21",
+          "line": 774,
+          "fnName": "bench_order_entry",
+          "code": "pillar_fix::Side::Buy,",
+          "symbol": "pillar_fix::Side::Buy",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_7_4"
+        },
+        {
+          "id": "step_7_22",
+          "line": 776,
+          "fnName": "bench_order_entry",
+          "code": "Price::from_f64(180.50),",
+          "symbol": "Price::from_f64",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        },
+        {
+          "id": "step_7_23",
+          "line": 779,
+          "fnName": "bench_order_entry",
+          "code": "b.iter(|| {",
+          "symbol": "Price.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_7_1"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_order_entry()",
+          "outType": "5 modules (24 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L707 -> nasdaq::ouch: EnterOrder::limit",
+            "L708 -> nasdaq::ouch: OrderToken::new",
+            "L709 -> nasdaq::ouch: ouch::Side::Buy",
+            "L712 -> exchange-core::lib: Price::from_f64",
+            "L715 -> exchange-core::lib: Price.iter()",
+            "L718 -> exchange-core::lib: Price.iter()",
+            "L728 -> nasdaq::soupbintcp: soupbintcp::encode_unsequenced",
+            "L728 -> exchange-core::lib: Price.iter()",
+            "L732 -> nyse::pillar::binary: pillar::NewOrder",
+            "L734 -> exchange-core::lib: Mpid4::new",
+            "L739 -> nyse::pillar::binary: pillar::OrderInstructions::default",
+            "L740 -> exchange-core::lib: Price::from_f64",
+            "L743 -> exchange-core::lib: UserData8::NUL",
+            "L746 -> exchange-core::lib: UserData8.iter()",
+            "L749 -> exchange-core::lib: UserData8.iter()",
+            "L751 -> nyse::pillar::binary: pillar::SeqMsg::new"
+          ]
+        },
+        "mod_nasdaq_ouch": {
+          "inType": "bench_order_entry::Call",
+          "outType": "3 call sites",
+          "durationMs": 215,
+          "logs": [
+            "L707 [bench_order_entry] let ouch_order = EnterOrder::limit(",
+            "L708 [bench_order_entry] OrderToken::new(\"RF0000001\"),",
+            "L709 [bench_order_entry] ouch::Side::Buy,"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_order_entry::Call",
+          "outType": "11 call sites",
+          "durationMs": 380,
+          "logs": [
+            "L712 [bench_order_entry] Price::from_f64(123.45),",
+            "L715 [bench_order_entry] b.iter(|| black_box(&ouch_order).encode());",
+            "L718 [bench_order_entry] b.iter(|| {",
+            "L728 [bench_order_entry] b.iter(|| soupbintcp::encode_unsequenced(&black_box(&ouch_order).encode()));",
+            "L734 [bench_order_entry] mpid: Mpid4::new(\"ABCD\"),",
+            "L740 [bench_order_entry] price: Price::from_f64(180.50),",
+            "L743 [bench_order_entry] user_data: UserData8::NUL,",
+            "L746 [bench_order_entry] b.iter(|| black_box(&pillar_order).encode());",
+            "L749 [bench_order_entry] b.iter(|| {",
+            "L776 [bench_order_entry] Price::from_f64(180.50),",
+            "L779 [bench_order_entry] b.iter(|| {"
+          ]
+        },
+        "mod_nasdaq_soupbintcp": {
+          "inType": "bench_order_entry::Call",
+          "outType": "1 call sites",
+          "durationMs": 165,
+          "logs": [
+            "L728 [bench_order_entry] b.iter(|| soupbintcp::encode_unsequenced(&black_box(&ouch_order).encode()));"
+          ]
+        },
+        "mod_nyse_pillar__binary": {
+          "inType": "bench_order_entry::Call",
+          "outType": "6 call sites",
+          "durationMs": 290,
+          "logs": [
+            "L732 [bench_order_entry] let pillar_order = pillar::NewOrder {",
+            "L739 [bench_order_entry] instructions: pillar::OrderInstructions::default(),",
+            "L751 [bench_order_entry] pillar::SeqMsg::new(",
+            "L752 [bench_order_entry] pillar::SeqMsgId {",
+            "L764 [bench_order_entry] let instructions = pillar::OrderInstructions::default();",
+            "L766 [bench_order_entry] b.iter(|| black_box(&instructions).to_bits());"
+          ]
+        },
+        "mod_nyse_pillar__fix": {
+          "inType": "bench_order_entry::Call",
+          "outType": "3 call sites",
+          "durationMs": 215,
+          "logs": [
+            "L770 [bench_order_entry] let fix_session = pillar_fix::FixSessionConfig::new(\"FIRMFIX\", \"NYSE\", \"ABCD\");",
+            "L771 [bench_order_entry] let fix_order = pillar_fix::NewOrderSingle::limit(",
+            "L774 [bench_order_entry] pillar_fix::Side::Buy,"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_9",
+      "logNumber": 209,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_ack_decode()",
+      "shortTitle": "bench_ack_decode",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:09.000",
+      "status": "ok",
+      "totalMs": 695,
+      "globalOriginY": 305,
+      "localRootY": 48,
+      "signalColor": "#34d399",
+      "hops": [
+        {
+          "id": "fn_root_8",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_ack_decode()"
+        },
+        {
+          "id": "fn_8_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nasdaq_ouch",
+          "startMs": 120,
+          "durationMs": 380,
+          "payloadType": "ouch::Outbound::Accepted (+12)"
+        },
+        {
+          "id": "fn_8_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 380,
+          "payloadType": "Symbol8::new (+9)"
+        },
+        {
+          "id": "fn_8_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_pillar__binary",
+          "startMs": 250,
+          "durationMs": 215,
+          "payloadType": "pillar::ExecutionReport (+2)"
+        },
+        {
+          "id": "fn_8_3",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_nyse_pillar__fix",
+          "startMs": 315,
+          "durationMs": 380,
+          "payloadType": "pillar_fix::FixMessageBuilder::new (+20)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_8_0",
+          "line": 798,
+          "fnName": "bench_ack_decode",
+          "code": "let ouch_ack = ouch::Outbound::Accepted(ouch::Acknowledgement {",
+          "symbol": "ouch::Outbound::Accepted",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_1",
+          "line": 800,
+          "fnName": "bench_ack_decode",
+          "code": "token: OrderToken::new(\"RF0000001\"),",
+          "symbol": "OrderToken::new",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_2",
+          "line": 801,
+          "fnName": "bench_ack_decode",
+          "code": "side: ouch::Side::Buy,",
+          "symbol": "ouch::Side::Buy",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_3",
+          "line": 803,
+          "fnName": "bench_ack_decode",
+          "code": "stock: Symbol8::new(\"AAPL\"),",
+          "symbol": "Symbol8::new",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_4",
+          "line": 804,
+          "fnName": "bench_ack_decode",
+          "code": "price: Price::from_f64(123.45),",
+          "symbol": "Price::from_f64",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_5",
+          "line": 805,
+          "fnName": "bench_ack_decode",
+          "code": "time_in_force: ouch::time_in_force::MARKET_HOURS,",
+          "symbol": "ouch::time_in_force::MARKET_HOURS",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_6",
+          "line": 806,
+          "fnName": "bench_ack_decode",
+          "code": "firm: Mpid4::new(\"ABCD\"),",
+          "symbol": "Mpid4::new",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_7",
+          "line": 807,
+          "fnName": "bench_ack_decode",
+          "code": "display: ouch::Display::Anonymous,",
+          "symbol": "ouch::Display::Anonymous",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_8",
+          "line": 809,
+          "fnName": "bench_ack_decode",
+          "code": "capacity: ouch::Capacity::Agency,",
+          "symbol": "ouch::Capacity::Agency",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_9",
+          "line": 810,
+          "fnName": "bench_ack_decode",
+          "code": "iso_eligibility: ouch::IsoEligibility::NotEligible,",
+          "symbol": "ouch::IsoEligibility::NotEligible",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_10",
+          "line": 812,
+          "fnName": "bench_ack_decode",
+          "code": "cross_type: ouch::CrossType::None,",
+          "symbol": "ouch::CrossType::None",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_11",
+          "line": 813,
+          "fnName": "bench_ack_decode",
+          "code": "order_state: ouch::OrderState::Live,",
+          "symbol": "ouch::OrderState::Live",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_12",
+          "line": 819,
+          "fnName": "bench_ack_decode",
+          "code": "b.iter(|| ouch::Outbound::decode(black_box(&ouch_ack)).unwrap());",
+          "symbol": "ouch::Outbound::decode",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_13",
+          "line": 822,
+          "fnName": "bench_ack_decode",
+          "code": "let ouch_fill = ouch::Outbound::Executed(ouch::Executed {",
+          "symbol": "ouch::Outbound::Executed",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_14",
+          "line": 824,
+          "fnName": "bench_ack_decode",
+          "code": "token: OrderToken::new(\"RF0000001\"),",
+          "symbol": "OrderToken::new",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_15",
+          "line": 826,
+          "fnName": "bench_ack_decode",
+          "code": "execution_price: Price::from_f64(123.45),",
+          "symbol": "Price::from_f64",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_16",
+          "line": 834,
+          "fnName": "bench_ack_decode",
+          "code": "b.iter(|| ouch::Outbound::decode(black_box(&ouch_fill)).unwrap());",
+          "symbol": "ouch::Outbound::decode",
+          "targetNodeId": "mod_nasdaq_ouch",
+          "targetLabel": "nasdaq::ouch",
+          "hopId": "fn_8_0"
+        },
+        {
+          "id": "step_8_17",
+          "line": 834,
+          "fnName": "bench_ack_decode",
+          "code": "b.iter(|| ouch::Outbound::decode(black_box(&ouch_fill)).unwrap());",
+          "symbol": "Price.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_18",
+          "line": 837,
+          "fnName": "bench_ack_decode",
+          "code": "let pillar_exec = pillar::ExecutionReport {",
+          "symbol": "pillar::ExecutionReport",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_8_2"
+        },
+        {
+          "id": "step_8_19",
+          "line": 840,
+          "fnName": "bench_ack_decode",
+          "code": "mpid: Mpid4::new(\"ABCD\"),",
+          "symbol": "Mpid4::new",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_20",
+          "line": 844,
+          "fnName": "bench_ack_decode",
+          "code": "last_px: Price::from_f64(180.50),",
+          "symbol": "Price::from_f64",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_21",
+          "line": 848,
+          "fnName": "bench_ack_decode",
+          "code": "liquidity_indicator: Mpid4::new(\"R\"),",
+          "symbol": "Mpid4::new",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_22",
+          "line": 851,
+          "fnName": "bench_ack_decode",
+          "code": "participant_type: pillar::ParticipantType::Customer,",
+          "symbol": "pillar::ParticipantType::Customer",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_8_2"
+        },
+        {
+          "id": "step_8_23",
+          "line": 853,
+          "fnName": "bench_ack_decode",
+          "code": "user_data: UserData8::NUL,",
+          "symbol": "UserData8::NUL",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_24",
+          "line": 857,
+          "fnName": "bench_ack_decode",
+          "code": "b.iter(|| pillar::ExecutionReport::parse(black_box(&pillar_exec)).unwrap());",
+          "symbol": "pillar::ExecutionReport::parse",
+          "targetNodeId": "mod_nyse_pillar__binary",
+          "targetLabel": "nyse::pillar::binary",
+          "hopId": "fn_8_2"
+        },
+        {
+          "id": "step_8_25",
+          "line": 857,
+          "fnName": "bench_ack_decode",
+          "code": "b.iter(|| pillar::ExecutionReport::parse(black_box(&pillar_exec)).unwrap());",
+          "symbol": "UserData8.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_8_1"
+        },
+        {
+          "id": "step_8_26",
+          "line": 861,
+          "fnName": "bench_ack_decode",
+          "code": "let mut b = pillar_fix::FixMessageBuilder::new(\"8\");",
+          "symbol": "pillar_fix::FixMessageBuilder::new",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_27",
+          "line": 862,
+          "fnName": "bench_ack_decode",
+          "code": "b.set(pillar_fix::tag::MSG_SEQ_NUM, \"5\")",
+          "symbol": "pillar_fix::tag::MSG_SEQ_NUM",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_28",
+          "line": 863,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::SENDER_COMP_ID, \"NYSE\")",
+          "symbol": "pillar_fix::tag::SENDER_COMP_ID",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_29",
+          "line": 864,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::SENDING_TIME, \"20260818-14:30:00.000\")",
+          "symbol": "pillar_fix::tag::SENDING_TIME",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_30",
+          "line": 865,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::TARGET_COMP_ID, \"FIRMFIX\")",
+          "symbol": "pillar_fix::tag::TARGET_COMP_ID",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_31",
+          "line": 866,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::CL_ORD_ID, \"ORD00000001\")",
+          "symbol": "pillar_fix::tag::CL_ORD_ID",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_32",
+          "line": 867,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::ORDER_ID, \"9876543210\")",
+          "symbol": "pillar_fix::tag::ORDER_ID",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_33",
+          "line": 868,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::EXEC_ID, \"EX1\")",
+          "symbol": "pillar_fix::tag::EXEC_ID",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_34",
+          "line": 869,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::EXEC_TYPE, \"2\")",
+          "symbol": "pillar_fix::tag::EXEC_TYPE",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_35",
+          "line": 870,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::ORD_STATUS, \"2\")",
+          "symbol": "pillar_fix::tag::ORD_STATUS",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_36",
+          "line": 871,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::SYMBOL, \"IBM\")",
+          "symbol": "pillar_fix::tag::SYMBOL",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_37",
+          "line": 872,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::SIDE, \"1\")",
+          "symbol": "pillar_fix::tag::SIDE",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_38",
+          "line": 873,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::LAST_PX, \"180.500000\")",
+          "symbol": "pillar_fix::tag::LAST_PX",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_39",
+          "line": 874,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::LAST_QTY, \"500\")",
+          "symbol": "pillar_fix::tag::LAST_QTY",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_40",
+          "line": 875,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::CUM_QTY, \"500\")",
+          "symbol": "pillar_fix::tag::CUM_QTY",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_41",
+          "line": 876,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::LEAVES_QTY, \"0\")",
+          "symbol": "pillar_fix::tag::LEAVES_QTY",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_42",
+          "line": 877,
+          "fnName": "bench_ack_decode",
+          "code": ".set(pillar_fix::tag::LIQUIDITY_INDICATOR, \"R\");",
+          "symbol": "pillar_fix::tag::LIQUIDITY_INDICATOR",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_43",
+          "line": 878,
+          "fnName": "bench_ack_decode",
+          "code": "let fix_exec = b.encode(\"FIX.4.2\");",
+          "symbol": "pillar::fix.encode()",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_44",
+          "line": 880,
+          "fnName": "bench_ack_decode",
+          "code": "bencher.iter(|| {",
+          "symbol": "pillar::fix.iter()",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_45",
+          "line": 881,
+          "fnName": "bench_ack_decode",
+          "code": "let m = pillar_fix::FixMessage::parse(black_box(&fix_exec)).unwrap();",
+          "symbol": "pillar_fix::FixMessage::parse",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        },
+        {
+          "id": "step_8_46",
+          "line": 882,
+          "fnName": "bench_ack_decode",
+          "code": "pillar_fix::ExecutionReport::from_message(&m)",
+          "symbol": "pillar_fix::ExecutionReport::from_message",
+          "targetNodeId": "mod_nyse_pillar__fix",
+          "targetLabel": "nyse::pillar::fix",
+          "hopId": "fn_8_3"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_ack_decode()",
+          "outType": "4 modules (47 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L798 -> nasdaq::ouch: ouch::Outbound::Accepted",
+            "L800 -> nasdaq::ouch: OrderToken::new",
+            "L801 -> nasdaq::ouch: ouch::Side::Buy",
+            "L803 -> exchange-core::lib: Symbol8::new",
+            "L804 -> exchange-core::lib: Price::from_f64",
+            "L805 -> nasdaq::ouch: ouch::time_in_force::MARKET_HOURS",
+            "L806 -> exchange-core::lib: Mpid4::new",
+            "L807 -> nasdaq::ouch: ouch::Display::Anonymous",
+            "L809 -> nasdaq::ouch: ouch::Capacity::Agency",
+            "L810 -> nasdaq::ouch: ouch::IsoEligibility::NotEligible",
+            "L812 -> nasdaq::ouch: ouch::CrossType::None",
+            "L813 -> nasdaq::ouch: ouch::OrderState::Live",
+            "L819 -> nasdaq::ouch: ouch::Outbound::decode",
+            "L822 -> nasdaq::ouch: ouch::Outbound::Executed",
+            "L824 -> nasdaq::ouch: OrderToken::new",
+            "L826 -> exchange-core::lib: Price::from_f64"
+          ]
+        },
+        "mod_nasdaq_ouch": {
+          "inType": "bench_ack_decode::Call",
+          "outType": "13 call sites",
+          "durationMs": 380,
+          "logs": [
+            "L798 [bench_ack_decode] let ouch_ack = ouch::Outbound::Accepted(ouch::Acknowledgement {",
+            "L800 [bench_ack_decode] token: OrderToken::new(\"RF0000001\"),",
+            "L801 [bench_ack_decode] side: ouch::Side::Buy,",
+            "L805 [bench_ack_decode] time_in_force: ouch::time_in_force::MARKET_HOURS,",
+            "L807 [bench_ack_decode] display: ouch::Display::Anonymous,",
+            "L809 [bench_ack_decode] capacity: ouch::Capacity::Agency,",
+            "L810 [bench_ack_decode] iso_eligibility: ouch::IsoEligibility::NotEligible,",
+            "L812 [bench_ack_decode] cross_type: ouch::CrossType::None,",
+            "L813 [bench_ack_decode] order_state: ouch::OrderState::Live,",
+            "L819 [bench_ack_decode] b.iter(|| ouch::Outbound::decode(black_box(&ouch_ack)).unwrap());",
+            "L822 [bench_ack_decode] let ouch_fill = ouch::Outbound::Executed(ouch::Executed {",
+            "L824 [bench_ack_decode] token: OrderToken::new(\"RF0000001\"),",
+            "L834 [bench_ack_decode] b.iter(|| ouch::Outbound::decode(black_box(&ouch_fill)).unwrap());"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_ack_decode::Call",
+          "outType": "10 call sites",
+          "durationMs": 380,
+          "logs": [
+            "L803 [bench_ack_decode] stock: Symbol8::new(\"AAPL\"),",
+            "L804 [bench_ack_decode] price: Price::from_f64(123.45),",
+            "L806 [bench_ack_decode] firm: Mpid4::new(\"ABCD\"),",
+            "L826 [bench_ack_decode] execution_price: Price::from_f64(123.45),",
+            "L834 [bench_ack_decode] b.iter(|| ouch::Outbound::decode(black_box(&ouch_fill)).unwrap());",
+            "L840 [bench_ack_decode] mpid: Mpid4::new(\"ABCD\"),",
+            "L844 [bench_ack_decode] last_px: Price::from_f64(180.50),",
+            "L848 [bench_ack_decode] liquidity_indicator: Mpid4::new(\"R\"),",
+            "L853 [bench_ack_decode] user_data: UserData8::NUL,",
+            "L857 [bench_ack_decode] b.iter(|| pillar::ExecutionReport::parse(black_box(&pillar_exec)).unwrap());"
+          ]
+        },
+        "mod_nyse_pillar__binary": {
+          "inType": "bench_ack_decode::Call",
+          "outType": "3 call sites",
+          "durationMs": 215,
+          "logs": [
+            "L837 [bench_ack_decode] let pillar_exec = pillar::ExecutionReport {",
+            "L851 [bench_ack_decode] participant_type: pillar::ParticipantType::Customer,",
+            "L857 [bench_ack_decode] b.iter(|| pillar::ExecutionReport::parse(black_box(&pillar_exec)).unwrap());"
+          ]
+        },
+        "mod_nyse_pillar__fix": {
+          "inType": "bench_ack_decode::Call",
+          "outType": "21 call sites",
+          "durationMs": 380,
+          "logs": [
+            "L861 [bench_ack_decode] let mut b = pillar_fix::FixMessageBuilder::new(\"8\");",
+            "L862 [bench_ack_decode] b.set(pillar_fix::tag::MSG_SEQ_NUM, \"5\")",
+            "L863 [bench_ack_decode] .set(pillar_fix::tag::SENDER_COMP_ID, \"NYSE\")",
+            "L864 [bench_ack_decode] .set(pillar_fix::tag::SENDING_TIME, \"20260818-14:30:00.000\")",
+            "L865 [bench_ack_decode] .set(pillar_fix::tag::TARGET_COMP_ID, \"FIRMFIX\")",
+            "L866 [bench_ack_decode] .set(pillar_fix::tag::CL_ORD_ID, \"ORD00000001\")",
+            "L867 [bench_ack_decode] .set(pillar_fix::tag::ORDER_ID, \"9876543210\")",
+            "L868 [bench_ack_decode] .set(pillar_fix::tag::EXEC_ID, \"EX1\")",
+            "L869 [bench_ack_decode] .set(pillar_fix::tag::EXEC_TYPE, \"2\")",
+            "L870 [bench_ack_decode] .set(pillar_fix::tag::ORD_STATUS, \"2\")",
+            "L871 [bench_ack_decode] .set(pillar_fix::tag::SYMBOL, \"IBM\")",
+            "L872 [bench_ack_decode] .set(pillar_fix::tag::SIDE, \"1\")",
+            "L873 [bench_ack_decode] .set(pillar_fix::tag::LAST_PX, \"180.500000\")",
+            "L874 [bench_ack_decode] .set(pillar_fix::tag::LAST_QTY, \"500\")",
+            "L875 [bench_ack_decode] .set(pillar_fix::tag::CUM_QTY, \"500\")",
+            "L876 [bench_ack_decode] .set(pillar_fix::tag::LEAVES_QTY, \"0\")"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_10",
+      "logNumber": 210,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_infrastructure()",
+      "shortTitle": "bench_infrastructure",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:10.000",
+      "status": "ok",
+      "totalMs": 450,
+      "globalOriginY": 335,
+      "localRootY": 48,
+      "signalColor": "#f59e0b",
+      "hops": [
+        {
+          "id": "fn_root_9",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_infrastructure()"
+        },
+        {
+          "id": "fn_9_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_gap",
+          "startMs": 120,
+          "durationMs": 290,
+          "payloadType": "SequenceTracker::new (+5)"
+        },
+        {
+          "id": "fn_9_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 185,
+          "durationMs": 265,
+          "payloadType": "Price::from_price4 (+4)"
+        },
+        {
+          "id": "fn_9_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_latency",
+          "startMs": 250,
+          "durationMs": 190,
+          "payloadType": "LatencyHistogram::new (+1)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_9_0",
+          "line": 899,
+          "fnName": "bench_infrastructure",
+          "code": "let mut t = SequenceTracker::new(10_000);",
+          "symbol": "SequenceTracker::new",
+          "targetNodeId": "mod_exchange_core_gap",
+          "targetLabel": "exchange-core::gap",
+          "hopId": "fn_9_0"
+        },
+        {
+          "id": "step_9_1",
+          "line": 900,
+          "fnName": "bench_infrastructure",
+          "code": "t.observe(1, 1);",
+          "symbol": "gap::SequenceTracker.observe()",
+          "targetNodeId": "mod_exchange_core_gap",
+          "targetLabel": "exchange-core::gap",
+          "hopId": "fn_9_0"
+        },
+        {
+          "id": "step_9_2",
+          "line": 903,
+          "fnName": "bench_infrastructure",
+          "code": "|t| t.observe(black_box(2), black_box(16)),",
+          "symbol": "gap::SequenceTracker.observe()",
+          "targetNodeId": "mod_exchange_core_gap",
+          "targetLabel": "exchange-core::gap",
+          "hopId": "fn_9_0"
+        },
+        {
+          "id": "step_9_3",
+          "line": 911,
+          "fnName": "bench_infrastructure",
+          "code": "let mut t = SequenceTracker::new(10_000);",
+          "symbol": "SequenceTracker::new",
+          "targetNodeId": "mod_exchange_core_gap",
+          "targetLabel": "exchange-core::gap",
+          "hopId": "fn_9_0"
+        },
+        {
+          "id": "step_9_4",
+          "line": 912,
+          "fnName": "bench_infrastructure",
+          "code": "t.observe(1, 100);",
+          "symbol": "gap::SequenceTracker.observe()",
+          "targetNodeId": "mod_exchange_core_gap",
+          "targetLabel": "exchange-core::gap",
+          "hopId": "fn_9_0"
+        },
+        {
+          "id": "step_9_5",
+          "line": 915,
+          "fnName": "bench_infrastructure",
+          "code": "|t| t.observe(black_box(1), black_box(100)),",
+          "symbol": "gap::SequenceTracker.observe()",
+          "targetNodeId": "mod_exchange_core_gap",
+          "targetLabel": "exchange-core::gap",
+          "hopId": "fn_9_0"
+        },
+        {
+          "id": "step_9_6",
+          "line": 922,
+          "fnName": "bench_infrastructure",
+          "code": "b.iter(|| Price::from_price4(black_box(1_234_500)));",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_9_1"
+        },
+        {
+          "id": "step_9_7",
+          "line": 925,
+          "fnName": "bench_infrastructure",
+          "code": "b.iter(|| Price::from_xdp(black_box(1_805_000), black_box(4)));",
+          "symbol": "Price::from_xdp",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_9_1"
+        },
+        {
+          "id": "step_9_8",
+          "line": 928,
+          "fnName": "bench_infrastructure",
+          "code": "let p = Price::from_f64(180.50);",
+          "symbol": "Price::from_f64",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_9_1"
+        },
+        {
+          "id": "step_9_9",
+          "line": 929,
+          "fnName": "bench_infrastructure",
+          "code": "b.iter(|| black_box(p).to_pillar());",
+          "symbol": "Price.iter()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_9_1"
+        },
+        {
+          "id": "step_9_10",
+          "line": 934,
+          "fnName": "bench_infrastructure",
+          "code": "b.iter_batched_ref(",
+          "symbol": "Price.iter_batched_ref()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_9_1"
+        },
+        {
+          "id": "step_9_11",
+          "line": 935,
+          "fnName": "bench_infrastructure",
+          "code": "|| LatencyHistogram::new(\"bench\"),",
+          "symbol": "LatencyHistogram::new",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_9_2"
+        },
+        {
+          "id": "step_9_12",
+          "line": 936,
+          "fnName": "bench_infrastructure",
+          "code": "|h| h.record(black_box(4_237)),",
+          "symbol": "latency::LatencyHistogram.record()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_9_2"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_infrastructure()",
+          "outType": "3 modules (13 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L899 -> exchange-core::gap: SequenceTracker::new",
+            "L900 -> exchange-core::gap: gap::SequenceTracker.observe()",
+            "L903 -> exchange-core::gap: gap::SequenceTracker.observe()",
+            "L911 -> exchange-core::gap: SequenceTracker::new",
+            "L912 -> exchange-core::gap: gap::SequenceTracker.observe()",
+            "L915 -> exchange-core::gap: gap::SequenceTracker.observe()",
+            "L922 -> exchange-core::lib: Price::from_price4",
+            "L925 -> exchange-core::lib: Price::from_xdp",
+            "L928 -> exchange-core::lib: Price::from_f64",
+            "L929 -> exchange-core::lib: Price.iter()",
+            "L934 -> exchange-core::lib: Price.iter_batched_ref()",
+            "L935 -> exchange-core::latency: LatencyHistogram::new",
+            "L936 -> exchange-core::latency: latency::LatencyHistogram.record()"
+          ]
+        },
+        "mod_exchange_core_gap": {
+          "inType": "bench_infrastructure::Call",
+          "outType": "6 call sites",
+          "durationMs": 290,
+          "logs": [
+            "L899 [bench_infrastructure] let mut t = SequenceTracker::new(10_000);",
+            "L900 [bench_infrastructure] t.observe(1, 1);",
+            "L903 [bench_infrastructure] |t| t.observe(black_box(2), black_box(16)),",
+            "L911 [bench_infrastructure] let mut t = SequenceTracker::new(10_000);",
+            "L912 [bench_infrastructure] t.observe(1, 100);",
+            "L915 [bench_infrastructure] |t| t.observe(black_box(1), black_box(100)),"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_infrastructure::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L922 [bench_infrastructure] b.iter(|| Price::from_price4(black_box(1_234_500)));",
+            "L925 [bench_infrastructure] b.iter(|| Price::from_xdp(black_box(1_805_000), black_box(4)));",
+            "L928 [bench_infrastructure] let p = Price::from_f64(180.50);",
+            "L929 [bench_infrastructure] b.iter(|| black_box(p).to_pillar());",
+            "L934 [bench_infrastructure] b.iter_batched_ref("
+          ]
+        },
+        "mod_exchange_core_latency": {
+          "inType": "bench_infrastructure::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L935 [bench_infrastructure] || LatencyHistogram::new(\"bench\"),",
+            "L936 [bench_infrastructure] |h| h.record(black_box(4_237)),"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_11",
+      "logNumber": 211,
+      "domain": "06_direct_exchange_feeds",
+      "title": "benchmarks::benches::06_direct_exchange_feeds :: bench_multi_instrument()",
+      "shortTitle": "bench_multi_instrument",
+      "triggerSource": "rust://benchmarks/benches/06_direct_exchange_feeds.rs",
+      "timestamp": "00:00:11.000",
+      "status": "ok",
+      "totalMs": 465,
+      "globalOriginY": 366,
+      "localRootY": 48,
+      "signalColor": "#a78bfa",
+      "hops": [
+        {
+          "id": "fn_root_10",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_multi_instrument()"
+        },
+        {
+          "id": "fn_10_0",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_book",
+          "startMs": 120,
+          "durationMs": 190,
+          "payloadType": "BookSet::new (+1)"
+        },
+        {
+          "id": "fn_10_1",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_feed",
+          "startMs": 185,
+          "durationMs": 240,
+          "payloadType": "BookEvent::Add (+3)"
+        },
+        {
+          "id": "fn_10_2",
+          "from": "mod_benchmarks_benches__06_direct_exchange_feeds",
+          "to": "mod_exchange_core_root",
+          "startMs": 250,
+          "durationMs": 215,
+          "payloadType": "Price::from_price4 (+2)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_10_0",
+          "line": 957,
+          "fnName": "bench_multi_instrument",
+          "code": "let mut set = BookSet::new();",
+          "symbol": "BookSet::new",
+          "targetNodeId": "mod_exchange_core_book",
+          "targetLabel": "exchange-core::book",
+          "hopId": "fn_10_0"
+        },
+        {
+          "id": "step_10_1",
+          "line": 959,
+          "fnName": "bench_multi_instrument",
+          "code": "set.apply(&BookEvent::Add {",
+          "symbol": "BookEvent::Add",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_10_1"
+        },
+        {
+          "id": "step_10_2",
+          "line": 959,
+          "fnName": "bench_multi_instrument",
+          "code": "set.apply(&BookEvent::Add {",
+          "symbol": "book::BookSet.apply()",
+          "targetNodeId": "mod_exchange_core_book",
+          "targetLabel": "exchange-core::book",
+          "hopId": "fn_10_0"
+        },
+        {
+          "id": "step_10_3",
+          "line": 964,
+          "fnName": "bench_multi_instrument",
+          "code": "side: Side::Buy,",
+          "symbol": "Side::Buy",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_10_1"
+        },
+        {
+          "id": "step_10_4",
+          "line": 965,
+          "fnName": "bench_multi_instrument",
+          "code": "price: Price::from_price4(1_000_000),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_10_2"
+        },
+        {
+          "id": "step_10_5",
+          "line": 974,
+          "fnName": "bench_multi_instrument",
+          "code": "set.apply(black_box(&BookEvent::Add {",
+          "symbol": "BookEvent::Add",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_10_1"
+        },
+        {
+          "id": "step_10_6",
+          "line": 974,
+          "fnName": "bench_multi_instrument",
+          "code": "set.apply(black_box(&BookEvent::Add {",
+          "symbol": "Price.apply()",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_10_2"
+        },
+        {
+          "id": "step_10_7",
+          "line": 979,
+          "fnName": "bench_multi_instrument",
+          "code": "side: Side::Sell,",
+          "symbol": "Side::Sell",
+          "targetNodeId": "mod_exchange_core_feed",
+          "targetLabel": "exchange-core::feed",
+          "hopId": "fn_10_1"
+        },
+        {
+          "id": "step_10_8",
+          "line": 980,
+          "fnName": "bench_multi_instrument",
+          "code": "price: Price::from_price4(1_000_200),",
+          "symbol": "Price::from_price4",
+          "targetNodeId": "mod_exchange_core_root",
+          "targetLabel": "exchange-core::lib",
+          "hopId": "fn_10_2"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__06_direct_exchange_feeds": {
+          "inType": "fn bench_multi_instrument()",
+          "outType": "3 modules (9 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L957 -> exchange-core::book: BookSet::new",
+            "L959 -> exchange-core::feed: BookEvent::Add",
+            "L959 -> exchange-core::book: book::BookSet.apply()",
+            "L964 -> exchange-core::feed: Side::Buy",
+            "L965 -> exchange-core::lib: Price::from_price4",
+            "L974 -> exchange-core::feed: BookEvent::Add",
+            "L974 -> exchange-core::lib: Price.apply()",
+            "L979 -> exchange-core::feed: Side::Sell",
+            "L980 -> exchange-core::lib: Price::from_price4"
+          ]
+        },
+        "mod_exchange_core_book": {
+          "inType": "bench_multi_instrument::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L957 [bench_multi_instrument] let mut set = BookSet::new();",
+            "L959 [bench_multi_instrument] set.apply(&BookEvent::Add {"
+          ]
+        },
+        "mod_exchange_core_feed": {
+          "inType": "bench_multi_instrument::Call",
+          "outType": "4 call sites",
+          "durationMs": 240,
+          "logs": [
+            "L959 [bench_multi_instrument] set.apply(&BookEvent::Add {",
+            "L964 [bench_multi_instrument] side: Side::Buy,",
+            "L974 [bench_multi_instrument] set.apply(black_box(&BookEvent::Add {",
+            "L979 [bench_multi_instrument] side: Side::Sell,"
+          ]
+        },
+        "mod_exchange_core_root": {
+          "inType": "bench_multi_instrument::Call",
+          "outType": "3 call sites",
+          "durationMs": 215,
+          "logs": [
+            "L965 [bench_multi_instrument] price: Price::from_price4(1_000_000),",
+            "L974 [bench_multi_instrument] set.apply(black_box(&BookEvent::Add {",
+            "L980 [bench_multi_instrument] price: Price::from_price4(1_000_200),"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_12",
+      "logNumber": 212,
+      "domain": "07_latency_recording",
+      "title": "benchmarks::benches::07_latency_recording :: bench_record()",
+      "shortTitle": "bench_record",
+      "triggerSource": "rust://benchmarks/benches/07_latency_recording.rs",
+      "timestamp": "00:00:12.000",
+      "status": "ok",
+      "totalMs": 460,
+      "globalOriginY": 396,
+      "localRootY": 472,
+      "signalColor": "#38bdf8",
+      "hops": [
+        {
+          "id": "fn_root_11",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__07_latency_recording",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_record()"
+        },
+        {
+          "id": "fn_11_0",
+          "from": "mod_benchmarks_benches__07_latency_recording",
+          "to": "mod_exchange_core_latency",
+          "startMs": 120,
+          "durationMs": 340,
+          "payloadType": "LatencyHistogram::new (+7)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_11_0",
+          "line": 62,
+          "fnName": "bench_record",
+          "code": "let mut h = LatencyHistogram::new(\"bench\");",
+          "symbol": "LatencyHistogram::new",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        },
+        {
+          "id": "step_11_1",
+          "line": 67,
+          "fnName": "bench_record",
+          "code": "h.record(black_box(samples[i % samples.len()]));",
+          "symbol": "latency::LatencyHistogram.record()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        },
+        {
+          "id": "step_11_2",
+          "line": 70,
+          "fnName": "bench_record",
+          "code": "black_box(h.count());",
+          "symbol": "latency::LatencyHistogram.count()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        },
+        {
+          "id": "step_11_3",
+          "line": 74,
+          "fnName": "bench_record",
+          "code": "let mut h = LatencyHistogram::new(\"bench\");",
+          "symbol": "LatencyHistogram::new",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        },
+        {
+          "id": "step_11_4",
+          "line": 76,
+          "fnName": "bench_record",
+          "code": "b.iter(|| {",
+          "symbol": "latency::LatencyHistogram.iter()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        },
+        {
+          "id": "step_11_5",
+          "line": 79,
+          "fnName": "bench_record",
+          "code": "h.record_span(black_box(start), black_box(end));",
+          "symbol": "latency::LatencyHistogram.record_span()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        },
+        {
+          "id": "step_11_6",
+          "line": 82,
+          "fnName": "bench_record",
+          "code": "black_box(h.count());",
+          "symbol": "latency::LatencyHistogram.count()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        },
+        {
+          "id": "step_11_7",
+          "line": 87,
+          "fnName": "bench_record",
+          "code": "b.iter(|| black_box(now_monotonic_ns()));",
+          "symbol": "latency::now_monotonic_ns (now_monotonic_ns)",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_11_0"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__07_latency_recording": {
+          "inType": "fn bench_record()",
+          "outType": "1 modules (8 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L62 -> exchange-core::latency: LatencyHistogram::new",
+            "L67 -> exchange-core::latency: latency::LatencyHistogram.record()",
+            "L70 -> exchange-core::latency: latency::LatencyHistogram.count()",
+            "L74 -> exchange-core::latency: LatencyHistogram::new",
+            "L76 -> exchange-core::latency: latency::LatencyHistogram.iter()",
+            "L79 -> exchange-core::latency: latency::LatencyHistogram.record_span()",
+            "L82 -> exchange-core::latency: latency::LatencyHistogram.count()",
+            "L87 -> exchange-core::latency: latency::now_monotonic_ns (now_monotonic_ns)"
+          ]
+        },
+        "mod_exchange_core_latency": {
+          "inType": "bench_record::Call",
+          "outType": "8 call sites",
+          "durationMs": 340,
+          "logs": [
+            "L62 [bench_record] let mut h = LatencyHistogram::new(\"bench\");",
+            "L67 [bench_record] h.record(black_box(samples[i % samples.len()]));",
+            "L70 [bench_record] black_box(h.count());",
+            "L74 [bench_record] let mut h = LatencyHistogram::new(\"bench\");",
+            "L76 [bench_record] b.iter(|| {",
+            "L79 [bench_record] h.record_span(black_box(start), black_box(end));",
+            "L82 [bench_record] black_box(h.count());",
+            "L87 [bench_record] b.iter(|| black_box(now_monotonic_ns()));"
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_13",
+      "logNumber": 213,
+      "domain": "07_latency_recording",
+      "title": "benchmarks::benches::07_latency_recording :: bench_tick_to_trade()",
+      "shortTitle": "bench_tick_to_trade",
+      "triggerSource": "rust://benchmarks/benches/07_latency_recording.rs",
+      "timestamp": "00:00:13.000",
+      "status": "ok",
+      "totalMs": 310,
+      "globalOriginY": 426,
+      "localRootY": 472,
+      "signalColor": "#38bdf8",
+      "hops": [
+        {
+          "id": "fn_root_12",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__07_latency_recording",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_tick_to_trade()"
+        },
+        {
+          "id": "fn_12_0",
+          "from": "mod_benchmarks_benches__07_latency_recording",
+          "to": "mod_exchange_core_latency",
+          "startMs": 120,
+          "durationMs": 190,
+          "payloadType": "TickToTrade::new (+1)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_12_0",
+          "line": 100,
+          "fnName": "bench_tick_to_trade",
+          "code": "let mut t = TickToTrade::new();",
+          "symbol": "TickToTrade::new",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_12_0"
+        },
+        {
+          "id": "step_12_1",
+          "line": 107,
+          "fnName": "bench_tick_to_trade",
+          "code": "t.record_path(",
+          "symbol": "latency::TickToTrade.record_path()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_12_0"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__07_latency_recording": {
+          "inType": "fn bench_tick_to_trade()",
+          "outType": "1 modules (2 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L100 -> exchange-core::latency: TickToTrade::new",
+            "L107 -> exchange-core::latency: latency::TickToTrade.record_path()"
+          ]
+        },
+        "mod_exchange_core_latency": {
+          "inType": "bench_tick_to_trade::Call",
+          "outType": "2 call sites",
+          "durationMs": 190,
+          "logs": [
+            "L100 [bench_tick_to_trade] let mut t = TickToTrade::new();",
+            "L107 [bench_tick_to_trade] t.record_path("
+          ]
+        }
+      }
+    },
+    {
+      "id": "act_fn_14",
+      "logNumber": 214,
+      "domain": "07_latency_recording",
+      "title": "benchmarks::benches::07_latency_recording :: bench_query()",
+      "shortTitle": "bench_query",
+      "triggerSource": "rust://benchmarks/benches/07_latency_recording.rs",
+      "timestamp": "00:00:14.000",
+      "status": "ok",
+      "totalMs": 385,
+      "globalOriginY": 456,
+      "localRootY": 472,
+      "signalColor": "#22d3ee",
+      "hops": [
+        {
+          "id": "fn_root_13",
+          "from": "ROOT",
+          "to": "mod_benchmarks_benches__07_latency_recording",
+          "startMs": 0,
+          "durationMs": 120,
+          "payloadType": "fn bench_query()"
+        },
+        {
+          "id": "fn_13_0",
+          "from": "mod_benchmarks_benches__07_latency_recording",
+          "to": "mod_exchange_core_latency",
+          "startMs": 120,
+          "durationMs": 265,
+          "payloadType": "LatencyHistogram::new (+4)"
+        }
+      ],
+      "codeSteps": [
+        {
+          "id": "step_13_0",
+          "line": 128,
+          "fnName": "bench_query",
+          "code": "let mut h = LatencyHistogram::new(\"bench\");",
+          "symbol": "LatencyHistogram::new",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_13_0"
+        },
+        {
+          "id": "step_13_1",
+          "line": 130,
+          "fnName": "bench_query",
+          "code": "h.record(s);",
+          "symbol": "latency::LatencyHistogram.record()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_13_0"
+        },
+        {
+          "id": "step_13_2",
+          "line": 133,
+          "fnName": "bench_query",
+          "code": "group.bench_function(\"p99\", |b| b.iter(|| black_box(h.p99())));",
+          "symbol": "latency::LatencyHistogram.iter()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_13_0"
+        },
+        {
+          "id": "step_13_3",
+          "line": 134,
+          "fnName": "bench_query",
+          "code": "group.bench_function(\"quantile_0999\", |b| b.iter(|| black_box(h.quantile(0.999))));",
+          "symbol": "latency::LatencyHistogram.iter()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_13_0"
+        },
+        {
+          "id": "step_13_4",
+          "line": 136,
+          "fnName": "bench_query",
+          "code": "group.bench_function(\"summary\", |b| b.iter(|| black_box(h.summary())));",
+          "symbol": "latency::LatencyHistogram.iter()",
+          "targetNodeId": "mod_exchange_core_latency",
+          "targetLabel": "exchange-core::latency",
+          "hopId": "fn_13_0"
+        }
+      ],
+      "nodeDetails": {
+        "mod_benchmarks_benches__07_latency_recording": {
+          "inType": "fn bench_query()",
+          "outType": "1 modules (5 line hits)",
+          "durationMs": 120,
+          "logs": [
+            "L128 -> exchange-core::latency: LatencyHistogram::new",
+            "L130 -> exchange-core::latency: latency::LatencyHistogram.record()",
+            "L133 -> exchange-core::latency: latency::LatencyHistogram.iter()",
+            "L134 -> exchange-core::latency: latency::LatencyHistogram.iter()",
+            "L136 -> exchange-core::latency: latency::LatencyHistogram.iter()"
+          ]
+        },
+        "mod_exchange_core_latency": {
+          "inType": "bench_query::Call",
+          "outType": "5 call sites",
+          "durationMs": 265,
+          "logs": [
+            "L128 [bench_query] let mut h = LatencyHistogram::new(\"bench\");",
+            "L130 [bench_query] h.record(s);",
+            "L133 [bench_query] group.bench_function(\"p99\", |b| b.iter(|| black_box(h.p99())));",
+            "L134 [bench_query] group.bench_function(\"quantile_0999\", |b| b.iter(|| black_box(h.quantile(0.999))));",
+            "L136 [bench_query] group.bench_function(\"summary\", |b| b.iter(|| black_box(h.summary())));"
+          ]
+        }
+      }
+    }
+  ]
+}

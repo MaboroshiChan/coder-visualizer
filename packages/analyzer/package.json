@@ -1,0 +1,10 @@
+{
+  "name": "@neural-scope/analyzer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "../neural-viewer/node_modules/.bin/tsc -p tsconfig.json --noEmit",
+    "analyze": "node --experimental-strip-types src/cli.ts"
+  }
+}
